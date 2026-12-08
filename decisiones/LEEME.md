@@ -1,0 +1,17 @@
+`2026 · Cortometraje Altiplano · Decisiones · LEEME`
+
+# Decisiones
+
+Qué se decide y por qué, un archivo por decisión: `D-001_tema.md`. Cada una dice de qué dificultad sale, qué alternativas había y qué la haría cambiar.
+
+## A · Estados
+
+`propuesta; decide el autor` → `adoptada` o `descartada`. Una decisión descartada no se borra: dice por qué y qué la reemplaza.
+
+## B · Decisiones
+
+| Código | Qué decide | Estado |
+|---|---|---|
+| D-001 | La arquitectura del laboratorio | Propuesta |
+| D-002 | La primera entrada: kharisiri, corte y tiempo perdido | Propuesta |
+| D-003 | Qué herramientas externas entran, y cuándo | Propuesta |

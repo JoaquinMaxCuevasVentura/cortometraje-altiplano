@@ -1,0 +1,25 @@
+`2026 · Cortometraje Altiplano · Pruebas · LEEME`
+
+# Pruebas
+
+Una carpeta por prueba: `P-001_tema/`.
+
+| Archivo | Qué es | ¿Se edita? |
+|---|---|---|
+| `protocolo.md` | Hipótesis, consultas congeladas, procedimiento, medidas y qué se hará según cada resultado | Solo hasta el commit que lo preregistra. Después, solo cambia `estado` y se añade una línea de cierre |
+| `busquedas/` | Lo que devolvió cada consulta, guardado con `./lab buscar … --guardar` | No: es registro |
+| `codificacion.csv` | La lectura de cada pasaje, en columnas fijas | Mientras se ejecuta |
+| `resultado.md` | Veredicto, cifras, lectura de cada criterio, qué cambia y qué se encontró de paso | Sí, hasta cerrarla |
+
+Para empezar una prueba se copia `_plantilla_protocolo.md`.
+
+## A · Estados
+
+`preregistrada, sin ejecutar` → `en curso` → `cerrada`. Una prueba abandonada se marca `abandonada` y dice por qué. No se borra.
+
+## B · Pruebas
+
+| Código | Pregunta | Estado |
+|---|---|---|
+| P-000 | ¿Encuentra la herramienta una entrada conocida del Bertonio de 1612? | Cerrada: pasa con una reserva |
+| P-001 | ¿Pierde el tiempo la víctima del extractor de grasa? Paredes, 1920 | Preregistrada, sin ejecutar; espera que el autor apruebe el criterio |
