@@ -1,0 +1,63 @@
+# Cortometraje Altiplano · laboratorio
+
+Laboratorio para desarrollar un cortometraje de terror ambientado en el altiplano andino. Aquí se reúnen fuentes, se desarman referencias y se prueban, en pequeño, las decisiones del guion y de la puesta en escena. Cada paso deja rastro: de dónde sale, para qué se hizo y qué lo habría desmentido.
+
+## Cuatro pilares
+
+| Pilar | Qué aporta | Qué se le pide |
+|---|---|---|
+| Raúl Botelho Gosálvez, *Altiplano* (1945) | La desolación material y telúrica | El lugar: piedra, viento, despojo |
+| Gamaliel Churata, *El pez de oro* (1957) | La cosmogonía abisal y la lengua híbrida | La voz y el tiempo |
+| Robert Eggers | La literalidad histórica, etnográfica y ritual | Kharisiri, anchanchu, condenados, chullpas, aymara antiguo: lo que dicen las fuentes, tal como lo dicen |
+| David Lynch, *Lost Highway* y *Mulholland Drive* | Identidades fracturadas, fuga, dobles, lo siniestro doméstico, carreteras solitarias, bucles, sonido hipnótico | La forma: el corte, la elipsis, el sonido |
+
+## Dónde está cada cosa
+
+| Ruta | Qué es |
+|---|---|
+| `AGENTS.md` | Diez reglas para cualquier asistente que trabaje aquí |
+| `METODO.md` | Los cuatro momentos, las tres preguntas, el preregistro y los códigos |
+| `fuentes/` | Una ficha por fuente (F-001…). `candidatas.md`, las que esperan. Los originales y el OCR, en `_cache/`, fuera de git |
+| `capturas/` | Recortes sin retoque, cada uno con su ficha `.json` de procedencia (C-0001…) |
+| `operaciones/` | El desarme de cada referencia (O-001…) |
+| `pruebas/` | Una carpeta por prueba: protocolo preregistrado, búsquedas, codificación y resultado (P-000…) |
+| `decisiones/` | Qué se decidió y por qué (D-001…) |
+| `bitacora/` | Lo que pasó cada día |
+| `salidas/` | PDF y láminas generados (L-001…) |
+| `diseno/` | La línea gráfica, sus plantillas y sus tipos (OFL) |
+| `herramientas/` | La herramienta `./lab` |
+
+## Cómo empezar
+
+Hace falta Python 3.11 o más reciente, pandoc, poppler (`pdftoppm`) y Chrome o Chromium.
+
+```bash
+pip install -r requirements.txt
+```
+
+```bash
+./lab entorno
+```
+
+```bash
+./lab verificar
+```
+
+`./lab entorno` dice qué librerías, programas y accesos de red hay. `./lab verificar` comprueba que cada documento tenga sus propiedades y sus tres preguntas, que cada captura tenga su procedencia y que no entre en git nada que no deba. Las órdenes están en `herramientas/LEEME.md`.
+
+Sin red, `LAB_SIN_RED=1 ./lab …` trabaja solo con lo que ya está en `fuentes/_cache/` y con las fuentes locales.
+
+## Estado al 8 de diciembre de 2026
+
+| Cifra | Qué |
+|---|---|
+| 2 | Fuentes registradas: Bertonio, 1612 (F-001), y Paredes, 1920 (F-002) |
+| 3 | Capturas, todas de la entrada *apachita* del Bertonio |
+| 1 | Prueba cerrada: P-000, calibración de la herramienta. Pasa con una reserva |
+| 1 | Prueba preregistrada, sin ejecutar: P-001, kharisiri y tiempo perdido |
+| 3 | Decisiones propuestas: arquitectura, entrada e instrumentos |
+| 1 | Lámina: L-001 |
+
+## Lo siguiente
+
+El autor aprueba o corrige el criterio de P-001 (`pruebas/P-001_kharisiri_tiempo_perdido/protocolo.md`) y la entrada que propone D-002. Después se ejecuta P-001.

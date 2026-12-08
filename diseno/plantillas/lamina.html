@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><title>{{ codigo }} {{ titulo }}</title>
 <link rel="stylesheet" href="{{ css }}">
+{% include "_cabecera.html" %}
 <style>
-@page { size: {{ formato }}; margin: 13mm 14mm 13mm 16mm;
-  @top-left { content: none; } @bottom-left { content: "Recortes sin retoque · procedencia completa en capturas/*.json"; font: 6.5pt "Courier Prime", monospace; color: #74746D; } }
+@page { size: {{ formato }}; margin: 13mm 10mm 12mm 10mm;
+  @bottom-right { content: "Recortes sin retoque · procedencia completa en capturas/*.json"; font: 7pt "Courier Prime", monospace; color: #8A8A86; vertical-align: top; padding-top: 2.5mm; } }
 .rejilla { grid-template-columns: repeat({{ columnas }}, 1fr); }
 </style></head>
 <body class="lamina">
-<header class="cabecera">{% for c in cabecera %}<span>{{ c }}</span>{% endfor %}</header>
 <section class="encabezado">
   <div><h1>{{ titulo }}</h1><div class="para">para {{ para }}</div></div>
-  <div class="tres">{% for e, v in preguntas %}<div><b>{{ e }}</b>{{ v }}</div>{% endfor %}</div>
+  <div class="tres">{% for e, v in preguntas %}<div><b>{{ "ABC"[loop.index0] }}&nbsp;&nbsp;{{ e }}</b>{{ v }}</div>{% endfor %}</div>
 </section>
 <section class="rejilla">
 {% for it in items %}

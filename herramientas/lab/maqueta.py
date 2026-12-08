@@ -40,13 +40,54 @@ def md_a_html(cuerpo: str) -> str:
     r = subprocess.run(["pandoc", "-f", "gfm+footnotes", "-t", "html5", "--wrap=none"],
                        input=cuerpo, capture_output=True, text=True, check=True)
     salida = r.stdout
-    # «## A 1 · Título» -> número en su columna, como en el informe de referencia.
-    salida = re.sub(r"<h([234])([^>]*)>([A-Z](?: \d+)*)\s*[·.]\s*",
-                    r'<h\1\2><span class="num">\3</span>', salida)
+
+    # «## A 1 · Título» -> código en la columna izquierda y título desde la mitad (ref. 2).
+    def _titulo(m):
+        nivel, attrs, interior = m.group(1), m.group(2), m.group(3)
+        num = re.match(r"([A-Z](?: \d+)*)\s*[·.]\s*", interior)
+        codigo, resto = (num.group(1), interior[num.end():]) if num else ("", interior)
+        return f'<h{nivel}{attrs}><span class="num">{codigo}</span><span class="tit">{resto}</span></h{nivel}>'
+    salida = re.sub(r"<h([23])([^>]*)>(.*?)</h\1>", _titulo, salida, flags=re.S)
+
+    # Tablas de dos columnas = cifras clave: van en la mitad derecha (ref. 2).
+    def _tabla(m):
+        tabla = m.group(0)
+        primera = re.search(r"<tr[^>]*>(.*?)</tr>", tabla, re.S)
+        celdas = len(re.findall(r"<t[hd][ >]", primera.group(1))) if primera else 0
+        return tabla.replace("<table>", '<table class="cifras">', 1) if celdas == 2 else tabla
+    salida = re.sub(r"<table>.*?</table>", _tabla, salida, flags=re.S)
+
     # Las dudas van en amarillo: «> **Duda ...**».
     salida = re.sub(r"<blockquote>\s*<p><strong>(Duda[^<]*)</strong>",
                     r'<blockquote class="duda"><p><strong>\1</strong>', salida)
-    return salida
+    return _en_columnas(salida)
+
+
+def _en_columnas(fragmento: str) -> str:
+    """Agrupa los tramos de texto en bloques de dos columnas. Títulos, tablas y notas
+    quedan a todo el ancho entre bloques (Chrome no parte entre páginas un bloque
+    de columnas que contenga elementos con column-span)."""
+    from lxml import html as lh
+    salida, tramo = [], []
+
+    def vaciar():
+        if tramo:
+            salida.append('<div class="columnas">' + "".join(tramo) + "</div>")
+            tramo.clear()
+
+    for bloque in lh.fragments_fromstring(fragmento):
+        if isinstance(bloque, str):
+            if bloque.strip():
+                tramo.append(f"<p>{bloque}</p>")
+            continue
+        texto = lh.tostring(bloque, encoding="unicode")
+        if bloque.tag in ("h2", "h3", "table", "hr") or "footnotes" in (bloque.get("class") or ""):
+            vaciar()
+            salida.append(texto)
+        else:
+            tramo.append(texto)
+    vaciar()
+    return "\n".join(salida)
 
 
 def imprimir(html_ruta: Path, pdf: Path | None = None, png: Path | None = None,

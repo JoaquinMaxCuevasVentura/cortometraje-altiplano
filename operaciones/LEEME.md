@@ -1,0 +1,16 @@
+`2026 · Cortometraje Altiplano · Operaciones · LEEME`
+
+# Operaciones
+
+El desarme de cada referencia, un archivo por operación: `O-001_tema.md`. Se copia `_plantilla.md`.
+
+Una operación no resume una referencia. Responde cuatro cosas:
+
+1. **Qué se toma** tal cual.
+2. **Qué se transforma,** y en qué.
+3. **Qué se descarta,** y por qué.
+4. **Qué operación concreta hace** en el proyecto: un verbo que se pueda filmar, montar o sonorizar.
+
+Cada afirmación sobre la referencia lleva su lugar: página, minuto o captura. Lo que se dice de memoria se marca como duda.
+
+Todavía no hay operaciones. La primera vendrá de P-001 si su resultado lo pide.

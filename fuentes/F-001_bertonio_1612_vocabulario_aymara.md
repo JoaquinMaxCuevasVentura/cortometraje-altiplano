@@ -17,7 +17,7 @@ acceso: abierto
 hojas_en_lector: 906
 ocr: vocabulariodelal00bert_djvu.xml
 confianza_paginas: 29
-derechos: por verificar
+derechos: 'probable dominio público: impreso en 1612; Bertonio murió en 1628. Falta ver si la institución que digitalizó pone condiciones a la reproducción.'
 pilar: aymara colonial (léxico)
 dudas:
 - 'archive.org no declara su situación de derechos: comprobar el dominio público por la fecha y el autor.'

@@ -17,7 +17,7 @@ acceso: abierto
 hojas_en_lector: 312
 ocr: mitossupersticio00pareuoft_djvu.xml
 confianza_paginas: 0
-derechos: por verificar
+derechos: 'probable dominio público: publicado en 1920; en EE. UU. es de dominio público todo lo publicado hasta 1930. En Bolivia rigen 50 años tras la muerte del autor: falta confirmar el año de su muerte.'
 pilar: folklore boliviano (1920)
 dudas:
 - 'archive.org no declara su situación de derechos: comprobar el dominio público por la fecha y el autor.'

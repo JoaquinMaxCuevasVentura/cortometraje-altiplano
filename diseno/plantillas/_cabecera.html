@@ -1,0 +1,8 @@
+<style>
+@page {
+  @top-left { content: "{{ cabecera[0] }}\a0 \a0 \a0 \a0 \a0 \a0 {{ cabecera[1] }}"; }
+  @top-center { content: "{{ cabecera[2] }}"; }
+  @top-right { content: "{{ cabecera[3] }}"; }
+  @bottom-left { content: counter(page, decimal-leading-zero) "\a0 \a0 \a0 \a0 {{ cabecera[2]|upper }}"; }
+}
+</style>

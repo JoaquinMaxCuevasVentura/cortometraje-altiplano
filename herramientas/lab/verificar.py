@@ -22,7 +22,7 @@ OBLIGATORIAS = ("codigo", "tipo", "titulo", "fecha", "estado")
 
 def _md_de(carpeta: Path):
     for md in sorted(carpeta.rglob("*.md")):
-        if "_cache" in md.parts or md.name in ("LEEME.md", "indice.md", "candidatas.md"):
+        if "_cache" in md.parts or md.name.startswith("_") or md.name in ("LEEME.md", "indice.md", "candidatas.md"):
             continue
         yield md
 

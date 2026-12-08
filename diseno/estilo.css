@@ -1,12 +1,11 @@
-/* Línea gráfica del laboratorio · ver diseno/LINEA_GRAFICA.md
-   Tres registros, cada uno con una función:
-   serif   (EB Garamond)   la fuente: títulos, nombres, citas
-   grotesca (Inter)        el análisis: cuerpo, tablas, cifras, numeración
-   mono    (Courier Prime) el dato: códigos, hojas, URL, órdenes; y el guion
-   Un solo color además de la tinta: el amarillo, reservado a las dudas. */
+/* Línea gráfica del laboratorio, versión 2 · ver diseno/LINEA_GRAFICA.md
+   Hoja blanca y márgenes pequeños, como las referencias 2 (informe con cifras)
+   y 3 (dossier mecanografiado). Dos registros, cada uno con su función:
+   grotesca (Inter)        el análisis: cuerpo, títulos, cifras, numeración
+   mono    (Courier Prime) el dato: cabecera, códigos, hojas, URL, órdenes; y el guion
+   Un solo color además de la tinta: el amarillo, reservado a las dudas.
+   Rejilla de dos mitades: códigos y datos a la izquierda, títulos desde la mitad. */
 
-@font-face { font-family: "EB Garamond"; src: url("tipos/EBGaramond-Variable.ttf"); font-weight: 400 800; }
-@font-face { font-family: "EB Garamond"; src: url("tipos/EBGaramond-Italic-Variable.ttf"); font-weight: 400 800; font-style: italic; }
 @font-face { font-family: "Inter"; src: url("tipos/Inter-Variable.ttf"); font-weight: 100 900; }
 @font-face { font-family: "Inter"; src: url("tipos/Inter-Italic-Variable.ttf"); font-weight: 100 900; font-style: italic; }
 @font-face { font-family: "Courier Prime"; src: url("tipos/CourierPrime-Regular.ttf"); }
@@ -14,126 +13,110 @@
 @font-face { font-family: "Courier Prime"; src: url("tipos/CourierPrime-Italic.ttf"); font-style: italic; }
 
 :root {
-  --papel: #ECECE8;
-  --tinta: #141414;
-  --gris: #74746D;
-  --fantasma: #B7B7B0;
-  --filete: #B9B9B2;
-  --amarillo: #EFF07A;
-  --serif: "EB Garamond", "Liberation Serif", serif;
+  --tinta: #111111;
+  --gris: #8A8A86;
+  --fantasma: #C4C4C0;
+  --filete: #CFCFCB;
+  --amarillo: #F2F27A;
   --grotesca: "Inter", "Liberation Sans", sans-serif;
   --mono: "Courier Prime", "Liberation Mono", monospace;
-  --colgado: 30mm;              /* columna donde cuelgan los números (A, A 1) */
+  --medio: 50%;
 }
 
+/* Márgenes pequeños; la cabecera mecanografiada se repite en cada página (ref. 3). */
 @page {
   size: A4;
-  margin: 17mm 14mm 16mm 14mm;
-  background: #ECECE8;
-  @top-left { content: counter(page); font: 400 8pt var(--grotesca); color: var(--tinta); vertical-align: bottom; padding-bottom: 3mm; }
-  @bottom-left { content: "Laboratorio · " counter(page) " / " counter(pages); font: 7pt var(--mono); color: var(--gris); }
+  margin: 13mm 9mm 12mm 9mm;
+  @top-left { font: 7.6pt "Courier Prime", monospace; color: #111; vertical-align: bottom; padding-bottom: 2.5mm; }
+  @top-center { font: 7.6pt "Courier Prime", monospace; color: #111; vertical-align: bottom; padding-bottom: 2.5mm; }
+  @top-right { font: 7.6pt "Courier Prime", monospace; color: #111; vertical-align: bottom; padding-bottom: 2.5mm; }
+  @bottom-left { content: counter(page, decimal-leading-zero); font: 7.6pt "Courier Prime", monospace; color: #111; vertical-align: top; padding-top: 2.5mm; }
 }
-@page :first { @top-left { content: none; } }
 
 * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-html { background: var(--papel); }
-body { margin: 0; color: var(--tinta); font: 400 9.4pt/1.42 var(--grotesca); font-feature-settings: "tnum" 0, "ss01" 0; }
-a { color: inherit; text-decoration-thickness: .4pt; text-underline-offset: 1.5pt; }
+html, body { background: #fff; }
+body { margin: 0; color: var(--tinta); font: 400 8.8pt/1.34 var(--grotesca); hyphens: auto; }
+a { color: inherit; text-decoration-thickness: .4pt; text-underline-offset: 1.4pt; }
 
-/* ---------- Franja de cabecera: año · proyecto · tipo · código (ref. 3) */
-.cabecera {
-  display: grid; grid-template-columns: 18mm 1fr 34mm 26mm; gap: 4mm;
-  font: 8pt/1.2 var(--mono); padding-bottom: 2.2mm; border-bottom: .35pt solid var(--tinta);
-}
-.cabecera span:last-child { text-align: right; }
+/* ---------- Encabezado del documento (ref. 2): ficha a la izquierda, título desde la mitad */
+.portada { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; padding-top: 1mm; margin-bottom: 9mm; }
+.portada h1 { grid-column: 2; grid-row: 1; margin: 0; font: 400 19pt/1.1 var(--grotesca); letter-spacing: -.012em; }
+.ficha { grid-column: 1; grid-row: 1; margin: 0; display: grid; grid-template-columns: 26mm 1fr; row-gap: .4mm; align-content: start; font: 7.8pt/1.35 var(--mono); }
+.ficha dd { margin: 0; }
 
-/* ---------- Lomo vertical (ref. 1, «SHARED MATTER»): en la franja libre de la derecha */
-.lomo {
-  position: fixed; left: 182mm; top: 42mm; transform: rotate(90deg); transform-origin: left top;
-  font: 6.5pt var(--serif); letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; color: var(--tinta);
-}
+/* ---------- Las tres preguntas: clave a la izquierda, respuesta desde la mitad */
+.preguntas { margin: 0 0 7mm; }
+.preguntas .fila { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; padding: 1.6mm 0; }
+.preguntas .clave { font: 7.8pt/1.4 var(--mono); }
+.preguntas .texto { font: 9.4pt/1.34 var(--grotesca); }
 
-/* ---------- Ficha (ref. 1): etiquetas en versalitas; el título se imprime encima */
-.ficha { position: relative; max-width: 166mm; display: grid; grid-template-columns: var(--colgado) 1fr 62mm; margin: 9mm 0 7mm; min-height: 24mm; }
-.ficha .etiquetas { grid-column: 1; font: 6.6pt/1.62 var(--serif); letter-spacing: .06em; text-transform: uppercase; }
-.ficha .etiquetas span { display: block; }
-.ficha h1 {
-  position: absolute; left: 12mm; top: -2.4mm; margin: 0; max-width: 112mm;
-  font: 400 25pt/1.02 var(--serif); letter-spacing: -.005em; mix-blend-mode: multiply;
-}
-.ficha .valores { grid-column: 3; text-align: center; font: 400 10.5pt/1.2 var(--serif); font-variant-numeric: oldstyle-nums; }
-.ficha .valores span { display: block; }
-.ficha .hueco { grid-column: 2; }
-
-/* ---------- Las tres preguntas (ref. 2: código a la izquierda, texto a la derecha) */
-.preguntas { max-width: 166mm; margin: 0 0 6mm; border-top: .35pt solid var(--filete); }
-.preguntas .fila { display: grid; grid-template-columns: var(--colgado) 1fr; padding: 2.2mm 0; border-bottom: .35pt solid var(--filete); }
-.preguntas .clave { font: 6.6pt/1.9 var(--serif); letter-spacing: .06em; text-transform: uppercase; }
-.preguntas .texto { font: 9pt/1.4 var(--grotesca); }
-
-/* ---------- Dudas: tarjetas amarillas (ref. 3, «01 CO-ORGANIZER») */
-.dudas { max-width: 166mm; display: flex; flex-wrap: wrap; gap: 4mm; margin: 0 0 7mm var(--colgado); }
+/* ---------- Dudas: tarjetas amarillas cuadradas (ref. 3, «01 CO-ORGANIZER») */
+.dudas { display: flex; flex-wrap: wrap; gap: 4mm; margin: 0 0 8mm calc(50% + 3mm); }
 .dudas .tarjeta {
-  width: 52mm; min-height: 38mm; padding: 2.6mm 3mm; background: var(--amarillo);
+  width: 44mm; min-height: 44mm; padding: 2.4mm 2.6mm; background: var(--amarillo);
   display: flex; flex-direction: column; justify-content: space-between; break-inside: avoid;
 }
-.dudas .tarjeta .n { font: 8pt var(--mono); }
-.dudas .tarjeta .t { font: 7.4pt/1.32 var(--mono); margin: 2mm 0; }
-.dudas .tarjeta .rol { font: 6.4pt var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.dudas .tarjeta .n, .dudas .tarjeta .rol { font: 7.4pt var(--mono); }
+.dudas .tarjeta .rol { text-transform: uppercase; letter-spacing: .04em; }
+.dudas .tarjeta .t { font: 7.2pt/1.3 var(--mono); margin: 2mm 0; overflow-wrap: anywhere; }
 
-/* ---------- Cuerpo (ref. 2): columna de texto con números colgados */
-.cuerpo { padding-left: var(--colgado); max-width: 166mm; }
+/* ---------- Cuerpo (ref. 2): tramos a dos columnas; títulos y tablas a todo el ancho */
+.cuerpo .columnas { column-count: 2; column-gap: 6mm; }
+.cuerpo > :first-child, .cuerpo .columnas > :first-child { margin-top: 0; }
 .cuerpo p { margin: 0; }
-.cuerpo p + p { text-indent: 1.4em; }
-.cuerpo h2, .cuerpo h3, .cuerpo h4 { position: relative; break-after: avoid; font-weight: 500; margin: 6mm 0 2.2mm; }
-.cuerpo h2 { font-size: 11pt; line-height: 1.25; padding-top: 2mm; border-top: .35pt solid var(--tinta); }
-.cuerpo h3 { font-size: 9.4pt; margin-top: 4.5mm; }
-.cuerpo h4 { font-size: 9.4pt; font-weight: 400; font-style: italic; }
-.cuerpo .num { position: absolute; left: calc(-1 * var(--colgado)); font-weight: 400; }
-.cuerpo h2 + p, .cuerpo h3 + p { text-indent: 0; }
-.cuerpo ul, .cuerpo ol { margin: 1.6mm 0 1.6mm 0; padding-left: 4.5mm; }
-.cuerpo li { margin: .6mm 0; }
+.cuerpo p + p { text-indent: 1.3em; }
+.cuerpo h2, .cuerpo h3 {
+  display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm;
+  font: 400 9.4pt/1.3 var(--grotesca); margin: 7mm 0 4mm; break-after: avoid;
+}
+.cuerpo h3 { margin: 4mm 0 3mm; }
+.cuerpo h2 .num, .cuerpo h3 .num { grid-column: 1; }
+.cuerpo h2 .tit, .cuerpo h3 .tit { grid-column: 2; }
+.cuerpo h4 { font: italic 400 8.8pt/1.34 var(--grotesca); margin: 3mm 0 1mm; break-after: avoid; }
+.cuerpo h2 + p, .cuerpo h3 + p, .cuerpo h4 + p { text-indent: 0; }
+.cuerpo ul, .cuerpo ol { margin: 1.4mm 0; padding-left: 4.2mm; }
+.cuerpo li { margin: .5mm 0; }
 .cuerpo ul { list-style: none; }
-.cuerpo ul > li::before { content: "–"; position: absolute; margin-left: -4.5mm; }
-.cuerpo blockquote { margin: 2.6mm 0 2.6mm 6mm; font: 400 11pt/1.32 var(--serif); }
-.cuerpo blockquote p + p { text-indent: 0; margin-top: 1.4mm; }
-.cuerpo blockquote.duda { margin: 3mm 0; padding: 2.6mm 3mm; background: var(--amarillo); font: 7.8pt/1.38 var(--mono); break-inside: avoid; }
-.cuerpo code { font: 8.3pt var(--mono); }
-.cuerpo pre { font: 7.8pt/1.35 var(--mono); padding: 1.6mm 0 1.6mm 3mm; border-left: .35pt solid var(--tinta); white-space: pre-wrap; margin: 2.4mm 0; }
+.cuerpo ul > li::before { content: "–"; position: absolute; margin-left: -4.2mm; }
+.cuerpo blockquote { margin: 2.2mm 0 2.2mm 5mm; font: 400 9.6pt/1.32 var(--grotesca); break-inside: avoid; }
+.cuerpo blockquote p + p { text-indent: 0; margin-top: 1.2mm; }
+.cuerpo blockquote.duda { margin: 2.6mm 0; padding: 2.4mm 2.8mm; background: var(--amarillo); font: 7.6pt/1.36 var(--mono); }
+.cuerpo code { font: 8pt var(--mono); }
+.cuerpo pre { font: 7.6pt/1.34 var(--mono); margin: 2mm 0; padding: 0; white-space: pre-wrap; break-inside: avoid; }
 .cuerpo pre code { font: inherit; }
-.cuerpo table { border-collapse: collapse; width: 100%; margin: 2.6mm 0 3.4mm; font: 8pt/1.32 var(--grotesca); font-variant-numeric: tabular-nums; }
-.cuerpo th { font: 6.4pt/1.4 var(--serif); letter-spacing: .06em; text-transform: uppercase; text-align: left; color: var(--tinta); padding: 1mm 2mm 1mm 0; border-bottom: .35pt solid var(--tinta); }
-.cuerpo td { padding: 1.1mm 2.4mm 1.1mm 0; vertical-align: top; border-bottom: .35pt solid var(--filete); }
-.cuerpo td:first-child { white-space: nowrap; }
-.cuerpo hr { border: 0; border-top: .35pt solid var(--filete); margin: 5mm 0; }
-.cuerpo del, .fantasma { color: var(--fantasma); }
+.cuerpo table { border-collapse: collapse; width: 100%; margin: 2mm 0 5mm; font: 8.2pt/1.32 var(--grotesca); font-variant-numeric: tabular-nums; }
+.cuerpo table.cifras { width: calc(50% - 3mm); margin-left: calc(50% + 3mm); }
+.cuerpo th { font: 7.4pt/1.35 var(--mono); text-align: left; font-weight: 400; padding: 0 3mm 1.2mm 0; }
+.cuerpo td { padding: .6mm 3mm .6mm 0; vertical-align: top; }
+.cuerpo tr + tr td { border-top: .3pt solid var(--filete); }
+.cuerpo hr { border: 0; margin: 4mm 0; }
+.cuerpo del, .fantasma { color: var(--fantasma); text-decoration: none; }
 .cuerpo img { max-width: 100%; }
-.cuerpo .footnotes { font-size: 7.6pt; color: var(--gris); }
+.cuerpo .footnotes { font-size: 7.4pt; color: var(--gris); }
 
-.pie { margin-top: 10mm; padding-top: 2mm; border-top: .35pt solid var(--filete); padding-left: var(--colgado); font: 6.8pt/1.4 var(--mono); color: var(--gris); }
+.pie { margin-top: 9mm; display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; font: 7pt/1.4 var(--mono); color: var(--gris); }
 
 /* ---------- Lámina (comparativa o de evidencia) */
-body.lamina .lomo { left: auto; right: -6mm; }
-body.lamina .cabecera { grid-template-columns: 18mm 1fr 34mm 30mm; }
-body.lamina .encabezado { display: grid; grid-template-columns: 1fr 150mm; gap: 10mm; margin: 6mm 0 6mm; align-items: start; }
-body.lamina h1 { font: 400 26pt/1.02 var(--serif); margin: 0; }
-body.lamina .encabezado .para { font: 7pt/1.4 var(--mono); margin-top: 2mm; }
-body.lamina .tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; font: 7.2pt/1.36 var(--grotesca); }
-body.lamina .tres b { display: block; font: 6.2pt var(--serif); letter-spacing: .06em; text-transform: uppercase; font-weight: 400; margin-bottom: .8mm; }
-body.lamina .rejilla { display: grid; gap: 8mm; align-items: start; }
+body.lamina .encabezado { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; margin-bottom: 7mm; align-items: start; }
+body.lamina h1 { font: 400 22pt/1.06 var(--grotesca); letter-spacing: -.012em; margin: 0; }
+body.lamina .encabezado .para { font: 7.6pt/1.4 var(--mono); margin-top: 2mm; }
+body.lamina .tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; font: 7.6pt/1.34 var(--grotesca); }
+body.lamina .tres b { display: block; font: 7pt var(--mono); font-weight: 400; margin-bottom: 1mm; }
+body.lamina .rejilla { display: grid; gap: 7mm; align-items: start; }
 body.lamina figure { margin: 0; break-inside: avoid; }
 body.lamina figure.destacada { grid-row: span 3; }
-body.lamina figure img { display: block; max-width: 100%; max-height: 165mm; background: #fff; }
+body.lamina figure img { display: block; max-width: 100%; max-height: 178mm; }
 body.lamina figcaption { margin-top: 2mm; font: 7.2pt/1.4 var(--mono); }
 body.lamina figcaption .url { font-size: 6.4pt; word-break: break-all; color: var(--gris); }
-body.lamina .nota { font: 400 10.5pt/1.32 var(--serif); max-width: 200mm; margin-top: 6mm; }
+body.lamina .nota { font: 400 9.6pt/1.34 var(--grotesca); width: 50%; margin: 6mm 0 0 50%; padding-left: 4mm; }
 .marca { background: var(--amarillo); padding: 0 1mm; }
 
 /* ---------- Hoja de contactos */
-body.hoja .rejilla { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4mm 3mm; align-items: start; margin-top: 5mm; }
+body.hoja .encabezado { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; margin-bottom: 6mm; }
+body.hoja h1 { grid-column: 2; font: 400 16pt/1.1 var(--grotesca); margin: 0; }
+body.hoja .para { grid-column: 1; grid-row: 1; font: 7.6pt/1.4 var(--mono); }
+body.hoja .rejilla { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5mm 3mm; align-items: start; }
 body.hoja figure { margin: 0; break-inside: avoid; }
-body.hoja figure img { display: block; width: 100%; background: #fff; }
-body.hoja figcaption { font: 6.4pt/1.3 var(--mono); margin-top: 1mm; }
-body.hoja h1 { font: 400 20pt/1.05 var(--serif); margin: 6mm 0 2mm; }
-body.hoja .para { font: 7pt var(--mono); }
-body.hoja .procedencia { margin-top: 6mm; font: 6.2pt/1.45 var(--mono); color: var(--gris); word-break: break-all; columns: 2; column-gap: 8mm; }
+body.hoja figure img { display: block; width: 100%; }
+body.hoja figcaption { font: 6.6pt/1.3 var(--mono); margin-top: 1.2mm; }
+body.hoja .procedencia { margin-top: 7mm; font: 6.2pt/1.45 var(--mono); color: var(--gris); word-break: break-all; columns: 2; column-gap: 6mm; }
