@@ -1,0 +1,26 @@
+{
+ "codigo": "C-0003",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "P-000",
+ "n": 526,
+ "hoja": 527,
+ "pagina_impresa": "23",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "vocabulariodelal00bert",
+ "region": "hoja completa",
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/full/1100,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+ "pagina_automatica": "23",
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  1100,
+  1515
+ ],
+ "sha256": "ec3c6af60d4b1698e44c3e516327c91018c5d03d5bade0b2f1b4bdb5a3e7925f",
+ "nota": "Hoja completa, para el contexto de la entrada.",
+ "dudas": [],
+ "fecha": "2026-12-08T05:38:26+00:00",
+ "herramienta": "lab 0.1.0 (commit 0be679c)"
+}

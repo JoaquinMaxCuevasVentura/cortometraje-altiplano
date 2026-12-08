@@ -1,0 +1,161 @@
+{
+ "fuente": "F-001",
+ "identificador": "vocabulariodelal00bert",
+ "consulta": "supersticion",
+ "parametros": {
+  "difuso": 2,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "vocabulariodelal00bert_djvu.xml",
+ "fecha": "2026-12-08T05:37:24+00:00",
+ "herramienta": "lab 0.1.0 (commit 0be679c)",
+ "total": 8,
+ "hallazgos": [
+  {
+   "n": 469,
+   "hoja": 470,
+   "distancia": 1,
+   "texto": "tab Superrticion:",
+   "contexto": "Vraqaena pauraa' p>i,vcl Alakh fllakhapa.. , - RA P. DEL tab Superrticion: Laycarín*. Suplir lo que falta: Pbuccath*. Suplírpor otro yendoa algún",
+   "caja": [
+    1637,
+    375,
+    2284,
+    511
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "440",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n469/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0470.jp2/1517,255,887,376/1000,/0/default.jpg"
+  },
+  {
+   "n": 469,
+   "hoja": 470,
+   "distancia": 1,
+   "texto": "Superrticion:",
+   "contexto": "pauraa' p>i,vcl Alakh fllakhapa.. , - RA P. DEL tab Superrticion: Laycarín*. Suplir lo que falta: Pbuccath*. Suplírpor otro yendoa algún",
+   "caja": [
+    1637,
+    446,
+    2218,
+    511
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "440",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n469/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0470.jp2/1517,326,821,305/1000,/0/default.jpg"
+  },
+  {
+   "n": 218,
+   "hoja": 219,
+   "distancia": 2,
+   "texto": "a fuperrticion.",
+   "contexto": "anima- nacataqui harappattíña vcti^o de otra manera qoe no huela a fuperrticion. Día del jiiyzio: TarJpaña:vel Cchina vru. Dibuxar: Quell€atha,vcl Tulipa, ínaqui.quellcatha.",
+   "caja": [
+    1010,
+    2417,
+    1798,
+    2522
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "189",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n218/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0219.jp2/890,2297,1028,345/1000,/0/default.jpg"
+  },
+  {
+   "n": 218,
+   "hoja": 219,
+   "distancia": 2,
+   "texto": "fuperrticion.",
+   "contexto": "nacataqui harappattíña vcti^o de otra manera qoe no huela a fuperrticion. Día del jiiyzio: TarJpaña:vel Cchina vru. Dibuxar: Quell€atha,vcl Tulipa, ínaqui.quellcatha.",
+   "caja": [
+    1010,
+    2452,
+    1333,
+    2522
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "189",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n218/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0219.jp2/890,2332,563,310/1000,/0/default.jpg"
+  },
+  {
+   "n": 466,
+   "hoja": 467,
+   "distancia": 2,
+   "texto": "Collu famcatha,esfuperftícion.",
+   "contexto": "Soñar faeno qoedizen es feñal q conuiene dexar la ida: Collu famcatha,esfuperftícion. Soñar q cayo en el aguaique ma- to,que peco &c.Samcana",
+   "caja": [
+    136,
+    2540,
+    925,
+    2676
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "437",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n466/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0467.jp2/16,2420,1029,376/1000,/0/default.jpg"
+  },
+  {
+   "n": 466,
+   "hoja": 467,
+   "distancia": 2,
+   "texto": "famcatha,esfuperftícion.",
+   "contexto": "faeno qoedizen es feñal q conuiene dexar la ida: Collu famcatha,esfuperftícion. Soñar q cayo en el aguaique ma- to,que peco &c.Samcana",
+   "caja": [
+    136,
+    2609,
+    784,
+    2676
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "437",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n466/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0467.jp2/16,2489,888,307/1000,/0/default.jpg"
+  },
+  {
+   "n": 746,
+   "hoja": 747,
+   "distancia": 2,
+   "texto": "muchas fuperrticiones.",
+   "contexto": "la oiU'^ gerpariadosde vn parto,y p*' ra remedio dello tenia muchas fuperrticiones. - Pachathi: Piedra de veííojCozi- da opor cozer. i- Y",
+   "caja": [
+    972,
+    1548,
+    1780,
+    1681
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "243",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n746/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0747.jp2/852,1428,1048,373/1000,/0/default.jpg"
+  },
+  {
+   "n": 746,
+   "hoja": 747,
+   "distancia": 2,
+   "texto": "fuperrticiones.",
+   "contexto": "oiU'^ gerpariadosde vn parto,y p*' ra remedio dello tenia muchas fuperrticiones. - Pachathi: Piedra de veííojCozi- da opor cozer. i- Y",
+   "caja": [
+    972,
+    1614,
+    1772,
+    1681
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "243",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n746/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0747.jp2/852,1494,1040,307/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

@@ -3,7 +3,7 @@ codigo: P-000
 tipo: prueba
 titulo: Calibración. ¿Encuentra la herramienta una entrada conocida del Bertonio de 1612?
 fecha: '2026-12-08'
-estado: preregistrada
+estado: cerrada
 contraste: viabilidad técnica
 fuentes: [F-001]
 ejecuta: Claude; el autor confirma la lectura de la página impresa
@@ -58,3 +58,7 @@ La apacheta tampoco es un ejemplo cualquiera: es el montón que crece en los cam
 - **Si pasa:** en impresos coloniales se busca en el OCR con `--difuso` y `--antiguo`, y toda coincidencia se lee en la imagen antes de citarla.
 - **Si falla:** en impresos coloniales se navega a ojo por los encabezados de columna del diccionario, con una tabla de encabezados por hoja. El OCR queda solo como pista y un «no aparece» no prueba nada.
 - **Página impresa:** si archive.org no la da o no coincide, se lee siempre en la imagen y se anota con `--pagina`. Ninguna cita lleva una página que nadie leyó.
+
+---
+
+**Cierre, 8 de diciembre de 2026.** Ejecutada tal como se preregistró. Resultado en `resultado.md`. Este protocolo no se reescribe: solo cambió su estado.

@@ -1,0 +1,38 @@
+{
+ "codigo": "C-0002",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "P-000",
+ "n": 526,
+ "hoja": 527,
+ "pagina_impresa": "23",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "vocabulariodelal00bert",
+ "region": {
+  "x": 1560,
+  "y": 330,
+  "ancho": 540,
+  "alto": 130,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2574,
+   3543
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/1560,330,540,130/800,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+ "pagina_automatica": "23",
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  800,
+  192
+ ],
+ "sha256": "697939abf44c0b5177fa49afee9aec3255d1285aa6982bef7931103feb72ca84",
+ "nota": "Titulillo con el número de página impreso (23, segunda parte).",
+ "dudas": [
+  "Tipo gastado en el número: la lectura 23 es de Claude y la confirma el autor."
+ ],
+ "fecha": "2026-12-08T05:38:25+00:00",
+ "herramienta": "lab 0.1.0 (commit 0be679c)"
+}

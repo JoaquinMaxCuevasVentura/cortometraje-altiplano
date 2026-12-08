@@ -7,7 +7,6 @@
 .rejilla { grid-template-columns: repeat({{ columnas }}, 1fr); }
 </style></head>
 <body class="lamina">
-<div class="lomo">{{ proyecto }} · lámina</div>
 <header class="cabecera">{% for c in cabecera %}<span>{{ c }}</span>{% endfor %}</header>
 <section class="encabezado">
   <div><h1>{{ titulo }}</h1><div class="para">para {{ para }}</div></div>
@@ -15,7 +14,7 @@
 </section>
 <section class="rejilla">
 {% for it in items %}
-  <figure>
+  <figure{% if destacar and loop.first %} class="destacada"{% endif %}>
     <img src="{{ it.imagen }}" alt="{{ it.codigo }}">
     <figcaption>
       {{ it.codigo }} · {{ it.fuente }} · hoja {{ it.hoja }} (n{{ it.n }})<br>

@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0001",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "P-000",
+ "n": 526,
+ "hoja": 527,
+ "pagina_impresa": "23",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "vocabulariodelal00bert",
+ "region": {
+  "x": 1020,
+  "y": 835,
+  "ancho": 940,
+  "alto": 215,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2574,
+   3543
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/1020,835,940,215/1600,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+ "pagina_automatica": "23",
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  1600,
+  366
+ ],
+ "sha256": "0a6ce1248ce554e2b46e178b6003253437c43b08a5eb785bb7bbfef086504aad",
+ "nota": "Entrada Apachita, columna derecha, tres líneas. Hallada por la consulta 1 en el puesto 1.",
+ "dudas": [],
+ "fecha": "2026-12-08T05:38:09+00:00",
+ "herramienta": "lab 0.1.0 (commit 0be679c)"
+}

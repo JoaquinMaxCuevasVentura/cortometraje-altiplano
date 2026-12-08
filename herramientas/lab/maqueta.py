@@ -115,7 +115,7 @@ def _captura(codigo: str) -> dict:
 
 def lamina(capturas: list[str], *, titulo: str, para: str, codigo: str | None = None,
            nota: str = "", columnas: int = 2, formato: str = "A3 landscape",
-           items_extra: list[dict] | None = None) -> tuple[Path, Path]:
+           items_extra: list[dict] | None = None, destacar: bool = False) -> tuple[Path, Path]:
     """Lámina comparativa o de evidencia. Devuelve (pdf, png)."""
     meta_para = fichas.exigir_tres_preguntas(para)
     codigo = codigo or fichas.siguiente_codigo("L")
@@ -124,7 +124,7 @@ def lamina(capturas: list[str], *, titulo: str, para: str, codigo: str | None = 
     ctx = _comun(meta) | {
         "titulo": titulo, "codigo": codigo, "para": para, "nota": nota,
         "preguntas": [(e, meta_para.get(k)) for e, k in PREGUNTAS],
-        "items": items, "columnas": columnas, "formato": formato,
+        "items": items, "columnas": columnas, "formato": formato, "destacar": destacar,
     }
     return _render("lamina.html", ctx, codigo, titulo, meta | {"capturas": capturas, "titulo": titulo})
 

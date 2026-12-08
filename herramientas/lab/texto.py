@@ -104,6 +104,7 @@ def buscar(indice: Path, consulta: str, *, difuso: int = 0, parcial: bool = Fals
             ini, fin = tramo[0], tramo[-1]
             cajas = [palabras[i][1:5] for i in tramo]
             hallazgos.append({
+                "tramo": [ini, fin],
                 "n": hoja["n"], "hoja": hoja["hoja"],
                 "distancia": total,
                 "texto": " ".join(palabras[i][0] for i in tramo),
@@ -111,10 +112,15 @@ def buscar(indice: Path, consulta: str, *, difuso: int = 0, parcial: bool = Fals
                 "caja": [min(c[0] for c in cajas), min(c[1] for c in cajas), max(c[2] for c in cajas), max(c[3] for c in cajas)],
                 "ancho_hoja": hoja["ancho"], "alto_hoja": hoja["alto"],
             })
-    # Una misma palabra puede encajar sola y unida a la siguiente: se queda la mejor.
-    unicos = {}
+    # Una misma palabra puede encajar sola y unida a la vecina: si dos coincidencias
+    # de la misma hoja comparten palabras, queda la de menor distancia y tramo más corto.
+    # (Corregido después de P-000, donde una línea salía dos veces.)
+    hallazgos.sort(key=lambda h: (h["n"], h["distancia"], h["tramo"][1] - h["tramo"][0]))
+    unicos, tomados = [], {}
     for h in hallazgos:
-        clave = (h["n"], tuple(h["caja"][:2]))
-        if clave not in unicos or h["distancia"] < unicos[clave]["distancia"]:
-            unicos[clave] = h
-    return sorted(unicos.values(), key=lambda h: (h["distancia"], h["n"]))
+        ocupados = tomados.setdefault(h["n"], [])
+        if any(not (h["tramo"][1] < a or h["tramo"][0] > b) for a, b in ocupados):
+            continue
+        ocupados.append(tuple(h["tramo"]))
+        unicos.append(h)
+    return sorted(unicos, key=lambda h: (h["distancia"], h["n"]))

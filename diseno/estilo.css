@@ -122,6 +122,7 @@ body.lamina .tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4
 body.lamina .tres b { display: block; font: 6.2pt var(--serif); letter-spacing: .06em; text-transform: uppercase; font-weight: 400; margin-bottom: .8mm; }
 body.lamina .rejilla { display: grid; gap: 8mm; align-items: start; }
 body.lamina figure { margin: 0; break-inside: avoid; }
+body.lamina figure.destacada { grid-row: span 3; }
 body.lamina figure img { display: block; max-width: 100%; max-height: 165mm; background: #fff; }
 body.lamina figcaption { margin-top: 2mm; font: 7.2pt/1.4 var(--mono); }
 body.lamina figcaption .url { font-size: 6.4pt; word-break: break-all; color: var(--gris); }

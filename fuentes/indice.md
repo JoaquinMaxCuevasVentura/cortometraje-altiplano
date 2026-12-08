@@ -1,0 +1,10 @@
+`2026 · Cortometraje Altiplano · Índice · fuentes`
+
+# Índice de fuentes
+
+Generado con `./lab indice`. No se edita a mano.
+
+| Código | Autor | Título | Fecha | Acceso | Pilar | Dudas |
+|---|---|---|---|---|---|---:|
+| [F-001](F-001_bertonio_1612_vocabulario_aymara.md) | Bertonio, Ludovico, 1555-1628 | Vocabulario de la lengua aymara. Primera parte | 1612 | abierto | aymara colonial (léxico) | 3 |
+| [F-002](F-002_paredes_1920_mitos_supersticiones.md) | Paredes, Manuel Rigoberto | Mitos, supersticiones y supervivencias populares de Bolivia | 1920 | abierto | folklore boliviano (1920) | 3 |

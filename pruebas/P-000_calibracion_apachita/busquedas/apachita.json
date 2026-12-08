@@ -1,0 +1,917 @@
+{
+ "fuente": "F-001",
+ "identificador": "vocabulariodelal00bert",
+ "consulta": "apachita",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "vocabulariodelal00bert_djvu.xml",
+ "fecha": "2026-12-08T05:37:14+00:00",
+ "herramienta": "lab 0.1.0 (commit 0be679c)",
+ "total": 50,
+ "hallazgos": [
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 0,
+   "texto": "enuejecer. Apachita,",
+   "contexto": "Ser y n vieja. Apachiptatha, apachit-kharha; apackíquiptatha, apachicatha; Ser viejajO enuejecer. Apachita, Montón depíedras, qpor fuperílicion van hazíédo los camínantes,y los adoran.",
+   "caja": [
+    1056,
+    782,
+    1685,
+    912
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/936,662,869,370/1000,/0/default.jpg"
+  },
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 0,
+   "texto": "Apachita,",
+   "contexto": "y n vieja. Apachiptatha, apachit-kharha; apackíquiptatha, apachicatha; Ser viejajO enuejecer. Apachita, Montón depíedras, qpor fuperílicion van hazíédo los camínantes,y los adoran.",
+   "caja": [
+    1056,
+    847,
+    1392,
+    912
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/936,727,576,305/1000,/0/default.jpg"
+  },
+  {
+   "n": 611,
+   "hoja": 612,
+   "distancia": 0,
+   "texto": "apa- chitas",
+   "contexto": "boca,y mafcarla. Hacchucatatha: Pegar coca maf- , Críela conlasmanos enlas apa- chitas y mochaderos. £s gran- .difsima fupertlicíon. Haccherfutha: Sacar coca delabo",
+   "caja": [
+    749,
+    2077,
+    1545,
+    2181
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "108",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n611/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0612.jp2/629,1957,1036,344/1000,/0/default.jpg"
+  },
+  {
+   "n": 33,
+   "hoja": 34,
+   "distancia": 1,
+   "texto": "Apachi naca-",
+   "contexto": "grande. Haccha ph* p^ntata. Abolladura peq^ieña.-Hisfcapha* phantata. ' Aboiorio. Achaehinara Apachi naca- • Af>t)mïnar. Hakh^tataíia. AbomiaaifoHakhotata, vel hik hocaHí\" Aborain.ible. Hakhntana. Abominable",
+   "caja": [
+    1739,
+    2053,
+    2559,
+    2179
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n33/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0034.jp2/1619,1933,955,366/1000,/0/default.jpg"
+  },
+  {
+   "n": 36,
+   "hoja": 37,
+   "distancia": 1,
+   "texto": "apachi. Abundar",
+   "contexto": "ic madre. MarmVächÄ- Abuela de padre, « mic(rc.Chfl- cha apachi,Riarmi apachi. Abundar eariqae^AB: Cuna ma nan'i canquimananiTha. jAbujídante tierra de coraiiJa. Makani",
+   "caja": [
+    108,
+    1616,
+    871,
+    1732
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n36/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0037.jp2/0,1496,991,356/1000,/0/default.jpg"
+  },
+  {
+   "n": 84,
+   "hoja": 85,
+   "distancia": 1,
+   "texto": "prcdicar:&€. Mahachitana,.",
+   "contexto": "rticula hacl^»A iiitei'püiííla:vg. Antojofemc de ir , de jiT»ar, de prcdicar:&€. Mahachitana,. anat^hachítanajfcríMohacbi- tana:vfandadctranfícion. El que tiene antojo afsi de ír^ ^C.",
+   "caja": [
+    125,
+    2197,
+    904,
+    2269
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "55",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n84/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0085.jp2/5,2077,1019,312/1000,/0/default.jpg"
+  },
+  {
+   "n": 84,
+   "hoja": 85,
+   "distancia": 1,
+   "texto": "Mahachitana,.",
+   "contexto": "hacl^»A iiitei'püiííla:vg. Antojofemc de ir , de jiT»ar, de prcdicar:&€. Mahachitana,. anat^hachítanajfcríMohacbi- tana:vfandadctranfícion. El que tiene antojo afsi de ír^ ^C.",
+   "caja": [
+    517,
+    2206,
+    904,
+    2269
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "55",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n84/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0085.jp2/397,2086,627,303/1000,/0/default.jpg"
+  },
+  {
+   "n": 193,
+   "hoja": 194,
+   "distancia": 1,
+   "texto": "nada.Koma pachajtaqqae",
+   "contexto": "colloro, vtavtai-o kachachafi. f Ybluaa.Pha- lihíikachachaíi. ,1 Darlo todoíÍM dexar nada.Koma pachajtaqqae pacha KomoTii- r api tha. Dar vídc Diiiídir, Repartir. Dar",
+   "caja": [
+    1781,
+    1438,
+    2568,
+    1557
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n193/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0194.jp2/1661,1318,913,359/1000,/0/default.jpg"
+  },
+  {
+   "n": 227,
+   "hoja": 228,
+   "distancia": 1,
+   "texto": "rié^'Ci. pLtrabieiHayapachataqtiivt",
+   "contexto": "V juir deila nuaera^Hani ba- ya pacha acá ha tn^ laranaOjjLie- rié^'Ci. .. ^ pLtrabieiHayapachataqtiivt Utp. Lavis Deo Virgiiúquc Macri Ma- , r i «",
+   "caja": [
+    1648,
+    1061,
+    2394,
+    1187
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n227/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0228.jp2/1528,941,986,366/1000,/0/default.jpg"
+  },
+  {
+   "n": 227,
+   "hoja": 228,
+   "distancia": 1,
+   "texto": "pLtrabieiHayapachataqtiivt",
+   "contexto": "nuaera^Hani ba- ya pacha acá ha tn^ laranaOjjLie- rié^'Ci. .. ^ pLtrabieiHayapachataqtiivt Utp. Lavis Deo Virgiiúquc Macri Ma- , r i «",
+   "caja": [
+    1648,
+    1123,
+    2394,
+    1187
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n227/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0228.jp2/1528,1003,986,304/1000,/0/default.jpg"
+  },
+  {
+   "n": 233,
+   "hoja": 234,
+   "distancia": 1,
+   "texto": "hem- bras: Apachiptatha,",
+   "contexto": "macho d2 toííos los aiiimalcs:Achäcbsi 4]iiiptatha,,Achacliitatha. JPmbejecerfe la mnger,y las hem- bras: Apachiptatha, Apachí- cj'iíptatha. |:iiibejeccrfe halla fer decrepito; Achachljvel Apachimakataña* camájAchachitatha. «S:c.",
+   "caja": [
+    972,
+    1586,
+    1578,
+    1719
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n233/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0234.jp2/852,1466,846,373/1000,/0/default.jpg"
+  },
+  {
+   "n": 233,
+   "hoja": 234,
+   "distancia": 1,
+   "texto": "bras: Apachiptatha,",
+   "contexto": "d2 toííos los aiiimalcs:Achäcbsi 4]iiiptatha,,Achacliitatha. JPmbejecerfe la mnger,y las hem- bras: Apachiptatha, Apachí- cj'iíptatha. |:iiibejeccrfe halla fer decrepito; Achachljvel Apachimakataña* camájAchachitatha. «S:c.",
+   "caja": [
+    972,
+    1653,
+    1377,
+    1719
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n233/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0234.jp2/852,1533,645,306/1000,/0/default.jpg"
+  },
+  {
+   "n": 233,
+   "hoja": 234,
+   "distancia": 1,
+   "texto": "Achachljvel Apachimakataña*",
+   "contexto": "mnger,y las hem- bras: Apachiptatha, Apachí- cj'iíptatha. |:iiibejeccrfe halla fer decrepito; Achachljvel Apachimakataña* camájAchachitatha. «S:c. Embejeceríe los arboles,orteIiza ^c.Idcm Achachitatha. Embelefaríe: Ccaccartatha. ¿mbelefar:",
+   "caja": [
+    793,
+    1844,
+    1586,
+    1910
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n233/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0234.jp2/673,1724,1033,306/1000,/0/default.jpg"
+  },
+  {
+   "n": 233,
+   "hoja": 234,
+   "distancia": 1,
+   "texto": "Apachimakataña*",
+   "contexto": "las hem- bras: Apachiptatha, Apachí- cj'iíptatha. |:iiibejeccrfe halla fer decrepito; Achachljvel Apachimakataña* camájAchachitatha. «S:c. Embejeceríe los arboles,orteIiza ^c.Idcm Achachitatha. Embelefaríe: Ccaccartatha. ¿mbelefar:",
+   "caja": [
+    1123,
+    1844,
+    1586,
+    1910
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n233/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0234.jp2/1003,1724,703,306/1000,/0/default.jpg"
+  },
+  {
+   "n": 270,
+   "hoja": 271,
+   "distancia": 1,
+   "texto": "lyafathA camachitapa",
+   "contexto": "Tía. VOCAliV. A mttMta. Thaa chnymampi Dio faro lyafathA camachitapa ca- '\"tuiíAtaiiní. 1*€ftil tierra: Ancha aliri^vcl a^ ■clibrí vraqne. Fértil",
+   "caja": [
+    214,
+    544,
+    792,
+    604
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n270/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0271.jp2/94,424,818,300/1000,/0/default.jpg"
+  },
+  {
+   "n": 270,
+   "hoja": 271,
+   "distancia": 1,
+   "texto": "camachitapa",
+   "contexto": "Tía. VOCAliV. A mttMta. Thaa chnymampi Dio faro lyafathA camachitapa ca- '\"tuiíAtaiiní. 1*€ftil tierra: Ancha aliri^vcl a^ ■clibrí vraqne. Fértil",
+   "caja": [
+    446,
+    545,
+    792,
+    601
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n270/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0271.jp2/326,425,586,296/1000,/0/default.jpg"
+  },
+  {
+   "n": 281,
+   "hoja": 282,
+   "distancia": 1,
+   "texto": "Cama- chita",
+   "contexto": "Llnllumi. f* Tenerla s:Vta ceha<jqae,vrathá vma IhiHiimL ©oiiernar: Tho^khr ifitha, Cama- chita ,haquettafcatha. Go uer nadof : Thok h rifíri,ha que- taiqíürí^camachiri.",
+   "caja": [
+    811,
+    2144,
+    1623,
+    2252
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n281/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0282.jp2/691,2024,1052,348/1000,/0/default.jpg"
+  },
+  {
+   "n": 287,
+   "hoja": 288,
+   "distancia": 1,
+   "texto": "Na- rachita",
+   "contexto": "fe habla ■ redefté^ddeaqnailugar. HaüazgotNayrachana, f Darle Nayrachathaj + Pedirle: Na- rachita fatha- Hambre: Autíñaydel A utt. - -f'- Te ■ nerla^",
+   "caja": [
+    867,
+    2664,
+    1661,
+    2770
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n287/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0288.jp2/747,2544,1034,346/1000,/0/default.jpg"
+  },
+  {
+   "n": 320,
+   "hoja": 321,
+   "distancia": 1,
+   "texto": "Dios: Diofanacamachita",
+   "contexto": "o coltumbre .ie aljnna na^ cion,Sara,velHa.a.tTenerU farani. u- tey <lc Dios: Diofanacamachita tcyeivtíá dc fantos: Santonaíána luraaipaqnellca,vcl libro. Liar Vidc Atar- Lías»",
+   "caja": [
+    197,
+    647,
+    842,
+    709
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n320/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0321.jp2/77,527,885,302/1000,/0/default.jpg"
+  },
+  {
+   "n": 320,
+   "hoja": 321,
+   "distancia": 1,
+   "texto": "Diofanacamachita",
+   "contexto": "coltumbre .ie aljnna na^ cion,Sara,velHa.a.tTenerU farani. u- tey <lc Dios: Diofanacamachita tcyeivtíá dc fantos: Santonaíána luraaipaqnellca,vcl libro. Liar Vidc Atar- Lías»",
+   "caja": [
+    357,
+    647,
+    842,
+    702
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n320/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0321.jp2/237,527,725,295/1000,/0/default.jpg"
+  },
+  {
+   "n": 335,
+   "hoja": 336,
+   "distancia": 1,
+   "texto": "Díu$» DioíanAcamachita",
+   "contexto": "rha. Manda afsí. Haytaui. Mandani;íentQ:Gatirachita,eamíi;- chiui. Mandamientos déla ley de Díu$» , DioíanAcamachita arepa,. A P. DEL • Man' Manda initfntoqn? dan por",
+   "caja": [
+    807,
+    2874,
+    1661,
+    2985
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n335/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0336.jp2/687,2754,1094,351/1000,/0/default.jpg"
+  },
+  {
+   "n": 335,
+   "hoja": 336,
+   "distancia": 1,
+   "texto": "DioíanAcamachita",
+   "contexto": "afsí. Haytaui. Mandani;íentQ:Gatirachita,eamíi;- chiui. Mandamientos déla ley de Díu$» , DioíanAcamachita arepa,. A P. DEL • Man' Manda initfntoqn? dan por",
+   "caja": [
+    807,
+    2932,
+    1332,
+    2985
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n335/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0336.jp2/687,2812,765,293/1000,/0/default.jpg"
+  },
+  {
+   "n": 349,
+   "hoja": 350,
+   "distancia": 1,
+   "texto": "y\\pa» chita.",
+   "contexto": "piedras quedan ecbíi- . doloscaminantes,yleHdorany y lepiden bacn víaie &c. y\\pa» chita. . ■ Mantones juntos de quinua por , pirary de",
+   "caja": [
+    1737,
+    1335,
+    2515,
+    1415
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n349/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0350.jp2/1617,1215,957,320/1000,/0/default.jpg"
+  },
+  {
+   "n": 364,
+   "hoja": 365,
+   "distancia": 1,
+   "texto": "haní Inntataracachita",
+   "contexto": "dísjuntíua.Chí.v.» Tu lo hurtarte, o luañ lo horco . Huma haní Inntataracachita , laánaquí luntataraque,vel Ho ma luntataracachita, Michca h.mi luntatimana luana",
+   "caja": [
+    1241,
+    1396,
+    1836,
+    1448
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n364/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0365.jp2/1121,1276,835,292/1000,/0/default.jpg"
+  },
+  {
+   "n": 364,
+   "hoja": 365,
+   "distancia": 1,
+   "texto": "Inntataracachita",
+   "contexto": "Tu lo hurtarte, o luañ lo horco . Huma haní Inntataracachita , laánaquí luntataraque,vel Ho ma luntataracachita, Michca h.mi luntatimana luana",
+   "caja": [
+    1385,
+    1396,
+    1836,
+    1446
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n364/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0365.jp2/1265,1276,691,290/1000,/0/default.jpg"
+  },
+  {
+   "n": 364,
+   "hoja": 365,
+   "distancia": 1,
+   "texto": "ma luntataracachita,",
+   "contexto": "lo horco . Huma haní Inntataracachita , laánaquí luntataraque,vel Ho ma luntataracachita, Michca h.mi luntatimana luana Innta*\" taraque, La chi fe interpone,y",
+   "caja": [
+    1062,
+    1528,
+    1663,
+    1583
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n364/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0365.jp2/942,1408,841,295/1000,/0/default.jpg"
+  },
+  {
+   "n": 364,
+   "hoja": 365,
+   "distancia": 1,
+   "texto": "luntataracachita,",
+   "contexto": "horco . Huma haní Inntataracachita , laánaquí luntataraque,vel Ho ma luntataracachita, Michca h.mi luntatimana luana Innta*\" taraque, La chi fe interpone,y",
+   "caja": [
+    1164,
+    1528,
+    1663,
+    1583
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n364/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0365.jp2/1044,1408,739,295/1000,/0/default.jpg"
+  },
+  {
+   "n": 373,
+   "hoja": 374,
+   "distancia": 1,
+   "texto": "Gapa, Chia,",
+   "contexto": "Dar , la; Ttakhll-itÍia,TtakhHíttatha Xwkhllirpaatha , Phifcnrpaa- : eha. Palmo; Gapa, Chia, f Medir a palmos; Capatha, Chíacha. Palo; Vide Madera. Palo,garrote;",
+   "caja": [
+    932,
+    1421,
+    1288,
+    1484
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n373/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0374.jp2/812,1301,596,303/1000,/0/default.jpg"
+  },
+  {
+   "n": 390,
+   "hoja": 391,
+   "distancia": 1,
+   "texto": "chapaaipachafitha, Papachito.",
+   "contexto": "Taqqirepach^ Thapa pacha pampachana. T Alcancar petdó déla culpa:Ho- ; chapaaipachafitha, Papachito. Perdones: Vide Indulgencia». PerduraWe: Viñaya.vi. Eterno» P\"erecer, morir todos: Taqque-",
+   "caja": [
+    1039,
+    1246,
+    1853,
+    1328
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n390/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0391.jp2/919,1126,1054,322/1000,/0/default.jpg"
+  },
+  {
+   "n": 390,
+   "hoja": 391,
+   "distancia": 1,
+   "texto": "Papachito.",
+   "contexto": "Thapa pacha pampachana. T Alcancar petdó déla culpa:Ho- ; chapaaipachafitha, Papachito. Perdones: Vide Indulgencia». PerduraWe: Viñaya.vi. Eterno» P\"erecer, morir todos: Taqque-",
+   "caja": [
+    1564,
+    1246,
+    1853,
+    1314
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n390/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0391.jp2/1444,1126,529,308/1000,/0/default.jpg"
+  },
+  {
+   "n": 421,
+   "hoja": 422,
+   "distancia": 1,
+   "texto": "Ayima^a pachithfi,",
+   "contexto": "Qrtebrantarla íéy: ArOjVél Sa- . ra pampacbatha. C]trtebrantar el ayano: Ayima^a pachithfi, Pantasjatha, Hiiay .w|iiísKitha, 3 ghi. vel Hnakhlíi- ' ^ tha",
+   "caja": [
+    725,
+    1626,
+    1543,
+    1757
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "592",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n421/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0422.jp2/605,1506,1058,371/1000,/0/default.jpg"
+  },
+  {
+   "n": 438,
+   "hoja": 439,
+   "distancia": 1,
+   "texto": "vtl ArApachata.",
+   "contexto": "HiiAta- tha,Thappatba,ccappatha,Tti ríthA,Tántatha,Sekutha,l.Hua tantatha, Thappantátha ^c. [emendado afsi: Huatata, &c. vtl ArApachata. lemícndQ-.Callataiii, Thappatta ui &c.lcgunfuere. ^emendon:Lluphttacamat\\a &c. (^emtfíirle en hazerr ,",
+   "caja": [
+    26,
+    835,
+    439,
+    899
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n438/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0439.jp2/0,715,559,304/1000,/0/default.jpg"
+  },
+  {
+   "n": 438,
+   "hoja": 439,
+   "distancia": 1,
+   "texto": "ArApachata.",
+   "contexto": "tha,Thappatba,ccappatha,Tti ríthA,Tántatha,Sekutha,l.Hua tantatha, Thappantátha ^c. [emendado afsi: Huatata, &c. vtl ArApachata. lemícndQ-.Callataiii, Thappatta ui &c.lcgunfuere. ^emendon:Lluphttacamat\\a &c. (^emtfíirle en hazerr ,",
+   "caja": [
+    125,
+    835,
+    439,
+    899
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n438/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0439.jp2/5,715,554,304/1000,/0/default.jpg"
+  },
+  {
+   "n": 495,
+   "hoja": 496,
+   "distancia": 1,
+   "texto": "achachítatha apacbítacha",
+   "contexto": "Achschi tAñaro h^^kacÄratha,Nia nía A- chichi cancana hakakhatúo,!, ni^ nía achachítatha apacbítacha VeU de nauío; Hnampu carpa. Veía, o candela;! Jem Canteívi.",
+   "caja": [
+    926,
+    739,
+    1582,
+    815
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n495/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0496.jp2/806,619,896,316/1000,/0/default.jpg"
+  },
+  {
+   "n": 495,
+   "hoja": 496,
+   "distancia": 1,
+   "texto": "apacbítacha",
+   "contexto": "tAñaro h^^kacÄratha,Nia nía A- chichi cancana hakakhatúo,!, ni^ nía achachítatha apacbítacha VeU de nauío; Hnampu carpa. Veía, o candela;! Jem Canteívi.",
+   "caja": [
+    1276,
+    757,
+    1582,
+    815
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n495/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0496.jp2/1156,637,546,298/1000,/0/default.jpg"
+  },
+  {
+   "n": 524,
+   "hoja": 525,
+   "distancia": 1,
+   "texto": "Animara ApaChitha.",
+   "contexto": "ApaCatha. Llenar a6^ualmente. ApaCatha. Defuíar, sp<u-tar. ApaC^nitha. Baxar ali'o. ApCatatha. Animara ApaChitha. Dudar fíío Ileuo. ApCchuquirha Lleuarpor cum- plimiento íin gana. ApaCuchatha. Solo",
+   "caja": [
+    1001,
+    2347,
+    1720,
+    2471
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "21",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n524/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0525.jp2/881,2227,959,364/1000,/0/default.jpg"
+  },
+  {
+   "n": 524,
+   "hoja": 525,
+   "distancia": 1,
+   "texto": "ApaChitha.",
+   "contexto": "Llenar a6^ualmente. ApaCatha. Defuíar, sp<u-tar. ApaC^nitha. Baxar ali'o. ApCatatha. Animara ApaChitha. Dudar fíío Ileuo. ApCchuquirha Lleuarpor cum- plimiento íin gana. ApaCuchatha. Solo",
+   "caja": [
+    1001,
+    2410,
+    1397,
+    2471
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "21",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n524/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0525.jp2/881,2290,636,301/1000,/0/default.jpg"
+  },
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 1,
+   "texto": "Apachi, Abuela.",
+   "contexto": "Ídem. Apachí, Vieja; Y dízefc de to- das las hembras también. Apachi, Abuela. Chacha apachi AYMARA, Ap 25 Departe de Padre; Marmi apa",
+   "caja": [
+    92,
+    2918,
+    566,
+    2991
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/0,2798,686,313/1000,/0/default.jpg"
+  },
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 1,
+   "texto": "apachi AYMARA,",
+   "contexto": "Y dízefc de to- das las hembras también. Apachi, Abuela. Chacha apachi AYMARA, Ap 25 Departe de Padre; Marmi apa ehi- De parte",
+   "caja": [
+    775,
+    365,
+    1577,
+    2985
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/655,245,1042,2860/1000,/0/default.jpg"
+  },
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 1,
+   "texto": "vieja. Apachiptatha,",
+   "contexto": "apa ehi- De parte de Madre. Apachikhatha; Ser y n vieja. Apachiptatha, apachit-kharha; apackíquiptatha, apachicatha; Ser viejajO enuejecer. Apachita, Montón depíedras, qpor",
+   "caja": [
+    1056,
+    590,
+    1820,
+    719
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/936,470,1004,369/1000,/0/default.jpg"
+  },
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 1,
+   "texto": "Apachiptatha,",
+   "contexto": "ehi- De parte de Madre. Apachikhatha; Ser y n vieja. Apachiptatha, apachit-kharha; apackíquiptatha, apachicatha; Ser viejajO enuejecer. Apachita, Montón depíedras, qpor",
+   "caja": [
+    1056,
+    654,
+    1485,
+    719
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/936,534,669,305/1000,/0/default.jpg"
+  },
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 1,
+   "texto": "apachit-kharha;",
+   "contexto": "De parte de Madre. Apachikhatha; Ser y n vieja. Apachiptatha, apachit-kharha; apackíquiptatha, apachicatha; Ser viejajO enuejecer. Apachita, Montón depíedras, qpor fuperílicion",
+   "caja": [
+    1485,
+    653,
+    1894,
+    714
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/1365,533,649,301/1000,/0/default.jpg"
+  },
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 1,
+   "texto": "apackíquiptatha, apachicatha;",
+   "contexto": "parte de Madre. Apachikhatha; Ser y n vieja. Apachiptatha, apachit-kharha; apackíquiptatha, apachicatha; Ser viejajO enuejecer. Apachita, Montón depíedras, qpor fuperílicion van hazíédo",
+   "caja": [
+    1123,
+    718,
+    1914,
+    781
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/1003,598,1031,303/1000,/0/default.jpg"
+  },
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 1,
+   "texto": "apachicatha;",
+   "contexto": "de Madre. Apachikhatha; Ser y n vieja. Apachiptatha, apachit-kharha; apackíquiptatha, apachicatha; Ser viejajO enuejecer. Apachita, Montón depíedras, qpor fuperílicion van hazíédo",
+   "caja": [
+    1588,
+    718,
+    1914,
+    781
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/1468,598,566,303/1000,/0/default.jpg"
+  },
+  {
+   "n": 527,
+   "hoja": 528,
+   "distancia": 1,
+   "texto": "crnzes. Arapachata",
+   "contexto": "eo mo reja encrucijada. Arapattaura: Vna carga dela»a atada a crnzes. Arapachata íli; Vellido remenda do con mnchos hilos. Arara. Parlero. Arafa.",
+   "caja": [
+    1666,
+    735,
+    2108,
+    844
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "24",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n527/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0528.jp2/1546,615,682,349/1000,/0/default.jpg"
+  },
+  {
+   "n": 527,
+   "hoja": 528,
+   "distancia": 1,
+   "texto": "Arapachata",
+   "contexto": "mo reja encrucijada. Arapattaura: Vna carga dela»a atada a crnzes. Arapachata íli; Vellido remenda do con mnchos hilos. Arara. Parlero. Arafa.",
+   "caja": [
+    1666,
+    784,
+    1986,
+    844
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "24",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n527/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0528.jp2/1546,664,560,300/1000,/0/default.jpg"
+  },
+  {
+   "n": 538,
+   "hoja": 539,
+   "distancia": 1,
+   "texto": "Mandar. Camachita",
+   "contexto": "Cam-íraatha; .Ap&rejar todo !o q es menelUf. Camaraaíjtha: AparejarlCi Camachitha; Mandar. Camachita sro; Mandamiento. Camachihuatha ^Uexar madado: Camachatha: verbo iiiterrogatí^ uo;Que hago/y.fire",
+   "caja": [
+    36,
+    2292,
+    881,
+    2401
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "35",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n538/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0539.jp2/0,2172,1001,349/1000,/0/default.jpg"
+  },
+  {
+   "n": 538,
+   "hoja": 539,
+   "distancia": 1,
+   "texto": "Camachita",
+   "contexto": ".Ap&rejar todo !o q es menelUf. Camaraaíjtha: AparejarlCi Camachitha; Mandar. Camachita sro; Mandamiento. Camachihuatha ^Uexar madado: Camachatha: verbo iiiterrogatí^ uo;Que hago/y.fire",
+   "caja": [
+    36,
+    2355,
+    338,
+    2401
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "35",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n538/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0539.jp2/0,2235,458,286/1000,/0/default.jpg"
+  },
+  {
+   "n": 601,
+   "hoja": 602,
+   "distancia": 1,
+   "texto": "ifapa- chiba",
+   "contexto": "ni: Amb« aures tínnient. Cchufiiratha: ídem, Hinchuhana cchufufata yaiKca aro ifapa- chiba ÍÍFÍtha; D^zir qqnando le zumba el oydo es íVikJ q",
+   "caja": [
+    802,
+    1720,
+    1585,
+    1823
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "98",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n601/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0602.jp2/682,1600,1023,343/1000,/0/default.jpg"
+  },
+  {
+   "n": 852,
+   "hoja": 853,
+   "distancia": 1,
+   "texto": "pequeño>Apachí,l Achachi",
+   "contexto": "o tinajas. TiapU'És apodo para dezir a al- guno que es pequeño>Apachí,l Achachi yaca na tÍApu. Tekhe, Vide Thikhallá. Tica. Adobe de barro.",
+   "caja": [
+    969,
+    2082,
+    1757,
+    2194
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n852/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0853.jp2/849,1962,1028,352/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

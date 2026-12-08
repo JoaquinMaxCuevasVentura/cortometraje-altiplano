@@ -1,0 +1,197 @@
+{
+ "fuente": "F-001",
+ "identificador": "vocabulariodelal00bert",
+ "consulta": "caminantes",
+ "parametros": {
+  "difuso": 2,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "vocabulariodelal00bert_djvu.xml",
+ "fecha": "2026-12-08T05:37:19+00:00",
+ "herramienta": "lab 0.1.0 (commit 0be679c)",
+ "total": 10,
+ "hallazgos": [
+  {
+   "n": 289,
+   "hoja": 290,
+   "distancia": 0,
+   "texto": "ca minantes:",
+   "contexto": "Muíio co breacdad:Hihua huakhe, Hazer alto en alguna parte los ca minantes: Aano£ï:atha, Ayuíno • |í:athá/Ailiíio£^atha, Apanoc- tatha Scc. Hazer muy del",
+   "caja": [
+    872,
+    1967,
+    1665,
+    2060
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n289/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0290.jp2/752,1847,1033,333/1000,/0/default.jpg"
+  },
+  {
+   "n": 349,
+   "hoja": 350,
+   "distancia": 0,
+   "texto": "ecbíi- doloscaminantes,yleHdorany",
+   "contexto": "depíedrasbienpucíhs,o ^ de adobes:Ca!a arca.Xica arcu' íi^oíitün de piedras quedan ecbíi- . doloscaminantes,yleHdorany y lepiden bacn víaie &c. y\\pa» chita. . ■ Mantones",
+   "caja": [
+    1736,
+    1204,
+    2535,
+    1323
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n349/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0350.jp2/1616,1084,958,359/1000,/0/default.jpg"
+  },
+  {
+   "n": 349,
+   "hoja": 350,
+   "distancia": 0,
+   "texto": "doloscaminantes,yleHdorany",
+   "contexto": "de adobes:Ca!a arca.Xica arcu' íi^oíitün de piedras quedan ecbíi- . doloscaminantes,yleHdorany y lepiden bacn víaie &c. y\\pa» chita. . ■ Mantones",
+   "caja": [
+    1736,
+    1241,
+    2530,
+    1323
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n349/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0350.jp2/1616,1121,958,322/1000,/0/default.jpg"
+  },
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 0,
+   "texto": "los camínantes,y",
+   "contexto": "Ser viejajO enuejecer. Apachita, Montón depíedras, qpor fuperílicion van hazíédo los camínantes,y los adoran. Apaycha, Piedra delUzo conq cogen paxaros. -Apal apaltatha,",
+   "caja": [
+    1116,
+    976,
+    1585,
+    1039
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/996,856,709,303/1000,/0/default.jpg"
+  },
+  {
+   "n": 526,
+   "hoja": 527,
+   "distancia": 0,
+   "texto": "camínantes,y",
+   "contexto": "viejajO enuejecer. Apachita, Montón depíedras, qpor fuperílicion van hazíédo los camínantes,y los adoran. Apaycha, Piedra delUzo conq cogen paxaros. -Apal apaltatha,",
+   "caja": [
+    1212,
+    977,
+    1585,
+    1039
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "23",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n526/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0527.jp2/1092,857,613,302/1000,/0/default.jpg"
+  },
+  {
+   "n": 552,
+   "hoja": 553,
+   "distancia": 0,
+   "texto": "délas caminantes",
+   "contexto": "Adeuínar mi • randola. Cocana hnrmc<pa:Goma de árbol Coco: Matalota»e,comída délas caminantes o trabajadores. Cocotha, Comerle. Cocottatha, ídem, Cocochatha: Hazer matalotaje. Cocochadthar",
+   "caja": [
+    1006,
+    2135,
+    1812,
+    2245
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "49",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n552/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0553.jp2/886,2015,1046,350/1000,/0/default.jpg"
+  },
+  {
+   "n": 552,
+   "hoja": 553,
+   "distancia": 0,
+   "texto": "caminantes",
+   "contexto": "mi • randola. Cocana hnrmc<pa:Goma de árbol Coco: Matalota»e,comída délas caminantes o trabajadores. Cocotha, Comerle. Cocottatha, ídem, Cocochatha: Hazer matalotaje. Cocochadthar",
+   "caja": [
+    1006,
+    2194,
+    1318,
+    2245
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "49",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n552/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0553.jp2/886,2074,552,291/1000,/0/default.jpg"
+  },
+  {
+   "n": 703,
+   "hoja": 704,
+   "distancia": 0,
+   "texto": "íó's'c'á'^ minantes,dan(ioles",
+   "contexto": "Fallar adeIälite,no'pa ■rar ilonuc^íueien, ■ ííUí'ÍííííÍ / Llallaacha-, Delpachar a íó's'c'á'^ minantes,dan(ioles recaado pa ra paílar. Liaiíit-juípatha, Havtäc^uipathä: - Paflar adelante fiiiéacrar;0",
+   "caja": [
+    750,
+    1068,
+    1545,
+    1193
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "200",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n703/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0704.jp2/630,948,1035,365/1000,/0/default.jpg"
+  },
+  {
+   "n": 289,
+   "hoja": 290,
+   "distancia": 2,
+   "texto": "minantes:",
+   "contexto": "co breacdad:Hihua huakhe, Hazer alto en alguna parte los ca minantes: Aano£ï:atha, Ayuíno • |í:athá/Ailiíio£^atha, Apanoc- tatha Scc. Hazer muy del",
+   "caja": [
+    872,
+    2014,
+    1126,
+    2060
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n289/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0290.jp2/752,1894,494,286/1000,/0/default.jpg"
+  },
+  {
+   "n": 703,
+   "hoja": 704,
+   "distancia": 2,
+   "texto": "minantes,dan(ioles",
+   "contexto": "adeIälite,no'pa ■rar ilonuc^íueien, ■ ííUí'ÍííííÍ / Llallaacha-, Delpachar a íó's'c'á'^ minantes,dan(ioles recaado pa ra paílar. Liaiíit-juípatha, Havtäc^uipathä: - Paflar adelante fiiiéacrar;0",
+   "caja": [
+    750,
+    1136,
+    1255,
+    1193
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "200",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n703/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0704.jp2/630,1016,745,297/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

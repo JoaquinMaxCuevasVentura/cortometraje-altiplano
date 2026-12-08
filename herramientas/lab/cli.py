@@ -245,7 +245,7 @@ def orden_hoja(a):
 
 def orden_lamina(a):
     pdf, png = maqueta.lamina(a.capturas, titulo=a.titulo, para=a.para, codigo=a.codigo, nota=a.nota or "",
-                              columnas=a.columnas)
+                              columnas=a.columnas, destacar=a.destacar)
     print(f"Lámina: {_rel(pdf)} · vista previa {_rel(png)}")
 
 
@@ -363,6 +363,7 @@ def principal(argv=None):
     la.add_argument("--codigo")
     la.add_argument("--nota")
     la.add_argument("--columnas", type=int, default=2)
+    la.add_argument("--destacar", action="store_true", help="la primera captura ocupa toda la altura, a la izquierda")
     la.set_defaults(f=orden_lamina)
 
     m = sub.add_parser("maquetar")
