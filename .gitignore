@@ -6,3 +6,6 @@ __pycache__/
 *.pyc
 *.parcial
 .DS_Store
+
+# Imágenes de referencia de la línea gráfica: material ajeno, no se publican (diseno/referencias/LEEME.md)
+diseno/referencias/*.jpg

@@ -15,3 +15,4 @@ Qué se decide y por qué, un archivo por decisión: `D-001_tema.md`. Cada una d
 | D-001 | La arquitectura del laboratorio | Propuesta |
 | D-002 | La primera entrada: kharisiri, corte y tiempo perdido | Propuesta |
 | D-003 | Qué herramientas externas entran, y cuándo | Propuesta |
+| D-004 | Contraste con el laboratorio de Codex: qué cambia aquí, qué debería reconsiderar Codex y qué queda abierto | Propuesta |

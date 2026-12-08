@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0007",
+ "tipo": "captura",
+ "fuente": "F-003",
+ "titulo_fuente": "Vocabulario de la lengua aymara",
+ "para": "D-004",
+ "n": 365,
+ "hoja": 366,
+ "pagina_impresa": "357",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "vocabulariodela00bertgoog",
+ "region": {
+  "x": 1500,
+  "y": 3700,
+  "ancho": 1330,
+  "alto": 790,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   3288,
+   5160
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodela00bertgoog%2Fvocabulariodela00bertgoog_tif.zip%2Fvocabulariodela00bertgoog_tif%2Fvocabulariodela00bertgoog_0366.tif/1500,3700,1330,790/1400,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodela00bertgoog/page/n365/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": null,
+ "pixeles": [
+  1400,
+  832
+ ],
+ "sha256": "ce69d8acbb0b8d354f10682ab4910847267936586dfab0fda7af7b261ba13b87",
+ "nota": "La misma entrada en el facsímil de Platzmann (1879), el testigo de Codex. Tras tokhtaatha, punto. Es la caja de Codex (1600 px: 735,1808-1375,2175) pasada al lienzo, con margen.",
+ "dudas": [],
+ "fecha": "2026-12-08T20:00:00+00:00",
+ "herramienta": "lab 0.1.0 (commit e1125a3)"
+}

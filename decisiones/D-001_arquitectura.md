@@ -6,7 +6,7 @@ fecha: '2026-12-08'
 estado: propuesta; decide el autor
 contraste: viabilidad técnica
 dudas:
-- El repositorio todavía no está en GitHub. La integración de esta sesión no puede crear repositorios (HTTP 403); lo crea el autor.
+- El repositorio está en GitHub desde el 8 de diciembre de 2026, y es público. Lo creó el autor, porque la integración de esta sesión no podía (HTTP 403). Las imágenes de referencia quedaron fuera del historial.
 ---
 `2026 · Cortometraje Altiplano · Decisión · D-001`
 

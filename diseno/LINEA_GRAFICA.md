@@ -11,7 +11,7 @@ estado: versión 2
 
 ## A · De dónde sale
 
-De tres referencias que dio el autor el 8 de diciembre de 2026 (`referencias/`). Ese mismo día pidió una corrección: **hoja blanca y márgenes pequeños, como las referencias 2 y 3.** La versión 1 (papel gris, serif y ficha sobreimpresa, de la referencia 1) queda descartada; su rastro está en el commit `7f7c00b`.
+De tres referencias que dio el autor el 8 de diciembre de 2026 (`referencias/`). Ese mismo día pidió una corrección: **hoja blanca y márgenes pequeños, como las referencias 2 y 3.** La versión 1 (papel gris, serif y ficha sobreimpresa, de la referencia 1) queda descartada; su rastro está en el commit `fb6b79e`.
 
 | Referencia | Qué se toma | Qué se transforma | Qué se descarta |
 |---|---|---|---|

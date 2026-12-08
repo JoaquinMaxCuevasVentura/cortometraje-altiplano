@@ -51,13 +51,13 @@ Sin red, `LAB_SIN_RED=1 ./lab …` trabaja solo con lo que ya está en `fuentes/
 
 | Cifra | Qué |
 |---|---|
-| 2 | Fuentes registradas: Bertonio, 1612 (F-001), y Paredes, 1920 (F-002) |
-| 3 | Capturas, todas de la entrada *apachita* del Bertonio |
+| 3 | Fuentes registradas: Bertonio, 1612 (F-001); Paredes, 1920 (F-002), y el facsímil de Bertonio de 1879 que usó Codex (F-003) |
+| 8 | Capturas: la entrada *apachita* (C-0001 a C-0003) y el cotejo de la página 357 en los dos testigos de Bertonio (C-0004 a C-0008) |
 | 1 | Prueba cerrada: P-000, calibración de la herramienta. Pasa con una reserva |
 | 1 | Prueba preregistrada, sin ejecutar: P-001, kharisiri y tiempo perdido |
-| 3 | Decisiones propuestas: arquitectura, entrada e instrumentos |
-| 1 | Lámina: L-001 |
+| 4 | Decisiones propuestas: arquitectura, entrada, instrumentos y contraste con Codex |
+| 2 | Láminas: L-001 y L-002 |
 
 ## Lo siguiente
 
-El autor aprueba o corrige el criterio de P-001 (`pruebas/P-001_kharisiri_tiempo_perdido/protocolo.md`) y la entrada que propone D-002. Después se ejecuta P-001.
+El autor aprueba o corrige el criterio de P-001 (`pruebas/P-001_kharisiri_tiempo_perdido/protocolo.md`) y la entrada que propone D-002. D-004 le propone, además, una enmienda a P-001 que nace del contraste con el laboratorio paralelo de Codex. Después se ejecuta P-001.

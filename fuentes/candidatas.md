@@ -26,19 +26,32 @@ Todo lo que dice esta lista se comprobó el 8 de diciembre de 2026 con la búsqu
 
 | Fuente | Qué hay en archive.org | Cómo se trabaja |
 |---|---|---|
-| Botelho Gosálvez, *Altiplano* (1945) | Nada. Por autor solo aparece *Cuentistas paceños* (1988), en préstamo | El ejemplar del autor, de la edición que cita «Cosecha de piedras» (1982 [1945]). Modo local: capturas propias, fuera de git |
-| Churata, *El pez de oro* (1957) | Una carga de una edición de 2012 con la marca de dominio público | No se usa. La marca la pone quien sube el archivo y no prueba nada. Churata murió en 1969: los derechos de la obra y de esa edición están por aclarar. Mientras tanto, el ejemplar del autor, en modo local |
-| Rivera Cusicanqui, *Ch'ixinakax utxiwa* (2010) | Una carga (`ChixinakaxUtxiwa`) sin datos de licencia | Comprobar la licencia en la página de créditos de la edición de Tinta Limón antes de registrarla |
-| Rivera Cusicanqui, *Sociología de la imagen* (2015) | Una carga (`sociologia-de-la-imagen-miradas-chixi-desde-la-historia-andina`) sin datos de licencia | Lo mismo |
+| Botelho Gosálvez, *Altiplano* (1945) | Nada. Por autor solo aparece *Cuentistas paceños* (1988), en préstamo | El ejemplar del autor: 7.ª ed., Juventud, 1982, la que cita «Cosecha de piedras». Se entra por su fichero de pasajes (repositorio Altiplano, `entregables/04_fichero_de_pasajes.md`), cotejado con la transcripción y todavía no con el impreso. Codex cita un registro de catálogo de la edición de 1977 (D-004, C 9) |
+| Churata, *El pez de oro* (1957) | Una carga de una edición de 2012 con la marca de dominio público. Fuera de archive.org, la edición digital que leyó Codex: `andesacd.org/wp-content/uploads/2011/12/El-Pez-de-Oro.pdf`, 364 páginas, sin datos de la edición que reproduce | ~~No se usa.~~ Se lee para encontrar pasajes (D-004, B 4). Se cita con el folio de Canata (1957) en el ejemplar del autor, o con la página de la edición digital declarada como tal. No se reproduce más allá de la cita: Churata murió en 1969 y los derechos están por aclarar. Comprobado: «¿La casa está vacía?», p. 255 del PDF |
+| Rivera Cusicanqui, *Ch'ixinakax utxiwa* (2010) | Una carga (`ChixinakaxUtxiwa`) sin datos de licencia | La editorial ofrece el PDF en su sitio (ficha en `tintalimon.com.ar/libro/ch-ixinakax-utxiwa/`; dirección del PDF en `codex:fuentes/indice.md`, F07). Créditos comprobados: «Queda hecho el depósito que marca la ley 11.723», sin licencia abierta. Se lee y se cita; no se reproduce. El «gris jaspeado», pp. 68-69. Trae también «Sociología de la Imagen» (p. 19) |
+| Rivera Cusicanqui, *Sociología de la imagen* (2015) | Una carga (`sociologia-de-la-imagen-miradas-chixi-desde-la-historia-andina`) sin datos de licencia | Sin comprobar. Mientras tanto, el ensayo del mismo nombre en *Ch'ixinakax utxiwa* |
 | Wachtel, *Dieux et vampires. Retour à Chipaya* (1992) | Nada con ese título ni con el de la traducción inglesa | Biblioteca. De memoria: trata una acusación de kharisiri en Chipaya. Hay que comprobarlo en el libro. Sería el tercer escalón de P-001 |
 
-## C · Monoskop
+## C · Las que trajo Codex
+
+Vienen de `codex:fuentes/indice.md` (D-004). Las direcciones responden; el contenido no se leyó.
+
+| Fuente | Dónde | Para qué podría entrar |
+|---|---|---|
+| Guaman Poma, *Nueva corónica y buen gobierno* (hacia 1615), el chasqui | Wikimedia Commons | El camino y el mensajero. Conciliar folio y página antes de usarla |
+| Martín Chambi, interiores | Colección Martín Chambi; Museo Reina Sofía | La luz en el barro, la piedra y los huecos. Derechos por imagen |
+| Eugène Atget, *Intérieurs parisiens* | BnF; Museo Carnavalet | Un interior vacío que deja imaginar un cuerpo. Con la distancia social y geográfica a la vista |
+| Borges, «El otro», *El libro de arena* (1975) | Instituto Cervantes (catálogo) | La narrativa de dobles que estaba sin buscar (D) |
+| Territorios Sonoros, MUSEF (Bolivia) | `musef.gob.bo` | Las grabaciones sonoras que estaban sin buscar (D), con lugar, ocasión, fecha y responsable |
+| Bertonio, facsímil de Platzmann (Leipzig, 1879), parte segunda | `vocabulariodela00bertgoog` | Registrada como F-003 para el cotejo con 1612 (L-002). Segundo testigo, no el principal |
+
+## D · Monoskop
 
 `monoskop.org` responde. No tiene páginas para Rivera Cusicanqui ni para Churata. Su buscador devuelve el *Agropoetics Reader* (2020) al buscar «cusicanqui». No se abrió: queda para cuando una prueba lo pida.
 
-## D · Sin buscar todavía
+## E · Sin buscar todavía
 
-- Grabaciones sonoras: sikus, pinquillos, cantos rituales, el viento.
+- Grabaciones sonoras: ~~sin buscar~~ Codex encontró Territorios Sonoros (C). Falta buscar el viento.
 - Fotolibros andinos y de lo siniestro.
-- Narrativa latinoamericana de dobles.
+- Narrativa latinoamericana de dobles: ~~sin buscar~~ Borges, «El otro» (C).
 - Las películas de Eggers y de Lynch: copias legales del autor. Los fotogramas quedan fuera de git (D-003, C).

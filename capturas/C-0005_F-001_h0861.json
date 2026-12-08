@@ -1,0 +1,38 @@
+{
+ "codigo": "C-0005",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "D-004",
+ "n": 860,
+ "hoja": 861,
+ "pagina_impresa": "357",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "vocabulariodelal00bert",
+ "region": {
+  "x": 0,
+  "y": 480,
+  "ancho": 880,
+  "alto": 1460,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2574,
+   3543
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0861.jp2/0,480,880,1460/1300,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n860/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  1300,
+  2157
+ ],
+ "sha256": "500007d22aed5f54f07f5b4cd25a3f57b17e7a83c241324ebafe937537b5152e",
+ "nota": "Segunda parte. Columna izquierda: verbos de cortar (Ccariratha, Ccarinocatha), Ttiuiriri «Salteador Aſaſino que mata» y Ttiuijatha «Sajar al modo de indios, con vna piedrecita affilada». La vecindad con la entrada de la puerta es alfabética.",
+ "dudas": [
+  "La encuadernación se come la primera letra de cada línea; el facsímil de 1879 la conserva."
+ ],
+ "fecha": "2026-12-08T19:59:57+00:00",
+ "herramienta": "lab 0.1.0 (commit e1125a3)"
+}

@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0008",
+ "tipo": "captura",
+ "fuente": "F-003",
+ "titulo_fuente": "Vocabulario de la lengua aymara",
+ "para": "D-004",
+ "n": 7,
+ "hoja": 8,
+ "pagina_impresa": "s/n",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "vocabulariodela00bertgoog",
+ "region": {
+  "x": 0,
+  "y": 0,
+  "ancho": 3276,
+  "alto": 5144,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   3276,
+   5144
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodela00bertgoog%2Fvocabulariodela00bertgoog_tif.zip%2Fvocabulariodela00bertgoog_tif%2Fvocabulariodela00bertgoog_0008.tif/0,0,3276,5144/800,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodela00bertgoog/page/n7/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": null,
+ "pixeles": [
+  800,
+  1256
+ ],
+ "sha256": "538c2a8e5388073f3553d512bd7306ba607b42f0466d984c12905ed26246d3c2",
+ "nota": "Portada del facsímil: «Edicion facsimilaria», Leipzig, B. G. Teubner, 1879. Parte segunda.",
+ "dudas": [],
+ "fecha": "2026-12-08T20:00:01+00:00",
+ "herramienta": "lab 0.1.0 (commit e1125a3)"
+}

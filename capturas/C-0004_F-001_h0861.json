@@ -1,0 +1,38 @@
+{
+ "codigo": "C-0004",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "D-004",
+ "n": 860,
+ "hoja": 861,
+ "pagina_impresa": "357",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "vocabulariodelal00bert",
+ "region": {
+  "x": 860,
+  "y": 2540,
+  "ancho": 930,
+  "alto": 500,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2574,
+   3543
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0861.jp2/860,2540,930,500/1400,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n860/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  1400,
+  753
+ ],
+ "sha256": "01e42f6f5c4d1763571157a32f82476898f03dd408c0a85db401e51208d45e5b",
+ "nota": "Segunda parte. Columna derecha: Tokh tokhtatha y Tokh tokhtaatha. Tras tokhtaatha, dos puntos.",
+ "dudas": [
+  "El 5 del folio se parece a una ſ en esta copia; el facsímil de 1879 (C-0007) lee 357 sin duda."
+ ],
+ "fecha": "2026-12-08T19:59:55+00:00",
+ "herramienta": "lab 0.1.0 (commit e1125a3)"
+}
