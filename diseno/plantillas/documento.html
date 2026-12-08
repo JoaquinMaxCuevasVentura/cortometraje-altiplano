@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>{{ titulo }}</title>
+<link rel="stylesheet" href="{{ css }}">
+<style>@page { @top-right { content: "{{ cabecera[3] }}"; font: 8pt "Courier Prime", monospace; vertical-align: bottom; padding-bottom: 3mm; } }
+@page :first { @top-right { content: none; } }</style>
+</head>
+<body class="documento">
+<div class="lomo">{{ proyecto }} · laboratorio</div>
+<header class="cabecera">{% for c in cabecera %}<span>{{ c }}</span>{% endfor %}</header>
+
+<section class="ficha">
+  <div class="etiquetas">{% for e, v in ficha %}<span>{{ e }}</span>{% endfor %}</div>
+  <h1>{{ titulo }}</h1>
+  <div class="hueco"></div>
+  <div class="valores">{% for e, v in ficha %}<span>{{ v }}</span>{% endfor %}</div>
+</section>
+
+{% if preguntas %}
+<section class="preguntas">
+  {% for e, v in preguntas %}<div class="fila"><div class="clave">{{ e }}</div><div class="texto">{{ v }}</div></div>{% endfor %}
+</section>
+{% endif %}
+
+{% if dudas %}
+<section class="dudas">
+  {% for d in dudas %}<div class="tarjeta"><span class="n">{{ "%02d"|format(loop.index) }}</span><span class="t">{{ d }}</span><span class="rol">Duda</span></div>{% endfor %}
+</section>
+{% endif %}
+
+<main class="cuerpo">{{ cuerpo|safe }}</main>
+
+<footer class="pie">Fuente: {{ origen }} · maquetado el {{ hoy }} con ./lab maquetar</footer>
+</body></html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>{{ codigo }} {{ titulo }}</title>
+<link rel="stylesheet" href="{{ css }}">
+<style>
+@page { size: {{ formato }}; margin: 13mm 14mm 13mm 16mm;
+  @top-left { content: none; } @bottom-left { content: "Recortes sin retoque · procedencia completa en capturas/*.json"; font: 6.5pt "Courier Prime", monospace; color: #74746D; } }
+.rejilla { grid-template-columns: repeat({{ columnas }}, 1fr); }
+</style></head>
+<body class="lamina">
+<div class="lomo">{{ proyecto }} · lámina</div>
+<header class="cabecera">{% for c in cabecera %}<span>{{ c }}</span>{% endfor %}</header>
+<section class="encabezado">
+  <div><h1>{{ titulo }}</h1><div class="para">para {{ para }}</div></div>
+  <div class="tres">{% for e, v in preguntas %}<div><b>{{ e }}</b>{{ v }}</div>{% endfor %}</div>
+</section>
+<section class="rejilla">
+{% for it in items %}
+  <figure>
+    <img src="{{ it.imagen }}" alt="{{ it.codigo }}">
+    <figcaption>
+      {{ it.codigo }} · {{ it.fuente }} · hoja {{ it.hoja }} (n{{ it.n }})<br>
+      {% if it.pagina_impresa %}página impresa {{ it.pagina_impresa }} ({{ it.pagina_estado }}){% else %}<span class="marca">página impresa sin leer</span>{% endif %}<br>
+      {% if it.region is mapping %}región {{ it.region.x }},{{ it.region.y }} · {{ it.region.ancho }}×{{ it.region.alto }} {{ it.region.unidad }}<br>{% endif %}
+      {% if it.nota %}{{ it.nota }}<br>{% endif %}
+      {% for d in it.dudas %}<span class="marca">duda · {{ d }}</span><br>{% endfor %}
+      <span class="url">{{ it.url_recorte or it.url_fuente or '' }}</span><br>
+      <span class="url">{{ it.url_lector or '' }}</span>
+    </figcaption>
+  </figure>
+{% endfor %}
+</section>
+{% if nota %}<p class="nota">{{ nota }}</p>{% endif %}
+</body></html>

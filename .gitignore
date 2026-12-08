@@ -1,0 +1,8 @@
+# Copias de fuentes, OCR, PDF y páginas completas: fuera de git (pesan y pueden tener derechos)
+fuentes/_cache/
+# HTML intermedio de la maqueta
+salidas/_tmp/
+__pycache__/
+*.pyc
+*.parcial
+.DS_Store

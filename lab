@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Lanzador del laboratorio. Uso: ./lab <orden> [opciones]   (./lab -h)
+# Python sin variables PYTHON* (-E) y sin la carpeta actual en la ruta (-P): solo carga el código de herramientas/, nunca lo descargado.
+RAIZ="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 -E -P -c 'import sys; sys.path.insert(0, sys.argv.pop(1)); from lab.cli import principal; principal()' "$RAIZ/herramientas" "$@"
