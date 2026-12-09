@@ -23,3 +23,5 @@ Para empezar una prueba se copia `_plantilla_protocolo.md`.
 |---|---|---|
 | P-000 | ¿Encuentra la herramienta una entrada conocida del Bertonio de 1612? | Cerrada: pasa con una reserva |
 | P-001 | ¿Pierde el tiempo la víctima del extractor de grasa? Paredes, 1920 | Preregistrada, sin ejecutar; espera que el autor apruebe el criterio |
+| P-002 | Reservada: la prueba léxica de *ccari-* en Bertonio (D-002, D-004) | Sin escribir |
+| P-003 | ¿Los dos puntos tras «tokhtaatha» son del impreso de 1612? Un tercer testigo de Bertonio | Preregistrada, sin ejecutar |
