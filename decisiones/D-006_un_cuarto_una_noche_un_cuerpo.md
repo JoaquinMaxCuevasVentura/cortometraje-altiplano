@@ -3,7 +3,7 @@ codigo: D-006
 tipo: decisión
 titulo: Un cuarto, una noche, un cuerpo. El corto con lo mínimo, en pastel al óleo
 fecha: '2026-12-09'
-estado: propuesta; decide el autor
+estado: revisada por el autor; la restricción de elementos se retira (G)
 contraste: viabilidad técnica y potencia poética
 dudas:
 - No se sabe si las tres imágenes que compartió el autor el 9 de diciembre son pasteles suyos o pruebas con un generador. No se suben al repositorio, que es público, hasta saberlo. Si son pruebas con generador, quedan como exploración, como en el artículo.
@@ -75,3 +75,15 @@ Lo que comparten las tres, la cara que no se resuelve, sirve a la entrada. Pared
 3. El nivel de animación (D): la propuesta es 1 + 2.
 4. La época: 1920 u hoy.
 5. Si las tres imágenes son pasteles suyos, para registrarlas como fuente propia.
+
+## G · Corrección del autor, 9 de diciembre
+
+El autor: «Si va a ser un corto pintado al óleo no sería necesaria esa restricción, no? Lo que importa es el guión creo».
+
+Se acepta, con un matiz. En animación pintada, un personaje o un lugar más no cuesta actores ni traslados: cuesta pasteles. **El coste lo pone el número de imágenes distintas y cuánto se mueve en ellas,** no el número de elementos. Una multitud quieta en un pastel cuesta casi lo mismo que una figura sola; una multitud que camina cuesta mucho.
+
+Lo que cambia:
+
+- **B (lo mínimo) deja de ser una restricción de producción.** Queda como una opción de guion: la escena de Paredes es pequeña y se sostiene sola, pero el guion puede crecer.
+- **C (la técnica como operación) y D (el animatic y la animación de registro) siguen en pie.** Dependen del material, no del tamaño del guion.
+- **La próxima decisión es el guion** (D-007). P-005 sigue en borrador, porque sus pasteles dependen de la escena que elija el autor.

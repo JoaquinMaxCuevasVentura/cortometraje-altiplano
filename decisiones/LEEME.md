@@ -17,4 +17,5 @@ Qué se decide y por qué, un archivo por decisión: `D-001_tema.md`. Cada una d
 | D-003 | Qué herramientas externas entran, y cuándo | Propuesta |
 | D-004 | Contraste con el laboratorio de Codex: qué cambia aquí, qué debería reconsiderar Codex y qué queda abierto | Propuesta |
 | D-005 | Qué repositorios entran, para qué y cuándo | Propuesta |
-| D-006 | Un cuarto, una noche, un cuerpo: el corto con lo mínimo, en pastel al óleo | Propuesta |
+| D-006 | Un cuarto, una noche, un cuerpo: el corto con lo mínimo, en pastel al óleo | Revisada por el autor: la restricción de elementos se retira |
+| D-007 | Tres caminos para el guion | Propuesta |
