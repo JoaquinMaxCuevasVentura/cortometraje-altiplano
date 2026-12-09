@@ -13,4 +13,7 @@ Una operación no resume una referencia. Responde cuatro cosas:
 
 Cada afirmación sobre la referencia lleva su lugar: página, minuto o captura. Lo que se dice de memoria se marca como duda.
 
-Todavía no hay operaciones. La primera vendrá de P-001 si su resultado lo pide.
+| Código | Qué desarma |
+|---|---|
+| O-001 | El *Nosferatu* de Eggers (2024): el procedimiento como horror |
+| O-002 | Dos escenas de Lynch: la idea que mata y la huella que llega después |

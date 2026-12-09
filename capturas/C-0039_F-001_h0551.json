@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0039",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "O-001",
+ "n": 550,
+ "hoja": 551,
+ "pagina_impresa": "47 de la segunda parte",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "vocabulariodelal00bert",
+ "region": {
+  "x": 980,
+  "y": 1380,
+  "ancho": 1594,
+  "alto": 700,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2574,
+   3543
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0551.jp2/980,1380,1594,700/1100,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n550/mode/1up",
+ "pagina_automatica": "47",
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  1100,
+  484
+ ],
+ "sha256": "dc39b8beac47d1a74cc09697e55dd7272081d2e0ab0bccba361db58651318980",
+ "nota": "Bertonio, 1612, II: 47. «Kari: Mentiroso. Kari kari: Acostumbrado a mentir. Karitha; Mentir. Karisitha: Mentir, o no cumplir lo prometido. Karintatha. Chismear. Karisirapitha: Mentir por amor de otro». Pista para el nombre «Kari Kari»; no prueba que sea la palabra del ente.",
+ "dudas": [],
+ "fecha": "2026-12-09T14:29:28+00:00",
+ "herramienta": "lab 0.1.0 (commit f5f5b81)"
+}

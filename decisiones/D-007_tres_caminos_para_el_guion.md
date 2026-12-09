@@ -93,3 +93,31 @@ Todo lo que sigue sale de pruebas cerradas o de pasajes ya leídos en la imagen:
 3. Quién es la víctima: mujer, hombre o niño. Las fuentes no lo fijan.
 
 Con eso, el siguiente paso es la **escaleta** en Fountain: escena por escena, con cada fuente al margen. Después, el guion.
+
+## E · Un cuarto camino, después de las lógicas de Eggers y Lynch
+
+El autor quiere tratar al kharisiri, o Kari Kari, como Eggers trata a Nosferatu, tomando las lógicas y no la historia. Le interesan también la escena del restaurante de *Mulholland Dr.* y el hombre inquietante de *Lost Highway*. O-001 y O-002 desarman esas lógicas. Casi todas ya tienen apoyo en Paredes:
+
+- **el procedimiento como horror** (O-001);
+- **la idea que mata** (O-002, A 1; Paredes, 1920: 19, 21);
+- **la huella que llega después** (O-002, A 2; el cardenal);
+- **el rostro pálido** (Paredes, 1920: 20).
+
+Juntas dan un cuarto camino.
+
+### B 4 · «El presentimiento»
+
+**En una línea.** En julio, de día, una mujer cuenta que soñó con un fraile de cara pálida; esa noche suena una campanilla; a la mañana tiene un cardenal, y la certeza de lo que pasó, sin haberlo visto, la consume.
+
+| Paso | Qué pasa | De dónde |
+|---|---|---|
+| 1 | De día, en un lugar común (una feria de julio), ella cuenta el sueño. Alguien nombra al Kari Kari | La operación: Lynch (O-002, A 1). El sueño y la feria son nuestros. El nombre: pista en Bertonio (O-001, D) |
+| 2 | Noche en la chujlla: la campanilla, el perro que ladra distinto, un golpe en la puerta | Paredes, 1920: 20; Churata, Thumos; Bertonio, II: 357 |
+| 3 | El procedimiento, exacto, en las técnicas del pastel: halago, narcótico, incisión, extracción, cura. El agente, sin cara o de espaldas | Paredes, 1920: 19; Eggers (O-001); D-006, C |
+| 4 | Corte en papel blanco. Amanece: dolor y el cardenal | Paredes, 1920: 19; O-002, A 2 |
+| 5 | Desconfía de los remedios; se consume | Paredes, 1920: 21 |
+| 6 | Una sola vez, el rostro pálido, como «la muerte» y como «la noche». Basta | Paredes, 1920: 20; O-002, A 1. *Dónde y cuándo aparece es nuestro* |
+
+**Lo que es nuestro y se declara:** el sueño contado antes, la feria y el momento en que aparece el rostro. **Pinturas:** unas 18 a 30, con un exterior de día y un interior de noche.
+
+Es una mezcla de B 1 y B 2: el procedimiento de B 1 y el fuera de campo de B 2, con el presentimiento como motor.
