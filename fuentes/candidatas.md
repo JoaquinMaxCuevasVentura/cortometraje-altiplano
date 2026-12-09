@@ -66,3 +66,34 @@ El Bertonio de 1612 de Memoria Chilena ya no es candidato: es F-004.
 - Fotolibros andinos y de lo siniestro.
 - Narrativa latinoamericana de dobles: ~~sin buscar~~ Borges, «El otro» (C).
 - Las películas de Eggers y de Lynch: copias legales del autor. Los fotogramas quedan fuera de git (D-003, C).
+
+## G · Un resumen automático, contrastado (9 de diciembre)
+
+El autor compartió el resumen que da Google al buscar «kharisiri». No es una fuente: no se cita. Sirve para ver qué coincide con lo documentado y qué queda por comprobar en las fuentes que el propio resumen nombra.
+
+| Lo que dice el resumen | Lo que dicen nuestras fuentes | Estado |
+|---|---|---|
+| También se escribe *karisiri*, *kari kari*, *lik'ichiri*, *ñakaq*, *pishtaco* | *Karisiri*, en Churata (1928). *Kari kari*, en Bertonio (1612, II: 47), es «Acostumbrado a mentir», no el ente (C-0039). Ni Paredes ni Bertonio traen *likichiri*, *pishtaco* o *ñakaq* (P-001) | *Kari kari* como nombre del ente: **sin fuente** |
+| Se presenta como viajero extraño, forastero o religioso (sacerdote o jesuita) | Un fraile que sale del convento y recorre las estancias (Paredes, 1920: 19) | Fraile: **documentado**. Jesuita: **sin fuente** |
+| Toma formas animales | Nada en Paredes ni en Churata. Por el título, lo trataría Barahona Calderón, *Kharisiri. ¿Animal o humano?* (2018), sin leer (H) | **Por comprobar** |
+| Actúa de noche, en agosto y en noches de luna nueva | «desde mediados de julio hasta mediados de agosto» (Paredes, 1920: 19). La luna, en ninguna | Temporada: **documentada**. Luna nueva: **por comprobar** |
+| Adormece con polvos, hechizos o instrumentos | Un narcótico (Paredes, 1920: 19). Los polvos, en la cita de Villagómez, para otra figura que chupa sangre (1920: 21-22) | Narcótico: **documentado**. Polvos para el kharisiri: **por comprobar** |
+| No deja heridas visibles | «no quede más huella que un ligero cardenal» (Paredes, 1920: 19) | **Documentado, con matiz:** queda el cardenal |
+| Cansancio, fiebre, dolor abdominal; puede matar si no se trata a tiempo con medicina tradicional | Dolor en el vientre, consunción y muerte «a los pocos días»; en la variante, la víctima «desconfía de los remedios» (Paredes, 1920: 19, 21). La cura con sebo, en Churata (1928) | **Documentado** en lo esencial |
+| Su origen está en la desconfianza hacia lo ajeno | Paredes lo explica por el verdugo, el fraile y «algún mito propio» anterior a la conquista (1920: 20) | **Documentado** en parte |
+
+## H · Bibliografía académica sobre el kharisiri, en acceso abierto
+
+Encontrada con la API de OpenAlex el 9 de diciembre: 238 trabajos. SciELO bloquea la búsqueda automática desde aquí. Abajo van los que están en acceso abierto y tocan preguntas del corto. **No se han leído:** se registran como fuentes cuando una prueba los pida. Son trabajos con derechos: se leen y se citan, no se reproducen.
+
+| Trabajo | Acceso | Para qué pregunta |
+|---|---|---|
+| Gerardo Fernández Juárez, «Kharisiris de agosto en el altiplano aymara de Bolivia», *Chungara* (2006) | `doi:10.4067/s0717-73562006000100006` (SciELO Chile) | La temporada, los polvos y la luna: lo que el resumen automático afirma |
+| Gilles Rivière, «Lik'ichiri y Kharisiri… A propósito de las representaciones del “otro” en la sociedad aymara», *Bulletin de l'IFEA* (1991) | `doi:10.3406/bifea.1991.1024` (Persée) | El forastero, el otro (D-009) |
+| Domenico Branca, «De fantasma a vecino. El Kharisiri y la noción de humanidad en los Andes aymara peruanos», *AIBR* (2018) | `doi:10.11156/aibr.v13i2.68523` | El vecino que es otro: la pieza del doble que Paredes no sostiene (D-002, H) |
+| Andrew Canessa, «Fear and loathing on the kharisiri trail: Alterity and identity in the Andes», *JRAI* (2000) | `doi:10.1111/1467-9655.00041` | Lo mismo, en inglés |
+| Gonzalo Zavala Córdova, reseña de *Sueños, kharisiris y curanderos*, de Alison Spedding, *Revista Colombiana de Antropología* (2012) | `doi:10.22380/2539472x.922` | El sueño, el kharisiri y el curandero juntos, como en Churata (P-004) |
+| Alvaro Corcino Aguilar Benitez, «Salud/enfermedad y atención de enfermos de kharisiri en La Paz, Bolivia», *Temas sociales* (2024) | `doi:10.53287/pgwr4673rf16i` | La enfermedad y la cura, hoy |
+| José Miguel Sotelo Silva, «El Kharisiri, el imaginario y los procesos de colonización del imaginario en el mundo andino: siglo XVI al XIX» (2023) | `doi:10.58011/mwex-1h87` | Las capas históricas del ente (D-009, C) |
+
+Sin acceso abierto, para biblioteca: César Augusto Barahona Calderón, *Kharisiri. ¿Animal o humano?* (2018), para la forma animal; y el libro de Alison Spedding.
