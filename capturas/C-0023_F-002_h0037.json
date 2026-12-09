@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0023",
+ "tipo": "captura",
+ "fuente": "F-002",
+ "titulo_fuente": "Mitos, supersticiones y supervivencias populares de Bolivia",
+ "para": "P-001",
+ "n": 36,
+ "hoja": 37,
+ "pagina_impresa": "19",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "mitossupersticio00pareuoft",
+ "region": {
+  "x": 80,
+  "y": 735,
+  "ancho": 1690,
+  "alto": 675,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   1799,
+   2874
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0037.jp2/80,735,1690,675/1300,/0/default.jpg",
+ "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n36/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 0,
+ "pixeles": [
+  1300,
+  519
+ ],
+ "sha256": "7553b75b88b59593d58e55856cd8678f12382ff191b622ff394b2ed7825cbfb1",
+ "nota": "Paredes, 1920: 19. «Le llama kharisiri, es decir degollador», sale del convento «desde mediados de julio hasta mediados de agosto», «en busca de grasa humana para confeccionar la crisma de los bautismos», con un lego que lleva «los cajoncitos de lata».",
+ "dudas": [],
+ "fecha": "2026-12-09T12:00:49+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)"
+}

@@ -3,7 +3,7 @@ codigo: P-001
 tipo: prueba
 titulo: ¿Pierde el tiempo la víctima del extractor de grasa? Paredes, 1920
 fecha: '2026-12-08'
-estado: preregistrada, sin ejecutar
+estado: cerrada
 contraste: coherencia documental
 fuentes: [F-002]
 ejecutan: Claude busca y arma la hoja de contactos; el autor lee las imágenes y codifica; los dos aplican el criterio
@@ -98,3 +98,7 @@ El autor pidió seguir con las tareas pendientes, y eso se toma como aprobación
    Lo que dice Paredes es su voz de 1920, no la creencia.
 2. **Quién lee.** Claude lee las imágenes, codifica y anota «falta la confirmación del autor» en `leido_por`, como en P-003 y P-004. Las hojas del índice (B 3) también las elige Claude y las confirma el autor.
 3. **Lo que ya se sabe de otra fuente.** P-004 encontró en Churata (1928) la glosa «Karisiri, lo que mata al hombre, el que mata». No entra en P-001: es otra fuente. Las consultas de B 2 siguen congeladas como están.
+
+---
+
+Cerrada el 9 de diciembre de 2026. El resultado está en `resultado.md`.

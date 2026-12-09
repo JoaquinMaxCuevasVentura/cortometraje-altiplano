@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0024",
+ "tipo": "captura",
+ "fuente": "F-002",
+ "titulo_fuente": "Mitos, supersticiones y supervivencias populares de Bolivia",
+ "para": "P-001",
+ "n": 36,
+ "hoja": 37,
+ "pagina_impresa": "19",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "mitossupersticio00pareuoft",
+ "region": {
+  "x": 80,
+  "y": 1370,
+  "ancho": 1690,
+  "alto": 1070,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   1799,
+   2874
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0037.jp2/80,1370,1690,1070/1300,/0/default.jpg",
+ "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n36/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 0,
+ "pixeles": [
+  1300,
+  823
+ ],
+ "sha256": "02e317c238376fc7b34e5e3b40dd1695191caa66b3be4847b3a47c3be69a3827",
+ "nota": "Paredes, 1920: 19. El pasaje del criterio: «le da un narcótico con el que le adormece, y cuando está inerte, le hace una incisión en la barriga […] La víctima al despertar de su letargo y volver en sí no encuentra al funesto fraile pero siente un fuerte dolor en el vientre que le anuncia que algo ha ocurrido».",
+ "dudas": [],
+ "fecha": "2026-12-09T12:00:50+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)"
+}

@@ -1,0 +1,149 @@
+{
+ "fuente": "F-002",
+ "identificador": "mitossupersticio00pareuoft",
+ "consulta": "manteca",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": false
+ },
+ "ocr": "mitossupersticio00pareuoft_djvu.xml",
+ "fecha": "2026-12-09T11:58:08+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)",
+ "total": 6,
+ "hallazgos": [
+  {
+   "tramo": [
+    228,
+    228
+   ],
+   "n": 288,
+   "hoja": 289,
+   "distancia": 0,
+   "texto": "manteca",
+   "contexto": "nombre de aqtiisjnña. y chuño cocido. Traen la sartén con manteca tibia para que cada con- currente, se pase con ella la",
+   "caja": [
+    560,
+    2436,
+    831,
+    2479
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n288/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0289.jp2/440,2316,511,283/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    201,
+    202
+   ],
+   "n": 12,
+   "hoja": 13,
+   "distancia": 1,
+   "texto": "ciertamente, ca-",
+   "contexto": "que el indio aymara-khechua es su representante más genuino, es, ciertamente, ca- si idéntico que el que caracteriza al mestizo y aun al",
+   "caja": [
+    1135,
+    2385,
+    1588,
+    2440
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n12/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0013.jp2/1015,2265,693,295/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    235,
+    236
+   ],
+   "n": 199,
+   "hoja": 200,
+   "distancia": 1,
+   "texto": "vulgarmente ca-",
+   "contexto": "terminadas mujeres, consideradas meritorias y de respeto, bracerillos de plata, vulgarmente ca- lificados de sahumerios, con la mira de que los traisran con",
+   "caja": [
+    1099,
+    2433,
+    1589,
+    2491
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n199/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0200.jp2/979,2313,730,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    178,
+    178
+   ],
+   "n": 200,
+   "hoja": 201,
+   "distancia": 1,
+   "texto": "enmantelada",
+   "contexto": "alegres,pasan a ocupar su asiento, jun to ala larga mesa enmantelada limpiamente y cu- bierta de carnes friambradas, panes, tortas, pas- teles, biscochuelos,",
+   "caja": [
+    706,
+    1986,
+    1091,
+    2035
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n200/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0201.jp2/586,1866,625,289/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    12,
+    13
+   ],
+   "n": 241,
+   "hoja": 242,
+   "distancia": 1,
+   "texto": "bastante causa",
+   "contexto": "— mó los prados, lo cual tuvo el indio por bastante causa para no cumplir la promesa»» (1) Semejantes curaciones no son",
+   "caja": [
+    139,
+    261,
+    1598,
+    386
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n241/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0242.jp2/19,141,1699,365/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    44,
+    45
+   ],
+   "n": 283,
+   "hoja": 284,
+   "distancia": 1,
+   "texto": "fuertemente cambatidas",
+   "contexto": "veces quiera sacudir su inercia y darle movimiento. Am- bas operaciones, fuertemente cambatidas por los sacerdotes católicos y autoridades civiles, han caido en",
+   "caja": [
+    683,
+    699,
+    1422,
+    747
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n283/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0284.jp2/563,579,979,288/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

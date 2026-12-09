@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0026",
+ "tipo": "captura",
+ "fuente": "F-002",
+ "titulo_fuente": "Mitos, supersticiones y supervivencias populares de Bolivia",
+ "para": "P-001",
+ "n": 37,
+ "hoja": 38,
+ "pagina_impresa": "20",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "mitossupersticio00pareuoft",
+ "region": {
+  "x": 80,
+  "y": 1330,
+  "ancho": 1690,
+  "alto": 210,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   1799,
+   2874
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0038.jp2/80,1330,1690,210/1300,/0/default.jpg",
+ "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n37/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 0,
+ "pixeles": [
+  1300,
+  162
+ ],
+ "sha256": "8b5766ff3e5db2541fd8b265ce4f03912df8b90ffe605f601a8b398a4750722c",
+ "nota": "Paredes, 1920: 20. El fraile queda «con el mote de Kharisiri […] a causa de considerarlo ladrón de grasa humana».",
+ "dudas": [],
+ "fecha": "2026-12-09T12:00:52+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)"
+}

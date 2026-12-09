@@ -59,3 +59,4 @@ Por escribir: qué pilar toca, qué pregunta permite hacer y qué prueba la usa.
 ## D · Registro de uso
 
 - 2026-12-08 · registrada con `./lab fuente nueva ia:mitossupersticio00pareuoft`
+- 2026-12-09 · P-001: el kharisiri en las pp. 19-22 (hojas 37-40). El OCR no falla en la hoja de control. El índice está en las hojas 301-305; la página impresa es la hoja menos 18 en el capítulo I.

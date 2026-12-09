@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0028",
+ "tipo": "captura",
+ "fuente": "F-002",
+ "titulo_fuente": "Mitos, supersticiones y supervivencias populares de Bolivia",
+ "para": "P-001",
+ "n": 38,
+ "hoja": 39,
+ "pagina_impresa": "21",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "mitossupersticio00pareuoft",
+ "region": {
+  "x": 80,
+  "y": 2150,
+  "ancho": 1690,
+  "alto": 480,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   1799,
+   2874
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0039.jp2/80,2150,1690,480/1300,/0/default.jpg",
+ "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n38/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 0,
+ "pixeles": [
+  1300,
+  369
+ ],
+ "sha256": "03137c3ac504c6d7f258b8b83f7d934cbaf65e735717341b66a9d0909a415a87",
+ "nota": "Paredes, 1920: 21, nota 1, citando a Villagómez. El maestro deja a sus discípulos «en la puerta», esparce «un polvo de huesos de muerto» y «adormece a todos los que se hallan en la casa». Es sangre, no grasa: pista.",
+ "dudas": [],
+ "fecha": "2026-12-09T12:00:54+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)"
+}

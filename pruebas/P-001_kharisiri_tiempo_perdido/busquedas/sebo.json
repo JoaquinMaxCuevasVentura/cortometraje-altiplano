@@ -1,0 +1,61 @@
+{
+ "fuente": "F-002",
+ "identificador": "mitossupersticio00pareuoft",
+ "consulta": "sebo",
+ "parametros": {
+  "difuso": 0,
+  "parcial": false,
+  "antiguo": false
+ },
+ "ocr": "mitossupersticio00pareuoft_djvu.xml",
+ "fecha": "2026-12-09T11:58:11+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)",
+ "total": 2,
+ "hallazgos": [
+  {
+   "tramo": [
+    95,
+    95
+   ],
+   "n": 26,
+   "hoja": 27,
+   "distancia": 0,
+   "texto": "sebo,",
+   "contexto": "encima un mechero con tres luces o tres velas de sebo, en- cendidas por la parte del asiento y colocadas ca- bizbajo. Algunas",
+   "caja": [
+    1310,
+    1119,
+    1502,
+    1170
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n26/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0027.jp2/1190,999,432,291/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    216,
+    216
+   ],
+   "n": 91,
+   "hoja": 92,
+   "distancia": 0,
+   "texto": "sebo",
+   "contexto": "de- seado. También acomodan en un pequeño plato cubierto de sebo tres mechas y hacen sus presa- gios por el movimiento de",
+   "caja": [
+    547,
+    2266,
+    696,
+    2309
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n91/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0092.jp2/427,2146,389,283/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

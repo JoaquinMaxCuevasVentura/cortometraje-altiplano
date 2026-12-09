@@ -69,3 +69,19 @@ P-004 leyó dos textos de Churata en el *Boletín Titikaka* para otra pregunta: 
 - **La grasa también está del lado del que cura:** «Sebo de uturunqu» es el remedio del *kamili*.
 
 Son pistas, no hallazgos sobre la creencia. P-001 sigue con su criterio preregistrado. Lo que cambia es la columna de Churata en C: ya no es solo «la división del nombre». Ahora hay un texto suyo donde aparecen el karisiri, el curandero, la grasa y el tiempo perdido.
+
+## H · Actualización, 9 de diciembre: lo que trajo P-001
+
+**Desenlace A: documentado.** En Paredes (1920: 19), el fraile kharisiri «le da un narcótico con el que le adormece»; la víctima, «al despertar de su letargo y volver en sí», no lo encuentra, y solo «siente un fuerte dolor en el vientre que le anuncia que algo ha ocurrido» (C-0024, L-007). La regla de D, **el corte de montaje como incisión,** ya tiene fuente. Lo que se declara como nuestro es la forma de montaje, no la creencia.
+
+Las tres piezas de B quedan así:
+
+| Pieza | Estado | Fuente |
+|---|---|---|
+| 1 · Un conocido que es otro | **No se sostiene como doble.** El extractor es un fraile, un extraño a la comunidad, que viene con un lego y cajones de lata. Basta una causa ordinaria, como pedía Codex (D-004, D 2). Si el corto quiere un doble, es nuestro | Paredes, 1920: 19 |
+| 2 · Una víctima que no recuerda | **Documentada:** duerme, despierta sin saber qué pasó y solo le queda «un ligero cardenal». En la variante, ni siquiera lo vio | Paredes, 1920: 19, 21 |
+| 3 · Un cuerpo vaciado para una economía de afuera | **Documentada en parte:** la grasa sirve «para confeccionar la crisma de los bautismos». La institución que extrae es la Iglesia | Paredes, 1920: 19 |
+
+Una lectura, para que la discuta el autor. En Paredes, el que extrae también cura: «se retira después de curarlo». En Churata (P-004), el tiempo se pierde bajo el curandero y la grasa es su remedio. En las dos fuentes, la extracción y la cura vienen juntas.
+
+**La próxima prueba,** según el desenlace A de P-001: un fragmento mínimo de montaje. La propuesta es un plano fijo, un corte y un cuerpo que despierta con un cardenal, puesto ante espectadores con una pregunta preregistrada, siguiendo el modelo de P01 de Codex (D-004, B 6). La diseña el autor, o se propone en otra decisión.

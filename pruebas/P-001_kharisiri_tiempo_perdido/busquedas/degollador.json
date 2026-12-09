@@ -1,0 +1,61 @@
+{
+ "fuente": "F-002",
+ "identificador": "mitossupersticio00pareuoft",
+ "consulta": "degollador",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "mitossupersticio00pareuoft_djvu.xml",
+ "fecha": "2026-12-09T11:57:59+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)",
+ "total": 2,
+ "hallazgos": [
+  {
+   "tramo": [
+    54,
+    54
+   ],
+   "n": 36,
+   "hoja": 37,
+   "distancia": 0,
+   "texto": "degollador,",
+   "contexto": "como a un nigroinanta peli- groso.    Le llama kharisiri, es decir degollador, y cuenta de él, que desde mediados de julio has-",
+   "caja": [
+    1281,
+    734,
+    1609,
+    793
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n36/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0037.jp2/1161,614,568,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    188,
+    188
+   ],
+   "n": 266,
+   "hoja": 267,
+   "distancia": 1,
+   "texto": "cién degollado.",
+   "contexto": "viéndolo en el interior de la panza de un toro re- cién degollado. Según los partidarios de este método, el secreto está en",
+   "caja": [
+    305,
+    2347,
+    678,
+    2406
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n266/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0267.jp2/185,2227,613,299/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

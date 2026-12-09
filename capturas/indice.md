@@ -26,3 +26,10 @@ Generado con `./lab indice`. Cada imagen tiene al lado su ficha .json.
 | [C-0020](C-0020_F-005_h0004.jpg) | F-005 | 4 | sin folio; plana 4 del núm. 25 | P-004 | Hallazgo de paso. «Sólo así el doble pasará a las regiones de su nueva concienci |
 | [C-0021](C-0021_F-005_h0003.jpg) | F-005 | 3 | sin folio; plana 3 del núm. 25 | P-004 | Hallazgo de paso. «Con los ojos cerrados oigo el chirrido del grillo […]. —Es el |
 | [C-0022](C-0022_F-005_h0003.jpg) | F-005 | 3 | sin folio; plana 3 del núm. 25 | P-004 | Hallazgo de paso. «Pasa una hora? No lo sé. Estoy bajo el imperio del yatiri». R |
+| [C-0023](C-0023_F-002_h0037.jpg) | F-002 | 37 | 19 | P-001 | Paredes, 1920: 19. «Le llama kharisiri, es decir degollador», sale del convento  |
+| [C-0024](C-0024_F-002_h0037.jpg) | F-002 | 37 | 19 | P-001 | Paredes, 1920: 19. El pasaje del criterio: «le da un narcótico con el que le ado |
+| [C-0025](C-0025_F-002_h0038.jpg) | F-002 | 38 | 20 | P-001 | Paredes, 1920: 20. El Kharisiri de la conquista, el verdugo: «llevando en la man |
+| [C-0026](C-0026_F-002_h0038.jpg) | F-002 | 38 | 20 | P-001 | Paredes, 1920: 20. El fraile queda «con el mote de Kharisiri […] a causa de cons |
+| [C-0027](C-0027_F-002_h0039.jpg) | F-002 | 39 | 21 | P-001 | Paredes, 1920: 21. Variante: la víctima no lo vio; siente dolor y ve «la terribl |
+| [C-0028](C-0028_F-002_h0039.jpg) | F-002 | 39 | 21 | P-001 | Paredes, 1920: 21, nota 1, citando a Villagómez. El maestro deja a sus discípulo |
+| [C-0029](C-0029_F-002_h0279.jpg) | F-002 | 279 | 261 | P-001 | Paredes, 1920: 261. Otro extractor: el que mata a alguien saca «la grasa de la b |

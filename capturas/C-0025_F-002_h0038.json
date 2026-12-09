@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0025",
+ "tipo": "captura",
+ "fuente": "F-002",
+ "titulo_fuente": "Mitos, supersticiones y supervivencias populares de Bolivia",
+ "para": "P-001",
+ "n": 37,
+ "hoja": 38,
+ "pagina_impresa": "20",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "mitossupersticio00pareuoft",
+ "region": {
+  "x": 80,
+  "y": 230,
+  "ancho": 1690,
+  "alto": 690,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   1799,
+   2874
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0038.jp2/80,230,1690,690/1300,/0/default.jpg",
+ "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n37/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 0,
+ "pixeles": [
+  1300,
+  531
+ ],
+ "sha256": "5d033121a9bedda95caf6eee222d9530b498c1ddf5ebd2673ee939a504845f6b",
+ "nota": "Paredes, 1920: 20. El Kharisiri de la conquista, el verdugo: «llevando en la mano una campanilla, cuyo lúgubre sonido se escuchaba de rato en rato».",
+ "dudas": [],
+ "fecha": "2026-12-09T12:00:51+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)"
+}

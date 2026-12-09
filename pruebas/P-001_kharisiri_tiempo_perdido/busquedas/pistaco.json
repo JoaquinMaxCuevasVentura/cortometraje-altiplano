@@ -1,0 +1,39 @@
+{
+ "fuente": "F-002",
+ "identificador": "mitossupersticio00pareuoft",
+ "consulta": "pistaco",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "mitossupersticio00pareuoft_djvu.xml",
+ "fecha": "2026-12-09T11:57:58+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)",
+ "total": 1,
+ "hallazgos": [
+  {
+   "tramo": [
+    44,
+    45
+   ],
+   "n": 183,
+   "hoja": 184,
+   "distancia": 1,
+   "texto": "petardista, con",
+   "contexto": "Klla se compromete gustosa, con el mal entretenido, con el petardista, con el matón, y el soldado, por lo menos si pro-",
+   "caja": [
+    143,
+    576,
+    1598,
+    710
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n183/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0184.jp2/23,456,1695,374/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

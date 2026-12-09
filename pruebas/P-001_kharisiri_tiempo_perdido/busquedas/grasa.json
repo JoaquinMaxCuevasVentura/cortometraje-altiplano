@@ -1,0 +1,2701 @@
+{
+ "fuente": "F-002",
+ "identificador": "mitossupersticio00pareuoft",
+ "consulta": "grasa",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": false
+ },
+ "ocr": "mitossupersticio00pareuoft_djvu.xml",
+ "fecha": "2026-12-09T11:58:06+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)",
+ "total": 122,
+ "hallazgos": [
+  {
+   "tramo": [
+    86,
+    86
+   ],
+   "n": 36,
+   "hoja": 37,
+   "distancia": 0,
+   "texto": "grasa",
+   "contexto": "recorre las estancias y rancherías del campo, en busca de grasa humana para con- feccionar la crisma de los bautismos, seguido a",
+   "caja": [
+    876,
+    1049,
+    1064,
+    1109
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n36/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0037.jp2/756,929,428,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    155,
+    155
+   ],
+   "n": 36,
+   "hoja": 37,
+   "distancia": 0,
+   "texto": "grasa",
+   "contexto": "hacia el lado derecho, por donde le extrae toda la grasa que contiene su cuerpo y se retira después de curarlo",
+   "caja": [
+    627,
+    1696,
+    818,
+    1741
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n36/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0037.jp2/507,1576,431,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    142,
+    142
+   ],
+   "n": 37,
+   "hoja": 38,
+   "distancia": 0,
+   "texto": "grasa",
+   "contexto": "terminando por tenerle miedo, a cau- sa de considerarlo ladrón de grasa humana. Probable es que la circunstancia de ver traginar con",
+   "caja": [
+    1019,
+    1493,
+    1204,
+    1551
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n37/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0038.jp2/899,1373,425,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    50,
+    50
+   ],
+   "n": 38,
+   "hoja": 39,
+   "distancia": 0,
+   "texto": "grasa,",
+   "contexto": "se hizo invisible para mejor y más cómodamente extraerle la grasa, y el infe- liz dominado por tal idea desconfía de los",
+   "caja": [
+    1105,
+    681,
+    1312,
+    724
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n38/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0039.jp2/985,561,447,283/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    43,
+    43
+   ],
+   "n": 44,
+   "hoja": 45,
+   "distancia": 0,
+   "texto": "grasa",
+   "contexto": "las palabras kechuas vira, gra- sa y khocha, mar, o sea grasa del mar. Ksta interpretación extravagante, no se confirma con el",
+   "caja": [
+    923,
+    573,
+    1131,
+    631
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n44/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0045.jp2/803,453,448,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    37,
+    38
+   ],
+   "n": 44,
+   "hoja": 45,
+   "distancia": 0,
+   "texto": "gra- sa y",
+   "contexto": "nombre: unos creen que proviene de las palabras kechuas vira, gra- sa y khocha, mar, o sea grasa del mar. Ksta interpretación extravagante,",
+   "caja": [
+    227,
+    511,
+    1594,
+    635
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n44/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0045.jp2/107,391,1607,364/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    115,
+    115
+   ],
+   "n": 110,
+   "hoja": 111,
+   "distancia": 0,
+   "texto": "grasa,",
+   "contexto": "es a un blanco con la de trigo. Con esta grasa, que acomodan junto a los tallos de la paja, ceñida",
+   "caja": [
+    642,
+    1278,
+    850,
+    1322
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n110/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0111.jp2/522,1158,448,284/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    180,
+    180
+   ],
+   "n": 144,
+   "hoja": 145,
+   "distancia": 0,
+   "texto": "grasa",
+   "contexto": "en los nervios, se pasa por los pies y pantorrillas grasa de vicuña y cree que con ese ingrediente restablecerá su",
+   "caja": [
+    829,
+    2288,
+    1011,
+    2345
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n144/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0145.jp2/709,2168,422,297/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    157,
+    157
+   ],
+   "n": 258,
+   "hoja": 259,
+   "distancia": 0,
+   "texto": "grasa",
+   "contexto": "y vegetales que son los remedios que administra. También tiene grasa de animales, pedazos de cuero, hue- sos de conejo y ratón",
+   "caja": [
+    367,
+    1888,
+    543,
+    1946
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n258/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0259.jp2/247,1768,416,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    32,
+    32
+   ],
+   "n": 260,
+   "hoja": 261,
+   "distancia": 0,
+   "texto": "g-rasa",
+   "contexto": "la ílioila, oculta bajo el poncho.gran cantidad de re- medios, como g-rasa de serpiente, pelo de ga- to, huesos molidos, pedazos de madera,",
+   "caja": [
+    608,
+    620,
+    819,
+    680
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n260/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0261.jp2/488,500,451,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    74,
+    74
+   ],
+   "n": 278,
+   "hoja": 279,
+   "distancia": 0,
+   "texto": "grasa",
+   "contexto": "de esos inconvenientes, hace todo los posible por extraer la grasa de la ba- rrig-a del cadáver, untarse con ella las",
+   "caja": [
+    1140,
+    930,
+    1355,
+    988
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n278/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0279.jp2/1020,810,455,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    132,
+    132
+   ],
+   "n": 278,
+   "hoja": 279,
+   "distancia": 0,
+   "texto": "grasa",
+   "contexto": "poder nunca caerá en manos de la justicia. A la grasa humana le concede la virtud de reí-guar- dar al delincuente",
+   "caja": [
+    186,
+    1482,
+    374,
+    1542
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n278/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0279.jp2/66,1362,428,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    204,
+    204
+   ],
+   "n": 14,
+   "hoja": 15,
+   "distancia": 1,
+   "texto": "agradan",
+   "contexto": "quien prologamos, no ofrezca ni las bellezas retóricas que más agradan al gran público, ni los relumbrones de una afectada fra-",
+   "caja": [
+    1161,
+    2458,
+    1409,
+    2519
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n14/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0015.jp2/1041,2338,488,301/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    25,
+    25
+   ],
+   "n": 21,
+   "hoja": 22,
+   "distancia": 1,
+   "texto": "veras adora",
+   "contexto": "la hechicería. Kntre los santos del catolicismo, al que de- veras adora el indio y en quién tiene plena fe, es en",
+   "caja": [
+    378,
+    467,
+    569,
+    512
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n21/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0022.jp2/258,347,431,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    172,
+    172
+   ],
+   "n": 22,
+   "hoja": 23,
+   "distancia": 1,
+   "texto": "regresan",
+   "contexto": "lizar otras ceremonias, cual si realmente estuvie- ran despidiendo a una persona, regresan bai- lando a sus casas. Desde entonces, el lugar es tenido",
+   "caja": [
+    1218,
+    1951,
+    1529,
+    2009
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n22/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0023.jp2/1098,1831,551,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    21,
+    21
+   ],
+   "n": 23,
+   "hoja": 24,
+   "distancia": 1,
+   "texto": "agrada",
+   "contexto": "que viéndola, se muere definitivamente, porque al santo no le agrada ser sorprendido el momen- to en que desciende a caballo sobre",
+   "caja": [
+    584,
+    365,
+    813,
+    423
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n23/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0024.jp2/464,245,469,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    36,
+    36
+   ],
+   "n": 23,
+   "hoja": 24,
+   "distancia": 1,
+   "texto": "regresar",
+   "contexto": "to en que desciende a caballo sobre un individuo quien puede regresar en sí cuando no lo lian visto. Lnikas es el",
+   "caja": [
+    555,
+    534,
+    847,
+    578
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n23/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0024.jp2/435,414,532,284/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    117,
+    118
+   ],
+   "n": 25,
+   "hoja": 26,
+   "distancia": 1,
+   "texto": "atrás a",
+   "contexto": "alcohol. Kn hechicería, la importancia de la mujer queda muy atrás a la que se da al varón; en competen- cia con éste,",
+   "caja": [
+    322,
+    1350,
+    556,
+    1401
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n25/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0026.jp2/202,1230,474,291/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    216,
+    217
+   ],
+   "n": 25,
+   "hoja": 26,
+   "distancia": 1,
+   "texto": "ces, culebras, aranas",
+   "contexto": "de pájaros, lanas y caítos de diversos colores, muchas raí- ces, culebras, aranas y lechuzas domesticadas",
+   "caja": [
+    295,
+    2601,
+    841,
+    2653
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n25/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0026.jp2/175,2481,786,292/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    194,
+    195
+   ],
+   "n": 31,
+   "hoja": 32,
+   "distancia": 1,
+   "texto": "para salvarlo,",
+   "contexto": "me- nos, neutralizará los efectos de aquellos. En la lucha, que para salvarlo, sostendrán los brujos, tiene seguridad, que el suyo saldrá vencedor;",
+   "caja": [
+    542,
+    2330,
+    1001,
+    2386
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n31/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0032.jp2/422,2210,699,296/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    141,
+    142
+   ],
+   "n": 32,
+   "hoja": 33,
+   "distancia": 1,
+   "texto": "cursos para salir",
+   "contexto": "lucrativo y di- choso papel de hechiceros, son fecundos en re- cursos para salir airosos del paso. Cierta oca- sión fué capturado en una Policía",
+   "caja": [
+    379,
+    1651,
+    709,
+    1710
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n32/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0033.jp2/259,1531,570,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    10,
+    10
+   ],
+   "n": 35,
+   "hoja": 36,
+   "distancia": 1,
+   "texto": "grava",
+   "contexto": "— 18 — superstición nueva, ya no la olvida. Estase grava en su espíritu y le domina, convirtiéndose en una segunda",
+   "caja": [
+    157,
+    311,
+    354,
+    358
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n35/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0036.jp2/37,191,437,287/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    169,
+    169
+   ],
+   "n": 35,
+   "hoja": 36,
+   "distancia": 1,
+   "texto": "lograrán",
+   "contexto": "la profunda convicción de que con cualesquiera de estos procedimientos lograrán obtener lo que desean. La multiplicación de fiestas religiosas, la",
+   "caja": [
+    837,
+    1879,
+    1140,
+    1937
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n35/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0036.jp2/717,1759,543,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    36,
+    37
+   ],
+   "n": 35,
+   "hoja": 36,
+   "distancia": 1,
+   "texto": "para sacudirse",
+   "contexto": "no puede prescindir. Son fáciles para adquirir supersti- ciones, y difíciles para sacudirse de ellas. Los sacerdotes católicos, enseñando a la par de",
+   "caja": [
+    701,
+    531,
+    1155,
+    590
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n35/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0036.jp2/581,411,694,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    178,
+    178
+   ],
+   "n": 45,
+   "hoja": 46,
+   "distancia": 1,
+   "texto": "piedrasa",
+   "contexto": "a Tiahuana- cu, en donde encolerizado por la desobediencia, redujoa piedrasa losculpables, que hasta enton- ces habían vivido en la oscuridad; «mandó",
+   "caja": [
+    442,
+    2105,
+    724,
+    2167
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n45/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0046.jp2/322,1985,522,302/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    3,
+    4
+   ],
+   "n": 45,
+   "hoja": 46,
+   "distancia": 1,
+   "texto": "labras aymarás,",
+   "contexto": "— 28 - labras aymarás, j'uíra, producto y kota lago, al- terada después en ¡chocha por",
+   "caja": [
+    162,
+    245,
+    663,
+    301
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n45/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0046.jp2/42,125,741,296/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    38,
+    39
+   ],
+   "n": 45,
+   "hoja": 46,
+   "distancia": 1,
+   "texto": "palabras aymarás:",
+   "contexto": "Tal vez, nombre tan dis- cutido, se ha formado de las palabras aymarás: tiru, día, jake ge'úi^, jjocha hacedcr, o Fea, ha- cedor del",
+   "caja": [
+    1076,
+    553,
+    1623,
+    613
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n45/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0046.jp2/956,433,787,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    212,
+    212
+   ],
+   "n": 48,
+   "hoja": 49,
+   "distancia": 1,
+   "texto": "regresaban",
+   "contexto": "vez surgir a los es- pañoles de la mar, creyeron que regresaban a la tierra Huirakhocha y sus compañeros y los reci-",
+   "caja": [
+    1136,
+    2359,
+    1491,
+    2413
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n48/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0049.jp2/1016,2239,595,294/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    101,
+    102
+   ],
+   "n": 50,
+   "hoja": 51,
+   "distancia": 1,
+   "texto": "aguas a",
+   "contexto": "balsas do totora, contemplando constan- temente desde la superficie de las aguas a su pro- genitor, el limo del lago. (1) Los lupi-hakes o",
+   "caja": [
+    1159,
+    1225,
+    1410,
+    1269
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n50/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0051.jp2/1039,1105,491,284/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    126,
+    126
+   ],
+   "n": 57,
+   "hoja": 58,
+   "distancia": 1,
+   "texto": "brasas",
+   "contexto": "enfermedad, osea víctima de cons- tantes desgracias. Después de que las brasas se han consumido y extiguídose el fuego, vuel- ven a la",
+   "caja": [
+    1408,
+    1387,
+    1594,
+    1432
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n57/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0058.jp2/1288,1267,426,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    194,
+    194
+   ],
+   "n": 58,
+   "hoja": 59,
+   "distancia": 1,
+   "texto": "gresa alentado.",
+   "contexto": "el descen- diente va allí recibe un soplo vivificador y re- gresa alentado. En ese sitio ha sido reservada semejante virtud por la",
+   "caja": [
+    340,
+    2304,
+    707,
+    2354
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n58/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0059.jp2/220,2184,607,290/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    5,
+    5
+   ],
+   "n": 61,
+   "hoja": 62,
+   "distancia": 1,
+   "texto": "consagrada",
+   "contexto": "— 44 — La fiesta consagrada al El-aho, se celebraba durante varios días, en el solsticio",
+   "caja": [
+    596,
+    236,
+    952,
+    296
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n61/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0062.jp2/476,116,596,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    208,
+    208
+   ],
+   "n": 62,
+   "hoja": 63,
+   "distancia": 1,
+   "texto": "regresaron",
+   "contexto": "la confusión, de la compañía de sus familias y sólo regresaron al si- guiente día",
+   "caja": [
+    1141,
+    2493,
+    1484,
+    2538
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n62/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0063.jp2/1021,2373,583,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    171,
+    172
+   ],
+   "n": 62,
+   "hoja": 63,
+   "distancia": 1,
+   "texto": "palabras aymarás:",
+   "contexto": "cual alguna chuchería, que la ofrecían en venta, con las palabras aymarás: alacita, ala- cita, es decir, cómprame, cómprame. El estruendo y",
+   "caja": [
+    700,
+    2056,
+    1278,
+    2114
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n62/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0063.jp2/580,1936,818,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    42,
+    42
+   ],
+   "n": 63,
+   "hoja": 64,
+   "distancia": 1,
+   "texto": "consagraban",
+   "contexto": "a la Virgen, cuando en su interior, tal vez le consagraban a su predilecto Ekako, cuya imagen modelada de yeso y",
+   "caja": [
+    1155,
+    539,
+    1559,
+    598
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n63/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0064.jp2/1035,419,644,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    138,
+    138
+   ],
+   "n": 63,
+   "hoja": 64,
+   "distancia": 1,
+   "texto": "dras, a",
+   "contexto": "sucesivos fueron modificándo- se las costumbres de adquirir objetos con pie- dras, a las que se daba valor sólo en esa fiesta, con",
+   "caja": [
+    289,
+    1678,
+    345,
+    1721
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n63/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0064.jp2/169,1558,296,283/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    220,
+    220
+   ],
+   "n": 63,
+   "hoja": 64,
+   "distancia": 1,
+   "texto": "regresar",
+   "contexto": "bién ha desaparecido. Si antes en honor del Kkako, nadie debía regresar a su casa, lo que ha-",
+   "caja": [
+    721,
+    2567,
+    1000,
+    2612
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n63/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0064.jp2/601,2447,519,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    18,
+    19
+   ],
+   "n": 63,
+   "hoja": 64,
+   "distancia": 1,
+   "texto": "contiguas, acos-",
+   "contexto": "al margen de las aceras de la plaza y calles contiguas, acos- tumbraron, desde entonces, a encender en fila sus mecheros y velas",
+   "caja": [
+    1101,
+    304,
+    1581,
+    366
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n63/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0064.jp2/981,184,720,302/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    138,
+    139
+   ],
+   "n": 66,
+   "hoja": 67,
+   "distancia": 1,
+   "texto": "bautizara. Sabedor",
+   "contexto": "de su maestro y cuan- do éste regresó hizo que la bautizara. Sabedor el padre de lo que había ocurrido con su hija,",
+   "caja": [
+    1010,
+    1657,
+    1619,
+    1707
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n66/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0067.jp2/890,1537,849,290/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    94,
+    95
+   ],
+   "n": 71,
+   "hoja": 72,
+   "distancia": 1,
+   "texto": "lo logra su",
+   "contexto": "sus animales fa- voritos cuando los persigue el cazador, quién só- lo logra su intento cuando aquellos se han extra- viado de sus dominios; evita",
+   "caja": [
+    175,
+    1193,
+    434,
+    1259
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n71/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0072.jp2/55,1073,499,306/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    230,
+    230
+   ],
+   "n": 75,
+   "hoja": 76,
+   "distancia": 1,
+   "texto": "agrada",
+   "contexto": "no los ambiciona, porque no los com- prende. Lo que le agrada en el culto católico son las fiestas, porque le presentan",
+   "caja": [
+    815,
+    2478,
+    1060,
+    2535
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n75/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0076.jp2/695,2358,485,297/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    105,
+    105
+   ],
+   "n": 84,
+   "hoja": 85,
+   "distancia": 1,
+   "texto": "grosa y,",
+   "contexto": "que era considerado por el pueblo como una huaca mila- grosa y, en consecuencia, se la reverenciaba cu- briéndola constantemente de flores, mixtura",
+   "caja": [
+    354,
+    1388,
+    425,
+    1432
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n84/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0085.jp2/234,1268,311,284/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    204,
+    204
+   ],
+   "n": 84,
+   "hoja": 85,
+   "distancia": 1,
+   "texto": "sagrada",
+   "contexto": "Un militar despreocupado y torpe, redujo a pedazos la piedra sagrada con un tiro de dinamita, cau- sando el hecho, general y",
+   "caja": [
+    462,
+    2312,
+    721,
+    2368
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n84/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0085.jp2/342,2192,499,296/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    137,
+    137
+   ],
+   "n": 85,
+   "hoja": 86,
+   "distancia": 1,
+   "texto": "consagraban",
+   "contexto": "lindes, bien para las heredades o bien para los pueblos, consagraban fiestas y ho- locaustos. No estimaban menos los meteoritos y las",
+   "caja": [
+    835,
+    1488,
+    1243,
+    1546
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n85/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0086.jp2/715,1368,648,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    178,
+    179
+   ],
+   "n": 85,
+   "hoja": 86,
+   "distancia": 1,
+   "texto": "gran afecto",
+   "contexto": "tantos fetiches. Cuando alguien se encuentra una, la conserva con gran afecto y la reverencia teniéndola, desde en- tonces, como pénate de la",
+   "caja": [
+    141,
+    1972,
+    507,
+    2034
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n85/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0086.jp2/21,1852,606,302/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    129,
+    129
+   ],
+   "n": 107,
+   "hoja": 108,
+   "distancia": 1,
+   "texto": "reagravando",
+   "contexto": "vivo al brujo o hechicera, que han motivado y continúan reagravando el mal. Suponen que formando la imagen de un enemigo",
+   "caja": [
+    959,
+    1439,
+    1353,
+    1498
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n107/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0108.jp2/839,1319,634,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    180,
+    181
+   ],
+   "n": 109,
+   "hoja": 110,
+   "distancia": 1,
+   "texto": "negra, acompañando",
+   "contexto": "jar cuatro reales de plata en una olla que con- tenga tinta negra, acompañando el acto con una maldición al culpable, a fin de",
+   "caja": [
+    489,
+    1907,
+    1141,
+    1967
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n109/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0110.jp2/369,1787,892,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    239,
+    240
+   ],
+   "n": 116,
+   "hoja": 117,
+   "distancia": 1,
+   "texto": "para sangrías,",
+   "contexto": "que son adversísimos sobre ma- nera para todos, y en particular para sangrías, heridas y caídas. Tienen peligro de muerte, si en tales",
+   "caja": [
+    1115,
+    2429,
+    1552,
+    2488
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n116/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0117.jp2/995,2309,677,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    46,
+    47
+   ],
+   "n": 118,
+   "hoja": 119,
+   "distancia": 1,
+   "texto": "para sacar",
+   "contexto": "personas que no los tenían, se prestaban de his poseedoras, para sacar copias. Así ha podido trasmitirse hasta hoy, una vez que",
+   "caja": [
+    212,
+    657,
+    562,
+    704
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n118/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0119.jp2/92,537,590,287/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    148,
+    149
+   ],
+   "n": 120,
+   "hoja": 121,
+   "distancia": 1,
+   "texto": "Mientras abren",
+   "contexto": "dos banderitas en los extremos y una en el centro. Mientras abren surcos en el terreno arde un montón de bo- ñiga seca,",
+   "caja": [
+    173,
+    2000,
+    1632,
+    2126
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n120/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0121.jp2/53,1880,1699,366/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    10,
+    11
+   ],
+   "n": 121,
+   "hoja": 122,
+   "distancia": 1,
+   "texto": "diendo otras, al",
+   "contexto": "— 104 — cantares o Jayllitas, diciéndolas unas y respon- diendo otras, al seguir al labrador que conduce la yunta, derramando a la",
+   "caja": [
+    353,
+    325,
+    642,
+    375
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n121/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0122.jp2/233,205,529,290/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    208,
+    208
+   ],
+   "n": 122,
+   "hoja": 123,
+   "distancia": 1,
+   "texto": "abrasan",
+   "contexto": "En esos días, en que las heladas y el calor abrasan sus sementeras, matan los gérmenes y sepultan en frío sueño,",
+   "caja": [
+    191,
+    2074,
+    449,
+    2119
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n122/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0123.jp2/71,1954,498,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    75,
+    75
+   ],
+   "n": 124,
+   "hoja": 125,
+   "distancia": 1,
+   "texto": "agasajan",
+   "contexto": "tocar, sus kenas y pinquillos, mientras los viejos rodean y agasajan respetuosos al brujo, que ha acertado para (jue, según ellos,",
+   "caja": [
+    1021,
+    886,
+    1298,
+    949
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n124/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0125.jp2/901,766,517,303/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    28,
+    29
+   ],
+   "n": 124,
+   "hoja": 125,
+   "distancia": 1,
+   "texto": "emig-ran a",
+   "contexto": "cierran las puertas de sus casas y tapiándolas con adobes, emig-ran a las ciudades en busca de trabajo y ali- mentos; si, por",
+   "caja": [
+    180,
+    507,
+    505,
+    567
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n124/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0125.jp2/60,387,565,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    18,
+    18
+   ],
+   "n": 129,
+   "hoja": 130,
+   "distancia": 1,
+   "texto": "desgranan",
+   "contexto": "destiiiadn a dar grano, lo mismo que la quínua, la desgranan a golpes de palo, para lo que se colocan en",
+   "caja": [
+    914,
+    327,
+    1274,
+    384
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n129/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0130.jp2/794,207,600,297/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    102,
+    102
+   ],
+   "n": 129,
+   "hoja": 130,
+   "distancia": 1,
+   "texto": "granada, la",
+   "contexto": "se ob- tiene lanzando al aire paletadas de la mies des- granada, la que con el viento que hace, al caer en el",
+   "caja": [
+    440,
+    1199,
+    518,
+    1240
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n129/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0130.jp2/320,1079,318,281/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    39,
+    39
+   ],
+   "n": 130,
+   "hoja": 131,
+   "distancia": 1,
+   "texto": "desgranado.",
+   "contexto": "su vez. de medida para recibir el producto seco y desgranado. '^ Entregado el maíz a un cuidador, espe- cialmente nombrado, con",
+   "caja": [
+    670,
+    586,
+    1055,
+    646
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n130/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0131.jp2/550,466,625,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    104,
+    104
+   ],
+   "n": 130,
+   "hoja": 131,
+   "distancia": 1,
+   "texto": "desgranan",
+   "contexto": "y ayudantes; cuentan las panojas de la tniiestra, y las desgranan en algún costal o cajón, el cual des- pués sirve de",
+   "caja": [
+    282,
+    1422,
+    614,
+    1480
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n130/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0131.jp2/162,1302,572,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    140,
+    140
+   ],
+   "n": 143,
+   "hoja": 144,
+   "distancia": 1,
+   "texto": "regresando",
+   "contexto": "hasta alguna distancia del pueblo, don- de les hacen la cacharpaya, regresando de allí a sus casas. Al ejecutar tales ceremonias, no",
+   "caja": [
+    1022,
+    1713,
+    1396,
+    1770
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n143/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0144.jp2/902,1593,614,297/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    73,
+    73
+   ],
+   "n": 146,
+   "hoja": 147,
+   "distancia": 1,
+   "texto": "regresa",
+   "contexto": "cacharpaya, con laque actualmente se la conoce. Llenado el cumplido, regresa la co- mitiva embriagad^ no sin antes desear al viaje- ro que",
+   "caja": [
+    1186,
+    882,
+    1431,
+    942
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n146/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0147.jp2/1066,762,485,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    105,
+    105
+   ],
+   "n": 146,
+   "hoja": 147,
+   "distancia": 1,
+   "texto": "brasas",
+   "contexto": "divinidades . Algunos, el momento de la separación echan sobre brasas encendidas algu- na resina o queman algo en homenaje de la",
+   "caja": [
+    882,
+    1209,
+    1114,
+    1253
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n146/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0147.jp2/762,1089,472,284/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    5,
+    6
+   ],
+   "n": 149,
+   "hoja": 150,
+   "distancia": 1,
+   "texto": "para sanar",
+   "contexto": "— 132 — medios posibles para sanar a sus animales lo ha- i'ía con la mejor voluntad.",
+   "caja": [
+    650,
+    307,
+    999,
+    352
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n149/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0150.jp2/530,187,589,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    81,
+    81
+   ],
+   "n": 152,
+   "hoja": 153,
+   "distancia": 1,
+   "texto": "sagrada",
+   "contexto": "alguna montaña, cerro o altura, casi involunta- riamente repite la palabra sagrada de apachiia j se aproxima al montón de piedras que",
+   "caja": [
+    991,
+    949,
+    1262,
+    1008
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n152/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0153.jp2/871,829,511,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    15,
+    16
+   ],
+   "n": 153,
+   "hoja": 154,
+   "distancia": 1,
+   "texto": "piedras alguDa",
+   "contexto": "su vestido y la coloca allí, o pone entre las piedras alguDa pluma de ave. Se hinca de rodillas y pide a",
+   "caja": [
+    239,
+    343,
+    732,
+    401
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n153/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0154.jp2/119,223,733,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    121,
+    122
+   ],
+   "n": 163,
+   "hoja": 164,
+   "distancia": 1,
+   "texto": "palabras: Anima",
+   "contexto": "lo abandone, y llama en seguida a ésta, con las palabras: Anima de minino que- rido vente; ánima adorada de mi niño vuélve-",
+   "caja": [
+    549,
+    1343,
+    1120,
+    1406
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n163/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0164.jp2/429,1223,811,303/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    57,
+    57
+   ],
+   "n": 169,
+   "hoja": 170,
+   "distancia": 1,
+   "texto": "logrará",
+   "contexto": "envolver con ella un cabello de la mujer deseada v logrará que ésta cambie inmediatamente de sentimien- tos hacia él, haciendo que",
+   "caja": [
+    1361,
+    1001,
+    1582,
+    1058
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n169/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0170.jp2/1241,881,461,297/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    238,
+    239
+   ],
+   "n": 174,
+   "hoja": 175,
+   "distancia": 1,
+   "texto": "palabras ayno",
+   "contexto": "es- Pv»sa mi mujer, los indios casi no usan las palabras ayno y aynoni sino que las han reemplazado con el de",
+   "caja": [
+    1233,
+    2547,
+    1628,
+    2599
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n174/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0175.jp2/1113,2427,635,292/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    215,
+    215
+   ],
+   "n": 176,
+   "hoja": 177,
+   "distancia": 1,
+   "texto": "sagrada",
+   "contexto": "el padre de la novia toma algunas ho- jas de la sagrada planta y les alcanza a los pa- dres del novio, expresándoles",
+   "caja": [
+    450,
+    2371,
+    709,
+    2427
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n176/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0177.jp2/330,2251,499,296/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    65,
+    66
+   ],
+   "n": 177,
+   "hoja": 178,
+   "distancia": 1,
+   "texto": "palabra sartasifla^",
+   "contexto": "fué recibido. La ceremoniíi de la petición, conocida con la palabra sartasifla^ es común entre los indios y mestizos, con la diferencia",
+   "caja": [
+    257,
+    860,
+    849,
+    922
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n177/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0178.jp2/137,740,832,302/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    75,
+    75
+   ],
+   "n": 179,
+   "hoja": 180,
+   "distancia": 1,
+   "texto": "sagrada",
+   "contexto": "en aynis. La deuda contraída en esta forma la consideran sagrada y es imposible que dejen de satisfacerla. La finalidad perseguida",
+   "caja": [
+    942,
+    964,
+    1202,
+    1022
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n179/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0180.jp2/822,844,500,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    202,
+    202
+   ],
+   "n": 179,
+   "hoja": 180,
+   "distancia": 1,
+   "texto": "regresan",
+   "contexto": "los padrinos salen fuera y después de llenar su objeto, regresan siempre juntos. La preocupación es que no de- deben separarse",
+   "caja": [
+    1401,
+    2363,
+    1649,
+    2408
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n179/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0180.jp2/1281,2243,488,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    139,
+    140
+   ],
+   "n": 179,
+   "hoja": 180,
+   "distancia": 1,
+   "texto": "alegres aires",
+   "contexto": "un tambor y pitii, o flauta indígena, cuyos agudos y alegres aires tienen por objeto principal llamar la atención del público. Los",
+   "caja": [
+    242,
+    1684,
+    639,
+    1747
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n179/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0180.jp2/122,1564,637,303/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    162,
+    162
+   ],
+   "n": 180,
+   "hoja": 181,
+   "distancia": 1,
+   "texto": "sagrada",
+   "contexto": "vuestra vida libre de solteros, ahora otra luz, la luz sagrada del himeneo alumbra- rá vuestra existencia futura, si vosotros la ali-",
+   "caja": [
+    668,
+    1738,
+    943,
+    1798
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n180/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0181.jp2/548,1618,515,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    69,
+    69
+   ],
+   "n": 186,
+   "hoja": 187,
+   "distancia": 1,
+   "texto": "agradar",
+   "contexto": "Ks coqueta por inclinación natural y frágil por temperamento; gusta agradar y ser cortejada, y cuando alguna vez ama de veras",
+   "caja": [
+    848,
+    943,
+    1132,
+    1002
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n186/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0187.jp2/728,823,524,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    111,
+    111
+   ],
+   "n": 193,
+   "hoja": 194,
+   "distancia": 1,
+   "texto": "milagrosa,",
+   "contexto": "sus milagros. Hay ocasiones, cuando la efigie tiene prestigio de milagrosa, que se reciben hasta quince personas, otras, no pasan de",
+   "caja": [
+    1172,
+    1465,
+    1498,
+    1526
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n193/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0194.jp2/1052,1345,566,301/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    52,
+    53
+   ],
+   "n": 194,
+   "hoja": 195,
+   "distancia": 1,
+   "texto": "ceras al",
+   "contexto": "que se los paga en el acto. La víspera obsequia ceras al templo'y alguna especie al santo, loque llama obra. Estos objetos",
+   "caja": [
+    178,
+    704,
+    1631,
+    809
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n194/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0195.jp2/58,584,1693,345/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    217,
+    217
+   ],
+   "n": 201,
+   "hoja": 202,
+   "distancia": 1,
+   "texto": "regresan",
+   "contexto": "la hora del yantar y ahitos de comidas y licores, regresan después a la sala del baile a continuar con la",
+   "caja": [
+    144,
+    2299,
+    427,
+    2359
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n201/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0202.jp2/24,2179,523,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    233,
+    234
+   ],
+   "n": 201,
+   "hoja": 202,
+   "distancia": 1,
+   "texto": "horas avanzadas",
+   "contexto": "baile a continuar con la danza y el bureo hasta horas avanzadas de la noche. Al día siguiente se presentan nuevamente os",
+   "caja": [
+    1031,
+    2372,
+    1543,
+    2419
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n201/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0202.jp2/911,2252,752,287/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    126,
+    126
+   ],
+   "n": 204,
+   "hoja": 205,
+   "distancia": 1,
+   "texto": "ingresando",
+   "contexto": "ciudad de Oruro se singulariza la en~ trada de carnaval, ingresando a la población e^ domingo, cada tropa de bailarines, acompañada",
+   "caja": [
+    712,
+    1505,
+    1081,
+    1566
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n204/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0205.jp2/592,1385,609,301/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    119,
+    119
+   ],
+   "n": 205,
+   "hoja": 206,
+   "distancia": 1,
+   "texto": "regresaban",
+   "contexto": "al campo las familias que desea- ban rematar la fiesta, y regresaban en la noche formando pandillas de bailarines, al son de",
+   "caja": [
+    911,
+    1489,
+    1261,
+    1547
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n205/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0206.jp2/791,1369,590,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    65,
+    66
+   ],
+   "n": 206,
+   "hoja": 207,
+   "distancia": 1,
+   "texto": "tejar deveras a",
+   "contexto": "del falso clérigo, se hacían deferencias, terminando algunos por cor- tejar deveras a su supuesta esposa y tratarla con más soltura y confianza.",
+   "caja": [
+    324,
+    909,
+    627,
+    952
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n206/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0207.jp2/204,789,543,283/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    54,
+    54
+   ],
+   "n": 210,
+   "hoja": 211,
+   "distancia": 1,
+   "texto": "a.gradable",
+   "contexto": "desea que la chicha tenga bastante fuerza alcohólica y sea a.gradable al paladar, se la cierra en cántaros, introducien- (1).— La",
+   "caja": [
+    1327,
+    753,
+    1621,
+    810
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n210/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0211.jp2/1207,633,534,297/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    237,
+    237
+   ],
+   "n": 210,
+   "hoja": 211,
+   "distancia": 1,
+   "texto": "gravado",
+   "contexto": "todo lo nacional, para dar preferen- cia a lo exótico, han gravado estas chakhas^ que no deben va- ler con todos sus utensiMos^",
+   "caja": [
+    638,
+    2106,
+    841,
+    2153
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n210/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0211.jp2/518,1986,443,287/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    242,
+    243
+   ],
+   "n": 211,
+   "hoja": 212,
+   "distancia": 1,
+   "texto": "alegres aires",
+   "contexto": "vez seguida de una pequeña banda de músicos, que tocan alegres aires nacionales y de una partida de muchachos que hacen reventar",
+   "caja": [
+    145,
+    2447,
+    1599,
+    2572
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n211/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0212.jp2/25,2327,1694,365/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    163,
+    163
+   ],
+   "n": 212,
+   "hoja": 213,
+   "distancia": 1,
+   "texto": "Regresa",
+   "contexto": "después de expresar algunas breves palabras les da su bendición. Regresa el séquito a la casa de la patrona de la",
+   "caja": [
+    373,
+    1981,
+    641,
+    2041
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n212/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0213.jp2/253,1861,508,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    48,
+    48
+   ],
+   "n": 215,
+   "hoja": 216,
+   "distancia": 1,
+   "texto": "grasienta",
+   "contexto": "do, el Baco cochabambiuo, es sucio e hirsuto. Su caballera es grasienta y su nariz colorada y velluda, Y así, en vez",
+   "caja": [
+    619,
+    683,
+    927,
+    743
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n215/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0216.jp2/499,563,548,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    44,
+    44
+   ],
+   "n": 218,
+   "hoja": 219,
+   "distancia": 1,
+   "texto": "consagrada",
+   "contexto": "distinta en la for- ma, denominada Phnna Cancha, también noctur- na y consagrada a tíaco y a Venus indígenas. «Las criadas y doncellas",
+   "caja": [
+    353,
+    665,
+    717,
+    725
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n218/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0219.jp2/233,545,604,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    95,
+    95
+   ],
+   "n": 218,
+   "hoja": 219,
+   "distancia": 1,
+   "texto": "lograban",
+   "contexto": "todo un panorama de concupiscen- cia. «Allí iban cuantas muchachas lograban tomar la puerta y se perdían generalmente en sus orgías",
+   "caja": [
+    1408,
+    1202,
+    1664,
+    1260
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n218/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0219.jp2/1288,1082,496,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    178,
+    179
+   ],
+   "n": 219,
+   "hoja": 220,
+   "distancia": 1,
+   "texto": "gran algazara",
+   "contexto": "los lugares de cos- tumbre,debiendo ser colocado cada palo con gran algazara de la concurrencia que acudía a prestar su colaboración a",
+   "caja": [
+    141,
+    2377,
+    1590,
+    2502
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n219/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0220.jp2/21,2257,1689,365/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    201,
+    202
+   ],
+   "n": 220,
+   "hoja": 221,
+   "distancia": 1,
+   "texto": "taguas, aloja,",
+   "contexto": "fruta, ma- ní, cañas dulces, pastas con el nombre de tagua- taguas, aloja, chicha y aguardiente. Este día era de comer fruta. Las",
+   "caja": [
+    237,
+    2412,
+    662,
+    2477
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n220/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0221.jp2/117,2292,665,305/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    144,
+    144
+   ],
+   "n": 221,
+   "hoja": 222,
+   "distancia": 1,
+   "texto": "gresaban en",
+   "contexto": "Corpus» y después de hnberse divertido en el campo, re- gresaban en la noche a sus casas. Sólo desde ese momento cesaba",
+   "caja": [
+    421,
+    1655,
+    506,
+    1699
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n221/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0222.jp2/301,1535,325,284/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    41,
+    41
+   ],
+   "n": 231,
+   "hoja": 232,
+   "distancia": 1,
+   "texto": "regresarse",
+   "contexto": "la casa se atraca en el empedrado el bastón, debe regresarse porque al- go malo le ocurrirá a quien insista en continuar",
+   "caja": [
+    938,
+    659,
+    1272,
+    703
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n231/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0232.jp2/818,539,574,284/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    203,
+    204
+   ],
+   "n": 232,
+   "hoja": 233,
+   "distancia": 1,
+   "texto": "enaguas al",
+   "contexto": "algún disgusto doméstico. Para evitar los brujeríos, aconsejan po- nerse las enaguas al revés los días martes y vier- nes. La persona que",
+   "caja": [
+    418,
+    2490,
+    749,
+    2546
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n232/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0233.jp2/298,2370,571,296/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    52,
+    53
+   ],
+   "n": 240,
+   "hoja": 241,
+   "distancia": 1,
+   "texto": "piedras, a",
+   "contexto": "pueblo) y cogió cierta yerba que luego que- brantó en las piedras, a fin de que no pudiese ser conocida, como no lo",
+   "caja": [
+    592,
+    671,
+    913,
+    732
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n240/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0241.jp2/472,551,561,301/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    156,
+    157
+   ],
+   "n": 241,
+   "hoja": 242,
+   "distancia": 1,
+   "texto": "maneras aprende",
+   "contexto": "sólo tienen el recurso de las bruje- rías. De dos maneras aprende a curar el ciruja- no indígena o Sircamana, por trasmisión de",
+   "caja": [
+    567,
+    1835,
+    1090,
+    1894
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n241/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0242.jp2/447,1715,763,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    213,
+    213
+   ],
+   "n": 244,
+   "hoja": 245,
+   "distancia": 1,
+   "texto": "regresan",
+   "contexto": "presentes. La vida que llevan es misteriosa. Los de Curva, regresan de sus viajes arreando cada cual una tropa, más o",
+   "caja": [
+    370,
+    2491,
+    646,
+    2549
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n244/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0245.jp2/250,2371,516,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    48,
+    48
+   ],
+   "n": 252,
+   "hoja": 253,
+   "distancia": 1,
+   "texto": "regresa.",
+   "contexto": "dos leguas de distancia, de donde, llorando 86 despide y regresa. Kl vestido de viaje del callahuaya se com- pone de un",
+   "caja": [
+    506,
+    742,
+    736,
+    787
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n252/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0253.jp2/386,622,470,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    27,
+    27
+   ],
+   "n": 253,
+   "hoja": 254,
+   "distancia": 1,
+   "texto": "agradar",
+   "contexto": "siempre se asea y atavía sólo para parecer bien y agradar a los hombres, con objeto de atraerlos. La mujer casa-",
+   "caja": [
+    1223,
+    530,
+    1481,
+    587
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n253/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0254.jp2/1103,410,498,297/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    115,
+    116
+   ],
+   "n": 253,
+   "hoja": 254,
+   "distancia": 1,
+   "texto": "encuentra satisfecho",
+   "contexto": "Si aquél acepta esos obsequios, es señal de que se encuentra satisfecho de la conducta que su consorte ha observado durante su",
+   "caja": [
+    242,
+    1536,
+    901,
+    1586
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n253/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0254.jp2/122,1416,899,290/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    40,
+    41
+   ],
+   "n": 254,
+   "hoja": 255,
+   "distancia": 1,
+   "texto": "íntegra la",
+   "contexto": "cen al extraño. El lujo para ellos consiste en hacer llegar íntegra la tropa de muías o merca- derías que adquirieron en sus viajes,",
+   "caja": [
+    566,
+    781,
+    875,
+    840
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n254/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0255.jp2/446,661,549,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    27,
+    28
+   ],
+   "n": 262,
+   "hoja": 263,
+   "distancia": 1,
+   "texto": "atrás, a",
+   "contexto": "de que se irá, torna corriendo, sin volver la vista atrás, a la casa del paciente. Esta manera de medici- nar llamada miUuchaña,",
+   "caja": [
+    133,
+    510,
+    1592,
+    643
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n262/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0263.jp2/13,390,1699,373/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    42,
+    43
+   ],
+   "n": 266,
+   "hoja": 267,
+   "distancia": 1,
+   "texto": "mo. Análogas a",
+   "contexto": "ha absorvido en su tegumento los gérmenes patógenos del enfer- mo. Análogas a este sistema son las curaciones por medio de lagartijas vivas",
+   "caja": [
+    350,
+    704,
+    706,
+    763
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n266/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0267.jp2/230,584,596,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    137,
+    138
+   ],
+   "n": 267,
+   "hoja": 268,
+   "distancia": 1,
+   "texto": "irá sanando",
+   "contexto": "en la chimenea. A medida que va secando la corteza irá sanando la persona enferma. La mordedura del perro la curan hiriendo",
+   "caja": [
+    132,
+    1633,
+    489,
+    1693
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n267/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0268.jp2/12,1513,597,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    121,
+    122
+   ],
+   "n": 268,
+   "hoja": 269,
+   "distancia": 1,
+   "texto": "quemadura, sana,",
+   "contexto": "las moscas de una habitación. La flictena motivada por una quemadura, sana, si se aplica sobre ella, algodón escarmenado, Para arrancar una",
+   "caja": [
+    183,
+    1643,
+    1641,
+    1773
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n268/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0269.jp2/63,1523,1698,370/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    127,
+    128
+   ],
+   "n": 270,
+   "hoja": 271,
+   "distancia": 1,
+   "texto": "aguas aconsejan",
+   "contexto": "curar contemplando la caída de un arroyo cristalino a cuyas aguas aconsejan confiar los motivos que las causan y con fe absoluta",
+   "caja": [
+    959,
+    1628,
+    1450,
+    1686
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n270/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0271.jp2/839,1508,731,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    24,
+    24
+   ],
+   "n": 271,
+   "hoja": 272,
+   "distancia": 1,
+   "texto": "atrasado",
+   "contexto": "hacer brotar los dientes a los niños que se han atrasado en la dentición, pasándoles por las encías, una y otra",
+   "caja": [
+    1165,
+    493,
+    1469,
+    539
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n271/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0272.jp2/1045,373,544,286/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    218,
+    218
+   ],
+   "n": 275,
+   "hoja": 276,
+   "distancia": 1,
+   "texto": "regresa-",
+   "contexto": "con sus útiles, ali- mentos y bebidas, para cuando el ajayu regresa- se a su cuerpo no sufriera la falta de nada, ni",
+   "caja": [
+    1398,
+    2438,
+    1647,
+    2481
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n275/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0276.jp2/1278,2318,489,283/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    13,
+    13
+   ],
+   "n": 279,
+   "hoja": 280,
+   "distancia": 1,
+   "texto": "desagradables",
+   "contexto": "pronto desprende olores en la habitación don- de tiene su morada^ desagradables si es de avan- zada edad; soportables si es joven y",
+   "caja": [
+    771,
+    365,
+    1217,
+    423
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n279/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0280.jp2/651,245,686,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    60,
+    60
+   ],
+   "n": 279,
+   "hoja": 280,
+   "distancia": 1,
+   "texto": "bre brasas",
+   "contexto": "reúnen sus cabellos con incienso 3\" copal y poniéndolos so- bre brasas los ofrecen al rayo. El alma del que muere ahogado",
+   "caja": [
+    273,
+    987,
+    482,
+    1037
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n279/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0280.jp2/153,867,449,290/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    7,
+    7
+   ],
+   "n": 280,
+   "hoja": 281,
+   "distancia": 1,
+   "texto": "sagradas;",
+   "contexto": "— 263 — titulan esos restos reliquias sagradas; ee les lla- maba malquis y se les tenía como encargados",
+   "caja": [
+    1000,
+    335,
+    1318,
+    396
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n280/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0281.jp2/880,215,558,301/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    24,
+    25
+   ],
+   "n": 281,
+   "hoja": 282,
+   "distancia": 1,
+   "texto": "sepulturas abier-",
+   "contexto": "cadáveres y su afán de enterrarlo? lo más presto, en sepulturas abier- tas en cementerios destinados a ese objeto. Sin embargo, al esta-blecer",
+   "caja": [
+    1105,
+    487,
+    1594,
+    547
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n281/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0282.jp2/985,367,729,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    138,
+    139
+   ],
+   "n": 281,
+   "hoja": 282,
+   "distancia": 1,
+   "texto": "para salvarlo.",
+   "contexto": "y curanderos menean tristemente la cabeza y se declaran impotentes para salvarlo. «La enfermedad — dicen — ha penetrado bástala médula délos",
+   "caja": [
+    1183,
+    1898,
+    1601,
+    1955
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n281/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0282.jp2/1063,1778,658,297/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    35,
+    36
+   ],
+   "n": 283,
+   "hoja": 284,
+   "distancia": 1,
+   "texto": "quiera sacudir",
+   "contexto": "la dokn cia, volvería su ajayu a ocuparlo cuantas veces quiera sacudir su inercia y darle movimiento. Am- bas operaciones, fuertemente cambatidas por",
+   "caja": [
+    164,
+    622,
+    601,
+    684
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n283/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0284.jp2/44,502,677,302/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    197,
+    198
+   ],
+   "n": 283,
+   "hoja": 284,
+   "distancia": 1,
+   "texto": "ceras ardien-",
+   "contexto": "El cadáver deberá permanecer expuesto en la noche, rodeado de ceras ardien- tes, de su familia, amigos y personas pobres que acuden al",
+   "caja": [
+    1224,
+    2197,
+    1616,
+    2243
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n283/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0284.jp2/1104,2077,632,286/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    139,
+    139
+   ],
+   "n": 285,
+   "hoja": 286,
+   "distancia": 1,
+   "texto": "urasa,",
+   "contexto": "bastante ají, por lo que llaman el diCio hiiay- hca urasa, o sea la hora del ají. Terminada la comida y",
+   "caja": [
+    267,
+    1578,
+    499,
+    1617
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n285/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0286.jp2/147,1458,472,279/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    119,
+    120
+   ],
+   "n": 286,
+   "hoja": 287,
+   "distancia": 1,
+   "texto": "rastras, arreglando",
+   "contexto": "la so- lemnidad de aquellas horas sombrías, lo sacan afuera a rastras, arreglando después la ceniza esparcida y lo echan al granero, para",
+   "caja": [
+    394,
+    1455,
+    1033,
+    1519
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n286/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0287.jp2/274,1335,879,304/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    26,
+    26
+   ],
+   "n": 290,
+   "hoja": 291,
+   "distancia": 1,
+   "texto": "grata,",
+   "contexto": "lloros si se puede aprovechar de la ocasión para hacer grata, si- quiera un momento, la amarga vida? El que muere descansa,",
+   "caja": [
+    1275,
+    402,
+    1499,
+    457
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n290/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0291.jp2/1155,282,464,295/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    116,
+    116
+   ],
+   "n": 293,
+   "hoja": 294,
+   "distancia": 1,
+   "texto": "regresan",
+   "contexto": "ofertas, las oraciones y responsos en grande escala. Del cementerio regresan los que fueron a hacer rezar.y los rezadores embriagados a",
+   "caja": [
+    861,
+    1515,
+    1145,
+    1572
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n293/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0294.jp2/741,1395,524,297/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    46,
+    46
+   ],
+   "n": 294,
+   "hoja": 295,
+   "distancia": 1,
+   "texto": "poética-epigramática,",
+   "contexto": "ex- perimentan con el aereo ejercicio aparecen ataca' das de inspiración poética-epigramática, pues, con rara facilidad e ingenio dan por describir en",
+   "caja": [
+    788,
+    762,
+    1486,
+    826
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n294/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0295.jp2/668,642,938,304/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    194,
+    194
+   ],
+   "n": 294,
+   "hoja": 295,
+   "distancia": 1,
+   "texto": "regresan",
+   "contexto": "de amenizar la diversión con tales ac- tos.En la noche regresan en pandilla los grupos, al son de animadas orquestas, entonando",
+   "caja": [
+    664,
+    2279,
+    946,
+    2325
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n294/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0295.jp2/544,2159,522,286/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    153,
+    154
+   ],
+   "n": 294,
+   "hoja": 295,
+   "distancia": 1,
+   "texto": "otras a",
+   "contexto": "sus companeras, si se han portado con luci- de2,y suben otras a reemplazarlas, renovándose a menudo las columpiadoras. A la que no",
+   "caja": [
+    518,
+    1880,
+    757,
+    1920
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n294/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0295.jp2/398,1760,479,280/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    160,
+    161
+   ],
+   "n": 294,
+   "hoja": 295,
+   "distancia": 1,
+   "texto": "columpiadoras. A",
+   "contexto": "luci- de2,y suben otras a reemplazarlas, renovándose a menudo las columpiadoras. A la que no quiere improvisar coplas ni cantarlas la agitan",
+   "caja": [
+    526,
+    1950,
+    1116,
+    2012
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n294/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0295.jp2/406,1830,830,302/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

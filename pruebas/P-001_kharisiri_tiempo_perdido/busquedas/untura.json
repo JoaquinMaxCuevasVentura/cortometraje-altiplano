@@ -1,0 +1,589 @@
+{
+ "fuente": "F-002",
+ "identificador": "mitossupersticio00pareuoft",
+ "consulta": "untura",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": false
+ },
+ "ocr": "mitossupersticio00pareuoft_djvu.xml",
+ "fecha": "2026-12-09T11:58:11+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)",
+ "total": 26,
+ "hallazgos": [
+  {
+   "tramo": [
+    156,
+    157
+   ],
+   "n": 12,
+   "hoja": 13,
+   "distancia": 1,
+   "texto": "un trabajo",
+   "contexto": "ha salido de la pluma de un escritor nacional, Y un trabajo muy curioso en verdad . Recibámoslo, entonces, con simpático al-",
+   "caja": [
+    505,
+    1896,
+    821,
+    1959
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n12/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0013.jp2/385,1776,556,303/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    121,
+    121
+   ],
+   "n": 44,
+   "hoja": 45,
+   "distancia": 1,
+   "texto": "estructura",
+   "contexto": "blos de distinta índole 3^ lenguaje, hasta llegar a tener la estructura y fonética, que actualmen- te conserva. Uira, según Bertonio, es el",
+   "caja": [
+    463,
+    1352,
+    799,
+    1393
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n44/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0045.jp2/343,1232,576,281/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    14,
+    15
+   ],
+   "n": 73,
+   "hoja": 74,
+   "distancia": 1,
+   "texto": "un trato",
+   "contexto": "y que recihirá nuestro último aliento, no me- recemos más que un trato inhumano. Envíanos^ pues, alivio y una existencia menos tiñste y",
+   "caja": [
+    615,
+    331,
+    908,
+    377
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n73/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0074.jp2/495,211,533,286/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    101,
+    101
+   ],
+   "n": 75,
+   "hoja": 76,
+   "distancia": 1,
+   "texto": "desventuras",
+   "contexto": "lo que dicen, y para explicar el origen de sus desventuras y señalar a sus causantes, ha inventado otros espíritus malignos,",
+   "caja": [
+    314,
+    1192,
+    707,
+    1235
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n75/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0076.jp2/194,1072,633,283/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    20,
+    20
+   ],
+   "n": 80,
+   "hoja": 81,
+   "distancia": 1,
+   "texto": "sepultura,",
+   "contexto": "cabeza desprendida de un cadáver humano, que saltan- do de su sepultura, va rodando en busca del ene- migo que en vida le",
+   "caja": [
+    408,
+    651,
+    735,
+    711
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n80/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0081.jp2/288,531,567,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    42,
+    42
+   ],
+   "n": 80,
+   "hoja": 81,
+   "distancia": 1,
+   "texto": "guturales,",
+   "contexto": "males y lanzando a su paso gritos inarticulados y muy guturales, que en el silencio de la noche hacen un ruido",
+   "caja": [
+    1171,
+    805,
+    1497,
+    863
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n80/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0081.jp2/1051,685,566,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    220,
+    220
+   ],
+   "n": 105,
+   "hoja": 106,
+   "distancia": 1,
+   "texto": "cultura",
+   "contexto": "prédicas de los reli- giosos, ni con el avance de una cultura adelanta- da.    Polo de Ondegardo da los siguientes deta- (1) —Jíoletín",
+   "caja": [
+    1111,
+    2224,
+    1347,
+    2269
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n105/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0106.jp2/991,2104,476,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    195,
+    195
+   ],
+   "n": 136,
+   "hoja": 137,
+   "distancia": 1,
+   "texto": "agricultura.",
+   "contexto": "o se dedican a cualquier labor que no sea la agricultura. El aborigen cesa de ser labrador apenas cubre sus carnes",
+   "caja": [
+    242,
+    2206,
+    625,
+    2271
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n136/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0137.jp2/122,2086,623,305/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    174,
+    174
+   ],
+   "n": 167,
+   "hoja": 168,
+   "distancia": 1,
+   "texto": "sepultura,",
+   "contexto": "párvulo, deben encerrarse en su ataúd o ente- rrarse en su sepultura, porque, cuando algún pe- dazo queda en la casa, atrae desgracias.",
+   "caja": [
+    527,
+    2133,
+    861,
+    2191
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n167/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0168.jp2/407,2013,574,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    35,
+    36
+   ],
+   "n": 173,
+   "hoja": 174,
+   "distancia": 1,
+   "texto": "su naturaleza",
+   "contexto": "el frecuente ayuntamiento de los ganados, sien- tan despertarse precozmente en su naturaleza los instintos sexuales, y excitados p( r la ociosidad y",
+   "caja": [
+    1111,
+    554,
+    1533,
+    600
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n173/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0174.jp2/991,434,662,286/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    168,
+    168
+   ],
+   "n": 180,
+   "hoja": 181,
+   "distancia": 1,
+   "texto": "futura,",
+   "contexto": "otra luz, la luz sagrada del himeneo alumbra- rá vuestra existencia futura, si vosotros la ali- mentáis siempre con vuestro recíproco cariño, con",
+   "caja": [
+    818,
+    1815,
+    1085,
+    1877
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n180/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0181.jp2/698,1695,507,302/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    23,
+    24
+   ],
+   "n": 183,
+   "hoja": 184,
+   "distancia": 1,
+   "texto": "su naturaleza",
+   "contexto": "tre los que se presentan a ser sus concubinarios; está en su naturaleza decidirse por quien no me- rece la pena de sacrificarse. Klla",
+   "caja": [
+    371,
+    416,
+    811,
+    462
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n183/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0184.jp2/251,296,680,286/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    131,
+    131
+   ],
+   "n": 184,
+   "hoja": 185,
+   "distancia": 1,
+   "texto": "cultura",
+   "contexto": "es- pecie, hace olvidar toda distinción y miramien- tos impuestos por la cultura y triunfar los ins- tintos animales, se distingue en sus ideas",
+   "caja": [
+    834,
+    1579,
+    1071,
+    1625
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n184/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0185.jp2/714,1459,477,286/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    197,
+    197
+   ],
+   "n": 204,
+   "hoja": 205,
+   "distancia": 1,
+   "texto": "monturas",
+   "contexto": "de las cargas, caballeros sobre bestias bien enjaezadas y en monturas chapeadas con plata, espuelas del mismo metal, cual si vinieran",
+   "caja": [
+    829,
+    2216,
+    1144,
+    2256
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n204/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0205.jp2/709,2096,555,280/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    236,
+    237
+   ],
+   "n": 207,
+   "hoja": 208,
+   "distancia": 1,
+   "texto": "Su naturaleza",
+   "contexto": "recuer- do de su vida miserable o de sus desgracias. Kn Su naturaleza está ese algo tierno, triste, inten-",
+   "caja": [
+    134,
+    2595,
+    563,
+    2643
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n207/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0208.jp2/14,2475,669,288/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    152,
+    152
+   ],
+   "n": 238,
+   "hoja": 239,
+   "distancia": 1,
+   "texto": "pulturas comprueban",
+   "contexto": "terapéuticos o supersticiosos- Los cráneos excavados de las antiguas se- pulturas comprueban que los yatiris y amaititas empleaban también con rara corrección",
+   "caja": [
+    432,
+    2050,
+    809,
+    2109
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n238/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0239.jp2/312,1930,617,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    220,
+    220
+   ],
+   "n": 239,
+   "hoja": 240,
+   "distancia": 1,
+   "texto": "aventurar",
+   "contexto": "pariente en la pierna se determinarotí de cortarla y de aventurar por este camino, por- que, de no hacerlo, tenían por cierta",
+   "caja": [
+    644,
+    2336,
+    955,
+    2379
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n239/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0240.jp2/524,2216,551,283/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    43,
+    43
+   ],
+   "n": 244,
+   "hoja": 245,
+   "distancia": 1,
+   "texto": "cintura",
+   "contexto": "paja de Guayaquil, pantalón de casimir fino, sujetado a la cintura por una chiripá o cinturón adornado con monedas de plata",
+   "caja": [
+    296,
+    678,
+    532,
+    727
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n244/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0245.jp2/176,558,476,289/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    109,
+    109
+   ],
+   "n": 248,
+   "hoja": 249,
+   "distancia": 1,
+   "texto": "monturas.",
+   "contexto": "profu- sión en las cabezadas, riendas, arretrancas y es- tribos de sus monturas. La espuela roncadora de plata, el poncho largo de rico",
+   "caja": [
+    536,
+    1466,
+    873,
+    1516
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n248/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0249.jp2/416,1346,577,290/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    34,
+    34
+   ],
+   "n": 259,
+   "hoja": 260,
+   "distancia": 1,
+   "texto": "guturación,",
+   "contexto": "de- rramando un poco en el puelo, mientras continua- ba su misteriosa guturación, hizo asperges sobre el rostro de la mujer y obligóla",
+   "caja": [
+    658,
+    730,
+    1025,
+    789
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n259/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0260.jp2/538,610,607,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    71,
+    71
+   ],
+   "n": 261,
+   "hoja": 262,
+   "distancia": 1,
+   "texto": "calenturas,",
+   "contexto": "todas las dislocaciones viscerales. E)n los casos de fiebres y calenturas, co- mienza el cur'indero por frotar el cu-erpo del pa- ciente, con",
+   "caja": [
+    1096,
+    913,
+    1454,
+    962
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n261/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0262.jp2/976,793,598,289/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    196,
+    196
+   ],
+   "n": 275,
+   "hoja": 276,
+   "distancia": 1,
+   "texto": "envulturas",
+   "contexto": "acostumbrasen embalsamar los ca- dáveres con esmero, arropándolos con vendas y envulturas tejidas de paja y acomodarlos senta- dos en túmulos de fácil",
+   "caja": [
+    197,
+    2268,
+    530,
+    2314
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n275/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0276.jp2/77,2148,573,286/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    24,
+    24
+   ],
+   "n": 281,
+   "hoja": 282,
+   "distancia": 1,
+   "texto": "sepulturas",
+   "contexto": "cadáveres y su afán de enterrarlo? lo más presto, en sepulturas abier- tas en cementerios destinados a ese objeto. Sin embargo, al",
+   "caja": [
+    1105,
+    489,
+    1436,
+    547
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n281/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0282.jp2/985,369,571,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    116,
+    116
+   ],
+   "n": 287,
+   "hoja": 288,
+   "distancia": 1,
+   "texto": "sepultura,",
+   "contexto": "conducen la carga fúnebre. Antes de hacer descender a la sepultura, la viuda coloca junto al cadáver un atadito de to-",
+   "caja": [
+    1347,
+    1428,
+    1635,
+    1488
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n287/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0288.jp2/1227,1308,528,300/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    111,
+    111
+   ],
+   "n": 295,
+   "hoja": 296,
+   "distancia": 1,
+   "texto": "sepulturas",
+   "contexto": "cuando se codean con los muertos; cuando junto a las sepulturas se alegran parecen hallarse en un centro confor- me con su",
+   "caja": [
+    1351,
+    1373,
+    1658,
+    1432
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n295/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0296.jp2/1231,1253,547,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    30,
+    30
+   ],
+   "n": 304,
+   "hoja": 305,
+   "distancia": 1,
+   "texto": "funtrarias.",
+   "contexto": "y la influencia de la coca •JlT Capítulo IX,— -Prácíicas funtrarias. — I, Idea que tienen los indics y cholos del",
+   "caja": [
+    747,
+    688,
+    1019,
+    736
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n304/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0305.jp2/627,568,512,288/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

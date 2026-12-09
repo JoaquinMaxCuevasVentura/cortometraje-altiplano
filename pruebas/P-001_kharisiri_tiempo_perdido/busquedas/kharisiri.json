@@ -1,0 +1,127 @@
+{
+ "fuente": "F-002",
+ "identificador": "mitossupersticio00pareuoft",
+ "consulta": "kharisiri",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "mitossupersticio00pareuoft_djvu.xml",
+ "fecha": "2026-12-09T11:57:50+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)",
+ "total": 5,
+ "hallazgos": [
+  {
+   "tramo": [
+    51,
+    51
+   ],
+   "n": 36,
+   "hoja": 37,
+   "distancia": 0,
+   "texto": "kharisiri,",
+   "contexto": "fraile lo tiene como a un nigroinanta peli- groso.    Le llama kharisiri, es decir degollador, y cuenta de él, que desde mediados",
+   "caja": [
+    700,
+    735,
+    1033,
+    786
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n36/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0037.jp2/580,615,573,291/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    244,
+    244
+   ],
+   "n": 36,
+   "hoja": 37,
+   "distancia": 0,
+   "texto": "maban Kharisiri",
+   "contexto": "días del hecho. Al principio de la conquista española lla- maban Kharisiri al verdugo que degollaba a los ajusticiados, y creían que",
+   "caja": [
+    406,
+    2541,
+    739,
+    2588
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n36/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0037.jp2/286,2421,573,287/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    131,
+    131
+   ],
+   "n": 37,
+   "hoja": 38,
+   "distancia": 0,
+   "texto": "Kharisiri,",
+   "contexto": "memoria y sólo el último quedó con el mote de Kharisiri, terminando por tenerle miedo, a cau- sa de considerarlo ladrón de",
+   "caja": [
+    126,
+    1410,
+    478,
+    1468
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n37/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0038.jp2/6,1290,592,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    216,
+    217
+   ],
+   "n": 37,
+   "hoja": 38,
+   "distancia": 0,
+   "texto": "Kha- risiri.",
+   "contexto": "han sustituido con el fraile, dándole la terrible denominación de Kha- risiri. (1). (1). Parece en efecto, que e&ta leyenda, uo es",
+   "caja": [
+    124,
+    2206,
+    1575,
+    2330
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n37/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0038.jp2/4,2086,1691,364/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    88,
+    88
+   ],
+   "n": 300,
+   "hoja": 301,
+   "distancia": 0,
+   "texto": "kharisiri,",
+   "contexto": "sacerdote y confusión del fraile con el mi. to del kharisiri, — V. Influencia de los sue- ños j Capítulo II.",
+   "caja": [
+    545,
+    2314,
+    769,
+    2360
+   ],
+   "ancho_hoja": 1799,
+   "alto_hoja": 2874,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n300/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0301.jp2/425,2194,464,286/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

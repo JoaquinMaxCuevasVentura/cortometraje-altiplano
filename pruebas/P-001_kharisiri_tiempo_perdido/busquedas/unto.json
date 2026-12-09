@@ -1,0 +1,16 @@
+{
+ "fuente": "F-002",
+ "identificador": "mitossupersticio00pareuoft",
+ "consulta": "unto",
+ "parametros": {
+  "difuso": 0,
+  "parcial": false,
+  "antiguo": false
+ },
+ "ocr": "mitossupersticio00pareuoft_djvu.xml",
+ "fecha": "2026-12-09T11:58:12+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)",
+ "total": 0,
+ "hallazgos": [],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

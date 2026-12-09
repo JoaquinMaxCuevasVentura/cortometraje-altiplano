@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0027",
+ "tipo": "captura",
+ "fuente": "F-002",
+ "titulo_fuente": "Mitos, supersticiones y supervivencias populares de Bolivia",
+ "para": "P-001",
+ "n": 38,
+ "hoja": 39,
+ "pagina_impresa": "21",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "mitossupersticio00pareuoft",
+ "region": {
+  "x": 80,
+  "y": 260,
+  "ancho": 1690,
+  "alto": 620,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   1799,
+   2874
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0039.jp2/80,260,1690,620/1300,/0/default.jpg",
+ "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n38/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 0,
+ "pixeles": [
+  1300,
+  477
+ ],
+ "sha256": "8f301bc15fa057586c209d8d6cc229956f3df16d6c2ac220c0ef08275aa4f206",
+ "nota": "Paredes, 1920: 21. Variante: la víctima no lo vio; siente dolor y ve «la terrible mancha roja», y cree que el vampiro «se hizo invisible para mejor y más cómodamente extraerle la grasa».",
+ "dudas": [],
+ "fecha": "2026-12-09T12:00:53+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)"
+}

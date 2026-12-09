@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0029",
+ "tipo": "captura",
+ "fuente": "F-002",
+ "titulo_fuente": "Mitos, supersticiones y supervivencias populares de Bolivia",
+ "para": "P-001",
+ "n": 278,
+ "hoja": 279,
+ "pagina_impresa": "261",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "mitossupersticio00pareuoft",
+ "region": {
+  "x": 80,
+  "y": 770,
+  "ancho": 1690,
+  "alto": 800,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   1799,
+   2874
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/mitossupersticio00pareuoft%2Fmitossupersticio00pareuoft_jp2.zip%2Fmitossupersticio00pareuoft_jp2%2Fmitossupersticio00pareuoft_0279.jp2/80,770,1690,800/1300,/0/default.jpg",
+ "url_lector": "https://archive.org/details/mitossupersticio00pareuoft/page/n278/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 0,
+ "pixeles": [
+  1300,
+  616
+ ],
+ "sha256": "33b5cad5277773333ca96fedf0415a80f6eb7547bebb8ab26d19a318dd3574ea",
+ "nota": "Paredes, 1920: 261. Otro extractor: el que mata a alguien saca «la grasa de la barriga del cadáver» para que el alma de la víctima no venga «a inquietar su sueño». No es el kharisiri y la víctima está muerta: no entra en el criterio.",
+ "dudas": [],
+ "fecha": "2026-12-09T12:00:55+00:00",
+ "herramienta": "lab 0.1.0 (commit 2adfdf3)"
+}
