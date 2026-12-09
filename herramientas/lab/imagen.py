@@ -14,7 +14,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from . import VERSION, fichas, ia, local, red, rutas
+from . import VERSION, fichas, ia, iiif, local, red, rutas
 
 
 def _version_repo() -> str:
@@ -54,6 +54,10 @@ def pagina(codigo: str, n: int, ancho: int | None = 1200) -> Path:
         hojas = ia.lienzos(meta["identificador"], cache)
         destino = cache / "paginas" / f"n{n:04d}_w{ancho or 'max'}.jpg"
         return red.a_archivo(ia.url_imagen(hojas[n]["servicio"], "full", ancho), destino)
+    if meta.get("origen") == "iiif":
+        hojas = iiif.lienzos(meta["manifiesto"], cache)
+        destino = cache / "paginas" / f"n{n:04d}_w{ancho or 'max'}.jpg"
+        return red.a_archivo(iiif.url_imagen(hojas[n], "full", ancho), destino)
     png, _ = local.imagen_de_hoja(cache, n)
     return png
 
@@ -90,6 +94,20 @@ def capturar(codigo: str, n: int, region: list[int] | None, *, para: str, nota: 
             "url_lector": ia.url_lector(meta["identificador"], n),
             "pagina_automatica": automaticas.get(n),
             "confianza_paginas_ia": confianza,
+        })
+    elif meta.get("origen") == "iiif":
+        lienzo = iiif.lienzos(meta["manifiesto"], cache)[n]
+        reg = "full" if region is None else ",".join(str(int(v)) for v in region)
+        url = iiif.url_imagen(lienzo, reg, ancho)
+        red.a_archivo(url, destino, forzar=True)
+        ficha.update({
+            "identificador": lienzo["lienzo"],
+            "manifiesto": lienzo["manifiesto"],
+            "parte": lienzo["parte"], "orden_en_parte": lienzo["orden_en_parte"],
+            "region": {"x": region[0], "y": region[1], "ancho": region[2], "alto": region[3],
+                       "unidad": "px del lienzo IIIF", "lienzo": [lienzo["ancho"], lienzo["alto"]]} if region else "hoja completa",
+            "url_recorte": url,
+            "url_lector": iiif.url_visor(lienzo),
         })
     else:
         imagen, escala = local.imagen_de_hoja(cache, n)

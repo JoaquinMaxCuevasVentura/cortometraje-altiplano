@@ -12,7 +12,7 @@ refutacion: La herramienta no sirve si no encuentra una respuesta conocida, si u
 
 # La herramienta del laboratorio
 
-`./lab` es un programa de Python, sin servicios externos. Habla con archive.org (metadatos, manifiesto IIIF, OCR) y trabaja igual con PDF e imágenes propias. Usa `requests`, `Pillow`, `PyYAML`, `Jinja2`, `pdfplumber` y `lxml`, más pandoc, poppler y Chrome para maquetar.
+`./lab` es un programa de Python, sin servicios externos. Habla con archive.org (metadatos, manifiesto IIIF, OCR), con cualquier repositorio que publique manifiestos IIIF 2 o 3 (por ejemplo, el IAI de Berlín) y trabaja igual con PDF e imágenes propias. Usa `requests`, `Pillow`, `PyYAML`, `Jinja2`, `pdfplumber` y `lxml`, más pandoc, poppler y Chrome para maquetar.
 
 El lanzador ejecuta Python sin la carpeta actual en la ruta de módulos (`python3 -E -P`). Así, un archivo descargado nunca puede hacerse pasar por código de la herramienta.
 
@@ -40,6 +40,10 @@ El lanzador ejecuta Python sin la carpeta actual en la ruta de módulos (`python
 
 ```bash
 ./lab fuente texto F-002
+```
+
+```bash
+./lab fuente nueva "iiif:https://digital.iai.spk-berlin.de/viewer/api/v1/records/898746841/manifest/" --titulo "Boletín Titikaka, núms. 25-34" --derechos "…"
 ```
 
 ```bash
@@ -82,6 +86,7 @@ El lanzador ejecuta Python sin la carpeta actual en la ruta de módulos (`python
 | `fichas.py` | Lee y escribe fichas con propiedades YAML; da el siguiente código; exige las tres preguntas |
 | `red.py` | Descargas con caché, reintentos y modo sin red |
 | `ia.py` | archive.org: metadatos, manifiesto IIIF, páginas impresas, índice desde el OCR |
+| `iiif.py` | Cualquier manifiesto IIIF 2 o 3, también colecciones (los números de una revista en una sola serie de hojas); índice desde ALTO. Lo pidió P-004 (D-005) |
 | `local.py` | PDF e imágenes propias |
 | `texto.py` | Búsqueda aproximada |
 | `imagen.py` | Hojas y recortes con ficha de procedencia |

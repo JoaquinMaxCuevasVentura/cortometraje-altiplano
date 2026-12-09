@@ -1,7 +1,7 @@
 """Línea de órdenes del laboratorio. Uso: ./lab <orden> [opciones]
 
   entorno                         qué herramientas y qué red hay
-  fuente nueva ia:ID | url:URL | local:RUTA   registra una fuente y escribe su ficha
+  fuente nueva ia:ID | iiif:MANIFIESTO | url:URL | local:RUTA   registra una fuente y escribe su ficha
   fuente texto F-001              descarga o construye el índice de texto con coordenadas
   buscar F-001 "consulta"         busca en el OCR; --difuso, --parcial, --antiguo, --guardar
   pagina F-001 --hoja N           trae una hoja completa a la caché (no entra en git)
@@ -25,7 +25,7 @@ import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import VERSION, fichas, ia, imagen, local, maqueta, red, rutas, texto
+from . import VERSION, fichas, ia, iiif, imagen, local, maqueta, red, rutas, texto
 
 
 def _rel(ruta: Path) -> str:
@@ -65,7 +65,8 @@ def orden_entorno(_):
         print(f"  {'chrome':16} —")
     print("\nRED")
     for url in ("https://archive.org", "https://iiif.archive.org/iiif/3/arteygrammaticam00bert/manifest.json",
-                "https://scholar.archive.org", "https://monoskop.org", "https://commons.wikimedia.org"):
+                "https://scholar.archive.org", "https://monoskop.org", "https://commons.wikimedia.org",
+                "https://digital.iai.spk-berlin.de/viewer/api/v1/"):
         print(f"  {url[:60]:60} {red.hay_red(url)}")
 
 
@@ -119,6 +120,15 @@ def orden_fuente_nueva(a):
                 "pilar": a.pilar or "por decidir", "dudas": dudas}
         if meta["titulo"] != completo:
             meta["titulo_catalogo"] = completo
+    elif origen == "iiif":
+        datos, dudas = iiif.ficha_desde_manifiesto(valor, cache)
+        completo = datos.pop("titulo")
+        meta = {"codigo": codigo, "tipo": "fuente", "titulo": a.titulo or completo, "fecha": hoy,
+                "estado": "registrada", "origen": "iiif", "autor": a.autor or "", "fecha_impresa": a.fecha or "",
+                **datos, "acceso": "abierto (IIIF)", "derechos": a.derechos or "por verificar",
+                "pilar": a.pilar or "por decidir", "dudas": dudas}
+        if a.titulo and a.titulo != completo:
+            meta["titulo_catalogo"] = completo
     elif origen in ("url", "local"):
         if not (a.derechos and a.titulo and a.autor):
             raise SystemExit("Para url: y local: indica --titulo, --autor y --derechos "
@@ -133,7 +143,7 @@ def orden_fuente_nueva(a):
                 "acceso": "copia local fuera de git", "derechos": a.derechos, "pilar": a.pilar or "por decidir",
                 "dudas": ["Copia local: el repositorio guarda la ficha y los recortes justos, nunca el original."]}
     else:
-        raise SystemExit("Origen desconocido. Usa ia:IDENTIFICADOR, url:https://... o local:/ruta")
+        raise SystemExit("Origen desconocido. Usa ia:IDENTIFICADOR, iiif:URL_DEL_MANIFIESTO, url:https://... o local:/ruta")
     nombre = f"{codigo}_{a.slug or fichas.slug(str(meta.get('autor', '')).split(',')[0] + ' ' + str(meta.get('fecha_impresa', ''))[:4] + ' ' + meta['titulo'], 48)}.md"
     ruta = rutas.FUENTES / nombre
     fichas.escribir(ruta, meta, _cuerpo_ficha(meta, "./lab fuente nueva " + a.origen))
@@ -147,6 +157,8 @@ def _indice_de(codigo: str, forzar: bool = False) -> Path:
     cache = rutas.cache_de(codigo)
     if meta.get("origen") == "ia":
         return ia.construir_indice(meta["identificador"], cache, forzar=forzar)
+    if meta.get("origen") == "iiif":
+        return iiif.construir_indice(meta["manifiesto"], cache, forzar=forzar)
     return local.construir_indice(cache, forzar=forzar)
 
 
@@ -179,12 +191,17 @@ def orden_buscar(a):
         automaticas, _ = ia.paginas_impresas(meta["identificador"], rutas.cache_de(a.codigo))
     else:
         automaticas = {}
+    hojas_iiif = iiif.lienzos(meta["manifiesto"], rutas.cache_de(a.codigo)) if meta.get("origen") == "iiif" else []
     for h in hallazgos:
         h["pagina_automatica"] = automaticas.get(h["n"])
+        reg = imagen.region_alrededor(h["caja"], h["ancho_hoja"], h["alto_hoja"], margen=120)
         if meta.get("origen") == "ia":
             h["url_lector"] = ia.url_lector(meta["identificador"], h["n"])
-            reg = imagen.region_alrededor(h["caja"], h["ancho_hoja"], h["alto_hoja"], margen=120)
             h["url_region"] = ia.url_imagen(servicios[h["n"]], ",".join(map(str, reg)), 1000)
+        elif hojas_iiif:
+            h["parte"] = hojas_iiif[h["n"]]["parte"]
+            h["url_lector"] = iiif.url_visor(hojas_iiif[h["n"]])
+            h["url_region"] = iiif.url_imagen(hojas_iiif[h["n"]], ",".join(map(str, reg)), 1000)
     print(f"{len(hallazgos)} coincidencias de «{consulta}» en {a.codigo} "
           f"(difuso {a.difuso}, parcial {'sí' if a.parcial else 'no'}, grafía antigua {'sí' if a.antiguo else 'no'})")
     for i, h in enumerate(hallazgos[:a.max], 1):
@@ -237,7 +254,12 @@ def orden_hoja(a):
         _, meta, _ = fichas.ficha_de_fuente(a.fuente)
         for hoja in _hojas(a.hojas):
             ruta = imagen.pagina(a.fuente, hoja - 1, 360)
-            url = ia.url_lector(meta["identificador"], hoja - 1) if meta.get("origen") == "ia" else meta.get("url", "")
+            if meta.get("origen") == "ia":
+                url = ia.url_lector(meta["identificador"], hoja - 1)
+            elif meta.get("origen") == "iiif":
+                url = iiif.url_visor(iiif.lienzos(meta["manifiesto"], rutas.cache_de(a.fuente))[hoja - 1])
+            else:
+                url = meta.get("url", "")
             items.append({"imagen": ruta.resolve().as_uri(), "etiqueta": f"{a.fuente} · h. {hoja} · n{hoja - 1}", "url": url})
     pdf, png = maqueta.hoja_de_contactos(items, titulo=a.titulo, para=a.para, codigo=a.codigo, nota=a.nota or "")
     print(f"Hoja de contactos: {_rel(pdf)} · vista previa {_rel(png)}")
