@@ -131,6 +131,8 @@ Cotejo (L-002): mismas palabras y mismos cortes de línea, pero **una diferencia
 
 La diferencia admite dos explicaciones: Platzmann cambió el signo al recomponer, o las copias de 1612 no son iguales entre sí, porque en la época se corregía durante la tirada. Con cualquiera de las dos, una «transcripción diplomática», como la llama `codex:README.md`, se hace sobre una copia de 1612, y el facsímil queda como segundo testigo. `codex:decisiones/D01.md` transcribe «Tokh tokhtaatha.»: sigue a 1879.
 
+> **Actualización, 9 de diciembre.** P-003 lo resolvió con un tercer testigo, la copia de 1612 de la Biblioteca Nacional de Chile: también trae dos puntos. El punto es de Platzmann (L-003).
+
 ### C 2 · «Al ser golpeados» o «quando los prueuan»
 
 `codex:decisiones/D01.md` dice que la entrada reúne puerta y cántaro «bajo el ruido que dan al ser golpeados». La fuente dice otra cosa: la puerta suena «quando tocan o llaman» y los cántaros hendidos «quando los prueuan». Que se prueben a golpes es probable, pero Bertonio no lo dice.

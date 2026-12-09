@@ -1,0 +1,32 @@
+{
+ "codigo": "C-0009",
+ "tipo": "captura",
+ "fuente": "F-004",
+ "titulo_fuente": "Vocabulario de la lengua aymara",
+ "para": "P-003",
+ "n": 858,
+ "hoja": 859,
+ "pagina_impresa": "357",
+ "pagina_estado": "leída en la imagen",
+ "origen": "url",
+ "original": "2cb87813de30e1c33190a901ceb06310206666f5ccef3914a76326596b5a1487",
+ "url_fuente": "http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0014761.pdf",
+ "region": {
+  "x": 375,
+  "y": 840,
+  "ancho": 350,
+  "alto": 205,
+  "unidad": "px"
+ },
+ "pixeles": [
+  350,
+  205
+ ],
+ "sha256": "90af689c82a0d4a5889a0d703b41147d2eac196facd7e41d7c3e39afee0e6bee",
+ "nota": "Ejemplar de 1612 de la Biblioteca Nacional de Chile (Memoria Chilena). Página 859 del PDF; folio 357 de la segunda parte, leído en la imagen. Tras tokhtaatha, dos puntos: misma forma que en «Tocoptatha:» y distinta del punto de «prueuan.» en la misma página.",
+ "dudas": [
+  "El PDF es de 2005, a 144 ppp: cada punto del signo ocupa 2 o 3 píxeles. La lectura se apoya en la comparación con un «:» y un «.» seguros de la misma página."
+ ],
+ "fecha": "2026-12-09T03:13:53+00:00",
+ "herramienta": "lab 0.1.0 (commit 959ed03)"
+}

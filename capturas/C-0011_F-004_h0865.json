@@ -1,0 +1,32 @@
+{
+ "codigo": "C-0011",
+ "tipo": "captura",
+ "fuente": "F-004",
+ "titulo_fuente": "Vocabulario de la lengua aymara",
+ "para": "P-003",
+ "n": 864,
+ "hoja": 865,
+ "pagina_impresa": "363 (impreso «393»)",
+ "pagina_estado": "leída en la imagen",
+ "origen": "url",
+ "original": "2cb87813de30e1c33190a901ceb06310206666f5ccef3914a76326596b5a1487",
+ "url_fuente": "http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0014761.pdf",
+ "region": {
+  "x": 540,
+  "y": 0,
+  "ancho": 221,
+  "alto": 95,
+  "unidad": "px"
+ },
+ "pixeles": [
+  221,
+  95
+ ],
+ "sha256": "0b8bc26432253332a46485c704ad6054d5c55dfca148d64d0a03d2d00f38dc7a",
+ "nota": "Hallazgo de paso. Folio de la página que sigue a la 362 en el ejemplar de la BN de Chile: impreso «393». En el de la JCB (C-0012) se lee «363». Las copias de 1612 difieren aquí.",
+ "dudas": [
+  "Imagen a 144 ppp; el 9 se lee con claridad, pero el autor debe confirmarlo."
+ ],
+ "fecha": "2026-12-09T03:14:59+00:00",
+ "herramienta": "lab 0.1.0 (commit 959ed03)"
+}

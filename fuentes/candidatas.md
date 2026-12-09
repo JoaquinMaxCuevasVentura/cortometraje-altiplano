@@ -45,11 +45,22 @@ Vienen de `codex:fuentes/indice.md` (D-004). Las direcciones responden; el conte
 | Territorios Sonoros, MUSEF (Bolivia) | `musef.gob.bo` | Las grabaciones sonoras que estaban sin buscar (D), con lugar, ocasión, fecha y responsable |
 | Bertonio, facsímil de Platzmann (Leipzig, 1879), parte segunda | `vocabulariodela00bertgoog` | Registrada como F-003 para el cotejo con 1612 (L-002). Segundo testigo, no el principal |
 
-## D · Monoskop
+## D · Comprobadas el 9 de diciembre (D-005)
+
+| Fuente | Dónde | Lo comprobado | Para qué podría entrar |
+|---|---|---|---|
+| *Boletín Titikaka* (Puno), núms. 25-34, 1928-1930 | IAI, Berlín. PI del periódico `898746841`; manifiesto IIIF 2 en `digital.iai.spk-berlin.de/viewer/api/v1/records/898746841/manifest/` | 10 números de 5 páginas, acceso abierto. Faltan los núms. 1-24 | Una pregunta de Churata con textos fechados (D-005, D) |
+| Girault, «Musique Aymara de Bolivie» (grab. 1953-1957, publ. 1959) | CREM-CNRS, `CNRSMH_E_1959_003_013` | Solo metadatos; derechos restringidos | Una prueba sonora; para escuchar, el disco |
+| R. y M. d'Harcourt, «La musique des Aymara sur les hauts plateaux boliviens» (1959) | Persée, `doi:10.3406/jsa.1959.1189` | Abierto; 129 páginas | Leer antes de escuchar |
+| Posnansky, figuras de la *Guía general ilustrada… de Tihuanacu* | Wikimedia Commons | Hay archivos; derechos por archivo | Tiwanaku y las chullpas en imagen |
+
+El Bertonio de 1612 de Memoria Chilena ya no es candidato: es F-004.
+
+## E · Monoskop
 
 `monoskop.org` responde. No tiene páginas para Rivera Cusicanqui ni para Churata. Su buscador devuelve el *Agropoetics Reader* (2020) al buscar «cusicanqui». No se abrió: queda para cuando una prueba lo pida.
 
-## E · Sin buscar todavía
+## F · Sin buscar todavía
 
 - Grabaciones sonoras: ~~sin buscar~~ Codex encontró Territorios Sonoros (C). Falta buscar el viento.
 - Fotolibros andinos y de lo siniestro.

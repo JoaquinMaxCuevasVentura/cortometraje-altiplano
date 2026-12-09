@@ -47,16 +47,16 @@ pip install -r requirements.txt
 
 Sin red, `LAB_SIN_RED=1 ./lab …` trabaja solo con lo que ya está en `fuentes/_cache/` y con las fuentes locales.
 
-## Estado al 8 de diciembre de 2026
+## Estado al 9 de diciembre de 2026
 
 | Cifra | Qué |
 |---|---|
-| 3 | Fuentes registradas: Bertonio, 1612 (F-001); Paredes, 1920 (F-002), y el facsímil de Bertonio de 1879 que usó Codex (F-003) |
-| 8 | Capturas: la entrada *apachita* (C-0001 a C-0003) y el cotejo de la página 357 en los dos testigos de Bertonio (C-0004 a C-0008) |
-| 1 | Prueba cerrada: P-000, calibración de la herramienta. Pasa con una reserva |
+| 4 | Fuentes registradas: Bertonio, 1612, en la copia de la JCB (F-001) y en la de la BN de Chile (F-004); Paredes, 1920 (F-002), y el facsímil de Bertonio de 1879 que usó Codex (F-003) |
+| 12 | Capturas: la entrada *apachita* (C-0001 a C-0003) y la página 357 de Bertonio en tres testigos (C-0004 a C-0012) |
+| 2 | Pruebas cerradas: P-000, calibración de la herramienta, pasa con una reserva; P-003, tercer testigo de Bertonio |
 | 1 | Prueba preregistrada, sin ejecutar: P-001, kharisiri y tiempo perdido |
-| 4 | Decisiones propuestas: arquitectura, entrada, instrumentos y contraste con Codex |
-| 2 | Láminas: L-001 y L-002 |
+| 5 | Decisiones propuestas: arquitectura, entrada, instrumentos, contraste con Codex y repositorios |
+| 3 | Láminas: L-001 a L-003 |
 
 ## Lo siguiente
 

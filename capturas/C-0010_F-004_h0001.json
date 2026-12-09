@@ -1,0 +1,24 @@
+{
+ "codigo": "C-0010",
+ "tipo": "captura",
+ "fuente": "F-004",
+ "titulo_fuente": "Vocabulario de la lengua aymara",
+ "para": "P-003",
+ "n": 0,
+ "hoja": 1,
+ "pagina_impresa": "s/n",
+ "pagina_estado": "leída en la imagen",
+ "origen": "url",
+ "original": "2cb87813de30e1c33190a901ceb06310206666f5ccef3914a76326596b5a1487",
+ "url_fuente": "http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0014761.pdf",
+ "region": "hoja completa",
+ "pixeles": [
+  700,
+  1014
+ ],
+ "sha256": "e16da163e5e3656037c93e3a60d6091f7891f06bd4ce8a0a82a854fb34cbe08e",
+ "nota": "Portada del ejemplar de la Biblioteca Nacional de Chile: Primera parte, «Impresso enla casa dela Compañia de Iesus de Iuli Pueblo… Por Francisco del Canto. 1612». Reproducción fotográfica del impreso (trasluce el reverso), no un facsímil.",
+ "dudas": [],
+ "fecha": "2026-12-09T03:14:15+00:00",
+ "herramienta": "lab 0.1.0 (commit 959ed03)"
+}

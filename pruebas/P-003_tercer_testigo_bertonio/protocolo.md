@@ -3,7 +3,7 @@ codigo: P-003
 tipo: prueba
 titulo: ¿Los dos puntos tras «tokhtaatha» son del impreso de 1612? Un tercer testigo de Bertonio
 fecha: '2026-12-09'
-estado: preregistrada, sin ejecutar
+estado: cerrada
 contraste: coherencia documental
 fuentes: [F-001, F-003, F-004]
 ejecuta: Claude busca la hoja, recorta y lee el signo; el autor confirma la lectura en la imagen
@@ -78,3 +78,7 @@ No reconstruye la historia de la edición ni dice cuál copia es anterior. No to
 ## G · Coste
 
 Una descarga de 170 MB y media hora.
+
+---
+
+Cerrada el 9 de diciembre de 2026. El resultado está en `resultado.md`.

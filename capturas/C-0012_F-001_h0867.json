@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0012",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "P-003",
+ "n": 866,
+ "hoja": 867,
+ "pagina_impresa": "363",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "vocabulariodelal00bert",
+ "region": {
+  "x": 1500,
+  "y": 330,
+  "ancho": 700,
+  "alto": 230,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2574,
+   3543
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0867.jp2/1500,330,700,230/600,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n866/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  600,
+  197
+ ],
+ "sha256": "c50979db6e2b4975116eb8a7117327c3da1b4d0bf00e0ead73ee05f0e3084a2f",
+ "nota": "Hallazgo de paso. El mismo folio en el ejemplar de la JCB: «363». En el de la BN de Chile (C-0011), «393».",
+ "dudas": [],
+ "fecha": "2026-12-09T03:15:00+00:00",
+ "herramienta": "lab 0.1.0 (commit 959ed03)"
+}
