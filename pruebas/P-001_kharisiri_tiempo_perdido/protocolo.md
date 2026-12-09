@@ -82,3 +82,19 @@ Antes de leer las coincidencias se leen las hojas del índice. El autor anota lo
 ## G · Coste previsto
 
 Una sesión. Las consultas tardan un minuto; la lectura depende de cuántas hojas salgan.
+
+---
+
+## Enmienda 1 · 9 de diciembre de 2026, antes de ejecutar
+
+El autor pidió seguir con las tareas pendientes, y eso se toma como aprobación del criterio, que no cambia. Lo que cambia, antes de abrir el OCR de Paredes:
+
+1. **Cuatro columnas más en la codificación,** como propuso D-004 (B 1):
+   - `localidad`: dónde sitúa Paredes la creencia, o «no consta»;
+   - `informante`: de quién la recoge, o «no consta»;
+   - `voz`: si Paredes narra, cita a alguien o juzga;
+   - `variante`: si el pasaje dice que hay otras versiones.
+
+   Lo que dice Paredes es su voz de 1920, no la creencia.
+2. **Quién lee.** Claude lee las imágenes, codifica y anota «falta la confirmación del autor» en `leido_por`, como en P-003 y P-004. Las hojas del índice (B 3) también las elige Claude y las confirma el autor.
+3. **Lo que ya se sabe de otra fuente.** P-004 encontró en Churata (1928) la glosa «Karisiri, lo que mata al hombre, el que mata». No entra en P-001: es otra fuente. Las consultas de B 2 siguen congeladas como están.
