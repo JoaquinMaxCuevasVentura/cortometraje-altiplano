@@ -54,9 +54,9 @@ Sin red, `LAB_SIN_RED=1 ./lab …` trabaja solo con lo que ya está en `fuentes/
 | 5 | Fuentes registradas: Bertonio, 1612, en la copia de la JCB (F-001) y en la de la BN de Chile (F-004); Paredes, 1920 (F-002); el facsímil de Bertonio de 1879 que usó Codex (F-003), y el *Boletín Titikaka*, núms. 25-34 (F-005) |
 | 34 | Capturas: la entrada *apachita* (C-0001 a C-0003), la página 357 de Bertonio en tres testigos (C-0004 a C-0012), «El Kamili» de Churata (C-0013 a C-0022) el kharisiri en Paredes (C-0023 a C-0029) ccari- en Bertonio (C-0031 a C-0037) y la portada del ejemplar de la JCB (C-0038) |
 | 5 | Pruebas cerradas: P-000, calibración, pasa con una reserva; P-001, el kharisiri en Paredes, documentado; P-002, ccari- en Bertonio, refutada; P-003, tercer testigo de Bertonio; P-004, Churata sí glosa |
-| 5 | Decisiones propuestas: arquitectura, entrada, instrumentos, contraste con Codex y repositorios |
+| 6 | Decisiones propuestas: arquitectura, entrada, instrumentos, contraste con Codex, repositorios y producción mínima |
 | 8 | Láminas: L-001 a L-008 |
 
 ## Lo siguiente
 
-P-001 documentó la pieza central de la entrada: en Paredes (1920), la víctima del kharisiri duerme y no sabe qué pasó (D-002, H). P-002 dejó la etimología «el que corta» como hipótesis (D-002, I). Lo siguiente es un fragmento mínimo de montaje que pruebe el corte como incisión. El autor confirma las lecturas de P-001, P-003 y P-004 y decide sobre las propuestas de D-002 a D-005.
+P-001 documentó la pieza central de la entrada: en Paredes (1920), la víctima del kharisiri duerme y no sabe qué pasó (D-002, H). P-002 dejó la etimología «el que corta» como hipótesis (D-002, I). El autor pidió un corto con lo mínimo y, quizá, animado en pasteles al óleo: D-006 lo reduce a un cuarto, una noche y un cuerpo, y hace de cada técnica del pastel una operación del kharisiri. Lo siguiente es P-005, un animatic de cuatro pasteles que prueba si basta un corte y un cardenal (borrador: espera los pasteles). El autor confirma las lecturas de P-001, P-003 y P-004 y decide sobre las propuestas de D-002 a D-005.
