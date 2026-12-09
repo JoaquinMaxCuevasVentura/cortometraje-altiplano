@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>{{ titulo }}</title>
+<link rel="stylesheet" href="{{ css }}">
+{% include "_cabecera.html" %}
+</head>
+<body class="guion">
+<section class="portada">
+  <dl class="ficha">{% for e, v in ficha %}<dt>{{ e }}</dt><dd>{{ v }}</dd>{% endfor %}</dl>
+  <h1>{{ titulo }}</h1>
+</section>
+{% if notas %}
+<section class="preguntas">
+  <div class="fila"><div class="clave">Notas</div><div class="texto">{{ notas|safe }}</div></div>
+</section>
+{% endif %}
+<main class="guion">{{ cuerpo|safe }}</main>
+<footer class="pie"><span>{{ origen }}</span><span>Maquetado el {{ hoy }} con ./lab maquetar</span></footer>
+</body></html>

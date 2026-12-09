@@ -3,14 +3,14 @@ codigo: D-008
 tipo: decisión
 titulo: El storyboard en Blender, con la textura de los pasteles del autor
 fecha: '2026-12-09'
-estado: propuesta; decide el autor
+estado: adoptada por el autor para el inicio de cada escena (actualización al final)
 contraste: viabilidad técnica
 dificultad: Decidir encuadres, recorridos de cámara, luces y duraciones antes de pintar, sin gastar pasteles en planos que después no se usan.
 decision: Qué planos se pintan, cuántos y con qué cámara; y si los fondos o las capas de luz pueden salir de Blender.
 refutacion: Blender no compensa si armar la escena cuesta más que dibujar las miniaturas de 5 × 7 cm que ya pide la guía del autor, o si el aspecto del render engaña sobre lo que el pastel puede hacer.
 dudas:
 - Del video que mandó el autor solo se leyeron el título y el autor, «Watercolor-like compositing in Blender» de Paul-guilhem Repaux. No se vio. Es acuarela, no óleo.
-- Blender no está instalado en este entorno (D-003). Lo que se dice de sus nodos hay que comprobarlo en la versión que se instale.
+- Blender no está instalado en este entorno (D-003). Lo que se dice de sus nodos hay que comprobarlo en la versión que se instale. *Actualización del 9 de diciembre de 2026: se instaló Blender 4.5.17 LTS, fuera del repositorio, con su suma de verificación. El nodo Kuwahara sigue sin probar.*
 ---
 `2026 · Cortometraje Altiplano · Decisión · D-008`
 
@@ -47,3 +47,15 @@ La guía de los seis pasteles del autor dice, del frotado: «la textura la pone 
 ## E · Dónde
 
 Blender es gratuito y corre en el computador del autor. En este entorno se puede instalar para generar escenas y renders desde código cuando haya escaleta: es una descarga de unos cientos de megas, y sin tarjeta gráfica se renderiza con Cycles en CPU, más lento.
+
+## F · Actualización, 9 de diciembre de 2026
+
+El autor pidió «modelar todas las escenas de la escaleta en Blender, para tener el inicio de cada escena o toma», y dibujarlas después con su estilo y sus materiales. Cambia el orden de D: Blender va antes que las miniaturas a mano, y para todas las escenas, no solo para las de cámara móvil. Es el punto C 4: el render como esqueleto, el pastel encima.
+
+Está en `storyboard/`:
+
+- `escenas.py` arma tres decorados (la chujlla, la casa del curandero y el pueblo) y una cámara por escena;
+- `inicios/` guarda, por escena, un render en grises y otro solo de líneas, en 1.33:1;
+- `escenas.blend` permite mover las cámaras a mano.
+
+Lo que tiene fuente y lo que no está en `storyboard/LEEME.md`. La refutación de esta decisión sigue en pie: si armar una escena cuesta más que dibujar su miniatura, o si el render engaña sobre lo que el pastel puede hacer, Blender se queda en el esqueleto.

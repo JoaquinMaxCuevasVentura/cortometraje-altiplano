@@ -3,7 +3,7 @@ codigo: D-009
 tipo: decisión
 titulo: El tono. Terror con estética de wéstern en el altiplano, con un ente que no se explica
 fecha: '2026-12-09'
-estado: propuesta; el autor descartó el camino D y adelantó época y víctima (F)
+estado: el autor descartó el camino D, adelantó época y víctima (F) y escribió su camino (D-010)
 contraste: potencia poética y coherencia documental
 dudas:
 - De Werwulf, de Eggers, solo se sabe lo anunciado (de memoria, una película de época con estreno previsto para fines de 2026). No se ha visto y no se desarma hasta que el autor la vea. *Actualización del 9 de diciembre de 2026: lo anunciado está ahora en O-003, con sus fuentes; el estreno en EE. UU. es el 25 de diciembre de 2026.*
@@ -92,3 +92,5 @@ Junta los caminos de D-007: el wéstern y el despojo de «La sequía» (B 3), el
 **Lo que queda en espera.** P-005 se pensó para una víctima y un cuerpo. Con la comunidad como víctima, su estímulo cambia, y se rehace cuando haya escena.
 
 **Lo que falta.** Que el autor describa su camino: si es uno de los cuatro de D-007, una mezcla, o algo que no está aquí. Con eso empieza la escaleta.
+
+> **Actualización, 9 de diciembre.** El autor describió su camino y fijó el formato: 1.33:1, en pastel. Está en D-010.

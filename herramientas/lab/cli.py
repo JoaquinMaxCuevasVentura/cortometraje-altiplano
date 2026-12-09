@@ -8,7 +8,7 @@
   recortar F-001 --hoja N ...     recorte con ficha de procedencia en capturas/ (exige --para)
   hoja-contactos ...              hoja de contactos en la línea gráfica (exige --para)
   lamina ...                      lámina comparativa con procedencia completa (exige --para)
-  maquetar archivo.md ...         PDF de un documento en la línea gráfica
+  maquetar archivo.md|.fountain   PDF de un documento o de un guion en la línea gráfica
   indice                          rehace fuentes/indice.md y capturas/indice.md
   verificar                       comprueba la integridad antes de un commit
 """
@@ -25,7 +25,7 @@ import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import VERSION, fichas, ia, iiif, imagen, local, maqueta, red, rutas, texto
+from . import VERSION, fichas, fountain, ia, iiif, imagen, local, maqueta, red, rutas, texto
 
 
 def _rel(ruta: Path) -> str:
@@ -273,7 +273,9 @@ def orden_lamina(a):
 
 def orden_maquetar(a):
     for archivo in a.archivos:
-        salida = maqueta.documento(Path(archivo), Path(a.salida) if a.salida and len(a.archivos) == 1 else None)
+        destino = Path(a.salida) if a.salida and len(a.archivos) == 1 else None
+        hacer = fountain.documento if Path(archivo).suffix == ".fountain" else maqueta.documento
+        salida = hacer(Path(archivo), destino)
         print(f"{archivo} -> {_rel(salida)}")
 
 

@@ -28,7 +28,7 @@ El lanzador ejecuta Python sin la carpeta actual en la ruta de módulos (`python
 | `recortar` | Recortes sin hoja, página ni URL | Qué se puede citar y mostrar | Un recorte que no se reproduce idéntico desde su URL |
 | `hoja-contactos` | Ver muchas hojas a la vez para elegir | Qué hojas se leen enteras | — |
 | `lamina` | Comparar recortes con su procedencia a la vista | Qué relación entre imágenes se sostiene | Una lámina cuyas leyendas no coinciden con las fichas |
-| `maquetar` | Documentos sin forma común | — | — |
+| `maquetar` | Documentos sin forma común; el guion en Fountain, con las fuentes al margen | — | Una nota de la escaleta que no queda a la altura de su escena |
 | `indice` | No saber qué hay | — | — |
 | `verificar` | Errores que se cuelan en un commit | Si se puede commitear | — |
 
@@ -60,6 +60,10 @@ El lanzador ejecuta Python sin la carpeta actual en la ruta de módulos (`python
 
 ```bash
 ./lab maquetar pruebas/P-000_calibracion_apachita/resultado.md
+```
+
+```bash
+./lab maquetar guion/escaleta.fountain
 ```
 
 ## C · La búsqueda

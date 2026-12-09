@@ -3,7 +3,7 @@ codigo: D-007
 tipo: decisión
 titulo: Tres caminos para el guion
 fecha: '2026-12-09'
-estado: propuesta; decide el autor
+estado: el autor eligió una mezcla propia de los cuatro caminos (D-010)
 contraste: coherencia documental y potencia poética
 dudas:
 - Las tres son propuestas de Claude. Las interpretaciones y lo que entra en el guion son del autor.
@@ -123,3 +123,5 @@ Juntas dan un cuarto camino.
 Es una mezcla de B 1 y B 2: el procedimiento de B 1 y el fuera de campo de B 2, con el presentimiento como motor.
 
 > **Actualización, 9 de diciembre.** El autor dio el tono de la película: terror con estética de wéstern en el altiplano, con una leyenda andina como ente más allá de lo comprensible. D-009 lo cruza con las fuentes y propone un quinto camino, «El forastero de julio», que junta los cuatro.
+
+> **Actualización, 9 de diciembre.** El autor descartó «El forastero de julio» y escribió su propio camino, que mezcla los cuatro de esta decisión: la mujer y el curandero de B 1, la puerta de B 2, la sequía y el linchamiento de B 3, invertidos, y el sueño y la campanilla de B 4. Está en D-010, y la escaleta, en `guion/escaleta.fountain`.

@@ -59,6 +59,7 @@ Lo que se ve en GitHub sigue las mismas convenciones, aunque sin tipografía:
 
 ```
 ./lab maquetar archivo.md              # cualquier documento → salidas/archivo.pdf
+./lab maquetar guion/escaleta.fountain # el guion, en mono, con las notas al margen
 ./lab lamina --capturas C-0001 ... --para P-000 --titulo "…"
 ./lab hoja-contactos --fuente F-002 --hojas 1-20 --para P-001 --titulo "…"
 ```

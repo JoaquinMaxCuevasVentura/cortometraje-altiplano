@@ -96,6 +96,27 @@ a { color: inherit; text-decoration-thickness: .4pt; text-underline-offset: 1.4p
 
 .pie { margin-top: 9mm; display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; font: 7pt/1.4 var(--mono); color: var(--gris); }
 
+/* ---------- Guion (Fountain, ./lab maquetar archivo.fountain): el texto en mono a la
+   derecha; a la izquierda, a su altura, las notas: fuentes, propuestas y dudas. */
+main.guion .fila { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; margin-top: 5mm; break-inside: avoid; }
+main.guion .margen { font: 6.9pt/1.36 var(--mono); }
+main.guion .margen p { margin: 0 0 1.3mm; break-inside: avoid; }
+main.guion .margen .rol { text-transform: uppercase; font-size: 6.2pt; letter-spacing: .04em; }
+main.guion .margen .duda { background: var(--amarillo); padding: .6mm 1.2mm; }
+main.guion .margen .num { font-size: 7.8pt; margin-bottom: 2.4mm; }
+main.guion .texto { font: 9.6pt/1.32 var(--mono); }
+main.guion .texto > div { margin-bottom: 2.4mm; }
+main.guion .fila.seccion { margin: 10mm 0 0; border-top: .3pt solid var(--filete); padding-top: 2mm; break-after: avoid; }
+main.guion .seccion .texto, main.guion .seccion .margen .num { font: 400 9.4pt/1.3 var(--grotesca); margin: 0; }
+main.guion .texto .escena { font-weight: 700; margin-bottom: 1.2mm; }
+main.guion .texto .sinopsis { font-style: italic; }
+main.guion .texto .personaje { padding-left: 30%; }
+main.guion .texto .acotacion { padding-left: 22%; }
+main.guion .texto .dialogo > .dialogo { padding: 0 10% 0 12%; }
+main.guion .texto .transicion { text-align: right; }
+main.guion .texto .centrado { text-align: center; margin-top: 6mm; }
+main.guion .salto { break-after: page; }
+
 /* ---------- Lámina (comparativa o de evidencia) */
 body.lamina .encabezado { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; margin-bottom: 7mm; align-items: start; }
 body.lamina h1 { font: 400 22pt/1.06 var(--grotesca); letter-spacing: -.012em; margin: 0; }
