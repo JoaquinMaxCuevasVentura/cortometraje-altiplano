@@ -22,6 +22,8 @@ dudas:
 - 'El manifiesto no declara derechos ni licencia: comprobarlos en el sitio del repositorio.'
 - Colección de 10 manifiestos, numerados en una sola serie de hojas; la parte y el orden dentro de ella quedan en cada lienzo.
 - 'El OCR del repositorio sirve para encontrar, no para citar: todo se lee en la imagen.'
+- 'El Boletín no imprime número de página: la plana sale del orden del IAI y de las remisiones del texto («VIENE DE LA 3a. PLANA»).'
+- '«El Kamili» (núm. 25) se reimprime de «Mundial», de Lima (P-004).'
 titulo_catalogo: Boletín Titikaka
 ---
 `2026 · Cortometraje Altiplano · Fuente · F-005`

@@ -18,3 +18,11 @@ Generado con `./lab indice`. Cada imagen tiene al lado su ficha .json.
 | [C-0010](C-0010_F-004_h0001.jpg) | F-004 | 1 | s/n | P-003 | Portada del ejemplar de la Biblioteca Nacional de Chile: Primera parte, «Impress |
 | [C-0011](C-0011_F-004_h0865.jpg) | F-004 | 865 | 363 (impreso «393») | P-003 | Hallazgo de paso. Folio de la página que sigue a la 362 en el ejemplar de la BN  |
 | [C-0012](C-0012_F-001_h0867.jpg) | F-001 | 867 | 363 | P-003 | Hallazgo de paso. El mismo folio en el ejemplar de la JCB: «363». En el de la BN |
+| [C-0013](C-0013_F-005_h0002.jpg) | F-005 | 2 | sin folio; plana 2 del núm. 25 | P-004 | «El Kamili», núm. 25, p. 2. «las chujllas (1)» y «el komer —kenti (2)»: llamadas |
+| [C-0014](C-0014_F-005_h0002.jpg) | F-005 | 2 | sin folio; plana 2 del núm. 25 | P-004 | «El Kamili», núm. 25, p. 2. «el kuntur», sin glosa ni llamada. |
+| [C-0015](C-0015_F-005_h0003.jpg) | F-005 | 3 | sin folio; plana 3 del núm. 25 | P-004 | «El Kamili», núm. 25, p. 3. «A ese rato te habrá llevado el karisiri! (7)» y «Se |
+| [C-0016](C-0016_F-005_h0004.jpg) | F-005 | 4 | sin folio; plana 4 del núm. 25 | P-004 | «El Kamili», núm. 25, p. 4. Notas 1 a 8, al pie del texto. «7) Karisiri, lo que  |
+| [C-0019](C-0019_F-005_h0003.jpg) | F-005 | 3 | sin folio; plana 3 del núm. 25 | P-004 | Hallazgo de paso. «El yatiri frota el tokoro (13) en la superficie plana de una  |
+| [C-0020](C-0020_F-005_h0004.jpg) | F-005 | 4 | sin folio; plana 4 del núm. 25 | P-004 | Hallazgo de paso. «Sólo así el doble pasará a las regiones de su nueva concienci |
+| [C-0021](C-0021_F-005_h0003.jpg) | F-005 | 3 | sin folio; plana 3 del núm. 25 | P-004 | Hallazgo de paso. «Con los ojos cerrados oigo el chirrido del grillo […]. —Es el |
+| [C-0022](C-0022_F-005_h0003.jpg) | F-005 | 3 | sin folio; plana 3 del núm. 25 | P-004 | Hallazgo de paso. «Pasa una hora? No lo sé. Estoy bajo el imperio del yatiri». R |

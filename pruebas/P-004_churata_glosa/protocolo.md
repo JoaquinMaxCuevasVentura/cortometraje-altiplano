@@ -3,7 +3,7 @@ codigo: P-004
 tipo: prueba
 titulo: ¿Glosa Churata las palabras indígenas? Dos textos del Boletín Titikaka (1928-1929)
 fecha: '2026-12-09'
-estado: preregistrada, sin ejecutar
+estado: cerrada
 contraste: coherencia documental
 fuentes: [F-005]
 ejecutan: Claude localiza, lee en la imagen y propone la codificación; el autor confirma la lengua de cada palabra y la codificación
@@ -74,3 +74,7 @@ No lee las secciones sin firma. No dice nada de *El pez de oro* ni de toda la ob
 ## G · Coste
 
 Cuatro hojas y una hora de lectura. Después, la confirmación del autor.
+
+---
+
+Cerrada el 9 de diciembre de 2026. El resultado está en `resultado.md`.

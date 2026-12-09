@@ -1,0 +1,39 @@
+{
+ "codigo": "C-0022",
+ "tipo": "captura",
+ "fuente": "F-005",
+ "titulo_fuente": "Boletín Titikaka, núms. 25-34",
+ "para": "P-004",
+ "n": 2,
+ "hoja": 3,
+ "pagina_impresa": "sin folio; plana 3 del núm. 25",
+ "pagina_estado": "sin folio impreso: plana según el IAI",
+ "identificador": "https://digital.iai.spk-berlin.de/viewer/api/v1/records/898771021/pages/3/canvas/",
+ "manifiesto": "https://digital.iai.spk-berlin.de/viewer/api/v1/records/898771021/manifest/",
+ "parte": "2.1928,Dez.=Nr. 25",
+ "orden_en_parte": 3,
+ "region": {
+  "x": 90,
+  "y": 1835,
+  "ancho": 880,
+  "alto": 90,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   3697,
+   5133
+  ]
+ },
+ "url_recorte": "https://digital.iai.spk-berlin.de/viewer/api/v1/records/898771021/files/images/00000003.tif/90,1835,880,90/880,/0/default.jpg",
+ "url_lector": "https://digital.iai.spk-berlin.de/viewer/image/898771021/3/",
+ "pixeles": [
+  880,
+  90
+ ],
+ "sha256": "a6a35a9131e54f95a6c49dda3d3437070ed1f27b702da786470fc26656ada6a6",
+ "nota": "Hallazgo de paso. «Pasa una hora? No lo sé. Estoy bajo el imperio del yatiri». Rehace C-0018, mal encuadrada.",
+ "dudas": [
+  "El Boletín no imprime número de página. La plana sale del orden del IAI; las remisiones «SIGUE A LA … PLANA» y «VIENE DE LA 3a. PLANA» del propio texto la confirman."
+ ],
+ "fecha": "2026-12-09T03:35:38+00:00",
+ "herramienta": "lab 0.1.0 (commit 8d96eb7)"
+}

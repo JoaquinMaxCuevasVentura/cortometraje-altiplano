@@ -59,3 +59,13 @@ Si Paredes no trata la figura (desenlace C), la entrada se mantiene y se sube a 
 
 1. Adoptar, cambiar o rechazar esta entrada.
 2. Aprobar el criterio de P-001 antes de correrla, o corregirlo. Una vez corrida, el criterio no se toca.
+
+## G · Actualización, 9 de diciembre: lo que trajo P-004
+
+P-004 leyó dos textos de Churata en el *Boletín Titikaka* para otra pregunta: si glosa las palabras indígenas. De paso, «El Kamili» (núm. 25, 1928) tocó esta entrada (L-005):
+
+- **Churata nombra al kharisiri en 1928:** «A ese rato te habrá llevado el karisiri! (7)», y la nota dice: «Karisiri, lo que mata al hombre, el que mata» (C-0015, C-0016). La glosa no habla de grasa ni de sueño. Es una segunda fuente para la figura, además de Paredes (P-001), y es de Puno.
+- **El tiempo perdido aparece del otro lado.** «Pasa una hora? No lo sé. Estoy bajo el imperio del yatiri» (C-0022): quien pierde la cuenta del tiempo es el paciente de un curandero, no la víctima de un extractor. Si se confirma, la elipsis no sería solo la marca del despojo: también la del rito que cura.
+- **La grasa también está del lado del que cura:** «Sebo de uturunqu» es el remedio del *kamili*.
+
+Son pistas, no hallazgos sobre la creencia. P-001 sigue con su criterio preregistrado. Lo que cambia es la columna de Churata en C: ya no es solo «la división del nombre». Ahora hay un texto suyo donde aparecen el karisiri, el curandero, la grasa y el tiempo perdido.

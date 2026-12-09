@@ -51,12 +51,12 @@ Sin red, `LAB_SIN_RED=1 ./lab …` trabaja solo con lo que ya está en `fuentes/
 
 | Cifra | Qué |
 |---|---|
-| 4 | Fuentes registradas: Bertonio, 1612, en la copia de la JCB (F-001) y en la de la BN de Chile (F-004); Paredes, 1920 (F-002), y el facsímil de Bertonio de 1879 que usó Codex (F-003) |
-| 12 | Capturas: la entrada *apachita* (C-0001 a C-0003) y la página 357 de Bertonio en tres testigos (C-0004 a C-0012) |
-| 2 | Pruebas cerradas: P-000, calibración de la herramienta, pasa con una reserva; P-003, tercer testigo de Bertonio |
+| 5 | Fuentes registradas: Bertonio, 1612, en la copia de la JCB (F-001) y en la de la BN de Chile (F-004); Paredes, 1920 (F-002); el facsímil de Bertonio de 1879 que usó Codex (F-003), y el *Boletín Titikaka*, núms. 25-34 (F-005) |
+| 20 | Capturas: la entrada *apachita* (C-0001 a C-0003), la página 357 de Bertonio en tres testigos (C-0004 a C-0012) y «El Kamili» de Churata (C-0013 a C-0022) |
+| 3 | Pruebas cerradas: P-000, calibración de la herramienta, pasa con una reserva; P-003, tercer testigo de Bertonio; P-004, Churata sí glosa |
 | 1 | Prueba preregistrada, sin ejecutar: P-001, kharisiri y tiempo perdido |
 | 5 | Decisiones propuestas: arquitectura, entrada, instrumentos, contraste con Codex y repositorios |
-| 3 | Láminas: L-001 a L-003 |
+| 5 | Láminas: L-001 a L-005 |
 
 ## Lo siguiente
 

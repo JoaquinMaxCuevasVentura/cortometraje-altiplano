@@ -25,4 +25,4 @@ Para empezar una prueba se copia `_plantilla_protocolo.md`.
 | P-001 | ¿Pierde el tiempo la víctima del extractor de grasa? Paredes, 1920 | Preregistrada, sin ejecutar; espera que el autor apruebe el criterio |
 | P-002 | Reservada: la prueba léxica de *ccari-* en Bertonio (D-002, D-004) | Sin escribir |
 | P-003 | ¿Los dos puntos tras «tokhtaatha» son del impreso de 1612? Un tercer testigo de Bertonio | Cerrada: dos puntos en las dos copias de 1612; el punto es del facsímil |
-| P-004 | ¿Glosa Churata las palabras indígenas? Dos textos del Boletín Titikaka (1928-1929) | Preregistrada, sin ejecutar |
+| P-004 | ¿Glosa Churata las palabras indígenas? Dos textos del Boletín Titikaka (1928-1929) | Cerrada: refutada; glosa 26 de 41 palabras, con notas al pie |

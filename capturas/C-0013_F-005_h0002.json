@@ -1,0 +1,39 @@
+{
+ "codigo": "C-0013",
+ "tipo": "captura",
+ "fuente": "F-005",
+ "titulo_fuente": "Boletín Titikaka, núms. 25-34",
+ "para": "P-004",
+ "n": 1,
+ "hoja": 2,
+ "pagina_impresa": "sin folio; plana 2 del núm. 25",
+ "pagina_estado": "sin folio impreso: plana según el IAI",
+ "identificador": "https://digital.iai.spk-berlin.de/viewer/api/v1/records/898771021/pages/2/canvas/",
+ "manifiesto": "https://digital.iai.spk-berlin.de/viewer/api/v1/records/898771021/manifest/",
+ "parte": "2.1928,Dez.=Nr. 25",
+ "orden_en_parte": 2,
+ "region": {
+  "x": 2770,
+  "y": 3385,
+  "ancho": 902,
+  "alto": 255,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   3672,
+   5133
+  ]
+ },
+ "url_recorte": "https://digital.iai.spk-berlin.de/viewer/api/v1/records/898771021/files/images/00000002.tif/2770,3385,902,255/902,/0/default.jpg",
+ "url_lector": "https://digital.iai.spk-berlin.de/viewer/image/898771021/2/",
+ "pixeles": [
+  902,
+  255
+ ],
+ "sha256": "d4b6f60141adc63b2c8c25fbdb28b849ee13c60cb634c2ecdf2ad0c2dfa0c913",
+ "nota": "«El Kamili», núm. 25, p. 2. «las chujllas (1)» y «el komer —kenti (2)»: llamadas a nota; «uturunqu», en la línea siguiente, sin llamada.",
+ "dudas": [
+  "El Boletín no imprime número de página. La plana sale del orden del IAI; las remisiones «SIGUE A LA … PLANA» y «VIENE DE LA 3a. PLANA» del propio texto la confirman."
+ ],
+ "fecha": "2026-12-09T03:35:10+00:00",
+ "herramienta": "lab 0.1.0 (commit 8d96eb7)"
+}

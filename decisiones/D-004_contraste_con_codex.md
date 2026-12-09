@@ -190,6 +190,8 @@ Lo que comparten es una lectura mía, no un hallazgo: las dos atribuyen un agent
 
 Son preguntas distintas y se conservan las dos.
 
+> **Actualización, 9 de diciembre.** P-004 encontró en Churata (1928) un doble que no es un sosias: «Sólo así el doble pasará a las regiones de su nueva conciencia, o sea la maravillosa trasmigración que los kollas preparaban a sus muertos» (C-0020). El mismo texto trae la escucha que atribuye un sonido a un ser, la misma operación que Thumos (C-0021). Ver P-004, E.
+
 ### D 3 · Eggers y el control de la expansión
 
 **Codex** toma de Eggers un método: los testimonios de época limitan el mundo que los personajes pueden habitar. Lo sostiene en una entrevista sobre *The Witch* y descarta trasladar la brujería de Nueva Inglaterra a los Andes. **Este laboratorio** tomaba de Eggers una materia: las entidades.

@@ -1,0 +1,39 @@
+{
+ "codigo": "C-0014",
+ "tipo": "captura",
+ "fuente": "F-005",
+ "titulo_fuente": "Boletín Titikaka, núms. 25-34",
+ "para": "P-004",
+ "n": 1,
+ "hoja": 2,
+ "pagina_impresa": "sin folio; plana 2 del núm. 25",
+ "pagina_estado": "sin folio impreso: plana según el IAI",
+ "identificador": "https://digital.iai.spk-berlin.de/viewer/api/v1/records/898771021/pages/2/canvas/",
+ "manifiesto": "https://digital.iai.spk-berlin.de/viewer/api/v1/records/898771021/manifest/",
+ "parte": "2.1928,Dez.=Nr. 25",
+ "orden_en_parte": 2,
+ "region": {
+  "x": 1860,
+  "y": 4085,
+  "ancho": 930,
+  "alto": 115,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   3672,
+   5133
+  ]
+ },
+ "url_recorte": "https://digital.iai.spk-berlin.de/viewer/api/v1/records/898771021/files/images/00000002.tif/1860,4085,930,115/930,/0/default.jpg",
+ "url_lector": "https://digital.iai.spk-berlin.de/viewer/image/898771021/2/",
+ "pixeles": [
+  930,
+  115
+ ],
+ "sha256": "e27f120a4bdaab521103fdc92f1c65486e08a6d88ac436861fe9f5fb4abc61aa",
+ "nota": "«El Kamili», núm. 25, p. 2. «el kuntur», sin glosa ni llamada.",
+ "dudas": [
+  "El Boletín no imprime número de página. La plana sale del orden del IAI; las remisiones «SIGUE A LA … PLANA» y «VIENE DE LA 3a. PLANA» del propio texto la confirman."
+ ],
+ "fecha": "2026-12-09T03:35:11+00:00",
+ "herramienta": "lab 0.1.0 (commit 8d96eb7)"
+}
