@@ -11,7 +11,7 @@ Una carpeta por prueba: `P-001_tema/`.
 | `codificacion.csv` | La lectura de cada pasaje, en columnas fijas | Mientras se ejecuta |
 | `resultado.md` | Veredicto, cifras, lectura de cada criterio, qué cambia y qué se encontró de paso | Sí, hasta cerrarla |
 
-Para empezar una prueba se copia `_plantilla_protocolo.md`.
+Para empezar una prueba se copia `_plantilla_protocolo.md` si trabaja con fuentes, o `_plantilla_perceptiva.md` si trabaja con personas.
 
 ## A · Estados
 

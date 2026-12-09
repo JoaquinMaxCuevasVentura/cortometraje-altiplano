@@ -119,7 +119,9 @@ Hecho en `fuentes/candidatas.md`, con lo comprobado y lo no comprobado de cada u
 
 ### B 8 · Fijar el testigo por su portada
 
-Codex capturó la portada (`codex:capturas/F01-portada.jpg`) y con ella corrigió el catálogo de archive.org, que mezcla 1879 y 1984. Este laboratorio fechó F-001 por los metadatos de la John Carter Brown Library sin mirar la portada. Queda pendiente capturarla.
+Codex capturó la portada (`codex:capturas/F01-portada.jpg`) y con ella corrigió el catálogo de archive.org, que mezcla 1879 y 1984. Este laboratorio fechó F-001 por los metadatos de la John Carter Brown Library sin mirar la portada.
+
+> **Hecho, 9 de diciembre.** C-0038 captura la portada de F-001: pie de imprenta de Juli, Francisco del Canto, 161[2]. Falta arriba la palabra «VOCABVLARIO», porque el borde está roto.
 
 ## C · Lo que Codex debería reconsiderar
 

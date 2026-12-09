@@ -89,7 +89,7 @@ El lanzador ejecuta Python sin la carpeta actual en la ruta de módulos (`python
 | `iiif.py` | Cualquier manifiesto IIIF 2 o 3, también colecciones (los números de una revista en una sola serie de hojas); índice desde ALTO. Lo pidió P-004 (D-005) |
 | `local.py` | PDF e imágenes propias |
 | `texto.py` | Búsqueda aproximada |
-| `imagen.py` | Hojas y recortes con ficha de procedencia |
+| `imagen.py` | Hojas y recortes con ficha de procedencia. En los PDF, la ficha anota la resolución con que se dibujó la página (`ppp_de_render`) |
 | `maqueta.py` | Documentos, láminas y hojas de contactos en la línea gráfica |
 | `verificar.py` | Integridad antes de cada commit |
 | `cli.py` | Las órdenes |

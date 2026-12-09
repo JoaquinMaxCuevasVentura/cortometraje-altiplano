@@ -6,8 +6,8 @@
  "para": "P-002",
  "n": 761,
  "hoja": 762,
- "pagina_impresa": null,
- "pagina_estado": "sin leer",
+ "pagina_impresa": "258 de la segunda parte",
+ "pagina_estado": "leída en la imagen (titulillo de la misma hoja, fuera del recorte)",
  "identificador": "vocabulariodelal00bert",
  "region": {
   "x": 1590,
@@ -30,9 +30,7 @@
  ],
  "sha256": "7a05bd8bcbdd979bad99eefcc51ad0a0e966c3cef2009901c7ffe8f9ef2daf03",
  "nota": "Bertonio, 1612, II. «Phattatha: vel Ccaritha. Cortar, Isi phattaraqueto; Cortado me ha el vestido con golpes de piedra, dizese de todo».",
- "dudas": [
-  "Folio sin leer."
- ],
+ "dudas": [],
  "fecha": "2026-12-09T12:08:08+00:00",
  "herramienta": "lab 0.1.0 (commit 391d80f)"
 }

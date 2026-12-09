@@ -16,7 +16,8 @@
   "y": 198,
   "ancho": 397,
   "alto": 262,
-  "unidad": "px"
+  "unidad": "px",
+  "ppp_de_render": 150
  },
  "pixeles": [
   397,
@@ -26,5 +27,6 @@
  "nota": "Cotejo en la copia de Chile, p. 355 (folio leído). La misma lista para «Pedigüeño, importuno en pedir que le paguen», con Ccariyri; y debajo, «Pedir importunamente q̃ le paguē: Manuro hassajasitha, Ansatha, Hayppuatha, Ccaraatha». Rehace C-0034, que cortaba la última línea.",
  "dudas": [],
  "fecha": "2026-12-09T12:08:37+00:00",
- "herramienta": "lab 0.1.0 (commit 391d80f)"
+ "herramienta": "lab 0.1.0 (commit 391d80f)",
+ "ppp_de_render": 150
 }

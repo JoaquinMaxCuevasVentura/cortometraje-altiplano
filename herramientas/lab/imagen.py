@@ -118,12 +118,14 @@ def capturar(codigo: str, n: int, region: list[int] | None, *, para: str, nota: 
             if ancho and im.width > ancho:
                 im = im.resize((ancho, round(im.height * ancho / im.width)), Image.LANCZOS)
             im.convert("RGB").save(destino, quality=90)
+        ppp = round(escala * 72) if escala != 1.0 else None  # PDF dibujado con pdftoppm; None si son imágenes
         ficha.update({
             "origen": meta.get("origen"),
             "original": meta.get("original_sha256"),
             "url_fuente": meta.get("url"),
             "region": {"x": region[0], "y": region[1], "ancho": region[2], "alto": region[3],
-                       "unidad": unidad_indice} if region else "hoja completa",
+                       "unidad": unidad_indice, "ppp_de_render": ppp} if region else "hoja completa",
+            "ppp_de_render": ppp,
         })
     with Image.open(destino) as im:
         ficha["pixeles"] = list(im.size)

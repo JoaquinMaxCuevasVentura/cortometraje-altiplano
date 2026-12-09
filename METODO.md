@@ -42,6 +42,9 @@ Cada prueba elige el contraste que le corresponde, uno o dos, no todos:
 | Cuerpo, gesto, duración y lugar | ¿Funciona en un cuerpo, en un tiempo y en un sitio? |
 | Viabilidad técnica | ¿Se puede hacer con lo que hay? |
 | Potencia poética | ¿Abre algo, o solo ilustra? |
+| Interlocución situada | ¿Lo reconoce alguien que habla la lengua y conoce el lugar? Ninguna palabra, creencia o entidad aymara pasa al guion sin este contraste (D-004, B 1) |
+
+Hay dos plantillas de prueba: `pruebas/_plantilla_protocolo.md`, para pruebas con fuentes, y `pruebas/_plantilla_perceptiva.md`, para pruebas con personas (D-004, B 6).
 
 ## D · El preregistro
 

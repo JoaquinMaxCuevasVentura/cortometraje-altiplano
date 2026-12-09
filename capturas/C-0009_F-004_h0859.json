@@ -16,7 +16,8 @@
   "y": 840,
   "ancho": 350,
   "alto": 205,
-  "unidad": "px"
+  "unidad": "px",
+  "ppp_de_render": 150
  },
  "pixeles": [
   350,
@@ -28,5 +29,6 @@
   "El PDF es de 2005, a 144 ppp: cada punto del signo ocupa 2 o 3 píxeles. La lectura se apoya en la comparación con un «:» y un «.» seguros de la misma página."
  ],
  "fecha": "2026-12-09T03:13:53+00:00",
- "herramienta": "lab 0.1.0 (commit 959ed03)"
+ "herramienta": "lab 0.1.0 (commit 959ed03)",
+ "ppp_de_render": 150
 }

@@ -1,0 +1,28 @@
+{
+ "codigo": "C-0038",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "D-004",
+ "n": 2,
+ "hoja": 3,
+ "pagina_impresa": "s/n",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "vocabulariodelal00bert",
+ "region": "hoja completa",
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0003.jp2/full/900,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n2/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  900,
+  1239
+ ],
+ "sha256": "ff507e70597287f088c03e9247dfad204c6e23d1f0ac0328f641af70a51eb4d2",
+ "nota": "Portada del ejemplar de la John Carter Brown Library (D-004, B 8). Primera parte; pie de imprenta: «Impresso enla casa dela Compañia de Iesus de Iuli Pueblo en la Prouincia de Chucuito. Por Francisco del Canto. 161[2]». Falta arriba la palabra «VOCABVLARIO»: el borde superior está roto y restaurado.",
+ "dudas": [
+  "La última cifra del año está gastada; la copia de Chile (C-0010) lee 1612."
+ ],
+ "fecha": "2026-12-09T12:10:35+00:00",
+ "herramienta": "lab 0.1.0 (commit 06ff468)"
+}

@@ -20,5 +20,6 @@
  "nota": "Portada del ejemplar de la Biblioteca Nacional de Chile: Primera parte, «Impresso enla casa dela Compañia de Iesus de Iuli Pueblo… Por Francisco del Canto. 1612». Reproducción fotográfica del impreso (trasluce el reverso), no un facsímil.",
  "dudas": [],
  "fecha": "2026-12-09T03:14:15+00:00",
- "herramienta": "lab 0.1.0 (commit 959ed03)"
+ "herramienta": "lab 0.1.0 (commit 959ed03)",
+ "ppp_de_render": 150
 }
