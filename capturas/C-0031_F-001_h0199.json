@@ -1,0 +1,38 @@
+{
+ "codigo": "C-0031",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "P-002",
+ "n": 198,
+ "hoja": 199,
+ "pagina_impresa": "169 de la primera parte",
+ "pagina_estado": "leída en la otra copia de 1612 (F-004)",
+ "identificador": "vocabulariodelal00bert",
+ "region": {
+  "x": 60,
+  "y": 2005,
+  "ancho": 900,
+  "alto": 340,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2574,
+   3543
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0199.jp2/60,2005,900,340/900,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n198/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  900,
+  340
+ ],
+ "sha256": "77c208597e8a03fef675410db5caa328bf59d3156251e3009803bf7c52b87998",
+ "nota": "Bertonio, 1612, I: 169. «Degollar: Cunca ccariratha, Cuchuratha, Cchuncchu ituratha, Halaraatha, Aymuratha».",
+ "dudas": [
+  "El folio se leyó en la copia de Chile (C-0035), no en esta imagen."
+ ],
+ "fecha": "2026-12-09T12:08:06+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)"
+}

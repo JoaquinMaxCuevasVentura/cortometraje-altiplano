@@ -1,0 +1,30 @@
+{
+ "codigo": "C-0037",
+ "tipo": "captura",
+ "fuente": "F-004",
+ "titulo_fuente": "Vocabulario de la lengua aymara",
+ "para": "P-002",
+ "n": 381,
+ "hoja": 382,
+ "pagina_impresa": "355",
+ "pagina_estado": "leída en la imagen",
+ "origen": "url",
+ "original": "2cb87813de30e1c33190a901ceb06310206666f5ccef3914a76326596b5a1487",
+ "url_fuente": "http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0014761.pdf",
+ "region": {
+  "x": 360,
+  "y": 198,
+  "ancho": 397,
+  "alto": 262,
+  "unidad": "px"
+ },
+ "pixeles": [
+  397,
+  262
+ ],
+ "sha256": "599f84b73a6fa1e841cb8e67ff03d76690c28f7acf5e21254fc05e833a953a1d",
+ "nota": "Cotejo en la copia de Chile, p. 355 (folio leído). La misma lista para «Pedigüeño, importuno en pedir que le paguen», con Ccariyri; y debajo, «Pedir importunamente q̃ le paguē: Manuro hassajasitha, Ansatha, Hayppuatha, Ccaraatha». Rehace C-0034, que cortaba la última línea.",
+ "dudas": [],
+ "fecha": "2026-12-09T12:08:37+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)"
+}

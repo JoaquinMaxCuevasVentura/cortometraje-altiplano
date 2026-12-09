@@ -85,3 +85,13 @@ Las tres piezas de B quedan así:
 Una lectura, para que la discuta el autor. En Paredes, el que extrae también cura: «se retira después de curarlo». En Churata (P-004), el tiempo se pierde bajo el curandero y la grasa es su remedio. En las dos fuentes, la extracción y la cura vienen juntas.
 
 **La próxima prueba,** según el desenlace A de P-001: un fragmento mínimo de montaje. La propuesta es un plano fijo, un corte y un cuerpo que despierta con un cardenal, puesto ante espectadores con una pregunta preregistrada, siguiendo el modelo de P01 de Codex (D-004, B 6). La diseña el autor, o se propone en otra decisión.
+
+## I · Actualización, 9 de diciembre: lo que trajo P-002
+
+La columna de Churata en C decía: «El nombre es una palabra hecha en aymara: *khari-* “cortar” y *-siri* “el que suele”». **Eso queda como hipótesis.**
+
+- Bertonio (1612) registra *ccari-* para cortar y degollar: «Degollar: Cunca ccariratha…» (I: 169), «Ccariratha: Cortar la cabeça degollar» (II: 60).
+- No registra un «el que corta» hecho con esa raíz. Su único agente con *ccari-* es *Ccariyri*, «pedigüeño» (I: 355).
+- Para el nombre, el corto se atiene a las glosas de las fuentes: «degollador» (Paredes, 1920: 19) y «el que mata» (Churata, 1928).
+
+Que la *cc* de 1612 sea la *kh* de *kharisiri* queda para alguien que hable aymara (P-002, C 3; L-008).

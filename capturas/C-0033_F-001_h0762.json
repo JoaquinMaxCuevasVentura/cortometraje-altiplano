@@ -1,0 +1,38 @@
+{
+ "codigo": "C-0033",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "P-002",
+ "n": 761,
+ "hoja": 762,
+ "pagina_impresa": null,
+ "pagina_estado": "sin leer",
+ "identificador": "vocabulariodelal00bert",
+ "region": {
+  "x": 1590,
+  "y": 1805,
+  "ancho": 900,
+  "alto": 235,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2574,
+   3543
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0762.jp2/1590,1805,900,235/900,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n761/mode/1up",
+ "pagina_automatica": "258",
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  900,
+  235
+ ],
+ "sha256": "7a05bd8bcbdd979bad99eefcc51ad0a0e966c3cef2009901c7ffe8f9ef2daf03",
+ "nota": "Bertonio, 1612, II. «Phattatha: vel Ccaritha. Cortar, Isi phattaraqueto; Cortado me ha el vestido con golpes de piedra, dizese de todo».",
+ "dudas": [
+  "Folio sin leer."
+ ],
+ "fecha": "2026-12-09T12:08:08+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)"
+}

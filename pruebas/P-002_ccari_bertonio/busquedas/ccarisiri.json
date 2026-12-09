@@ -1,0 +1,39 @@
+{
+ "fuente": "F-001",
+ "identificador": "vocabulariodelal00bert",
+ "consulta": "ccarisiri",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "vocabulariodelal00bert_djvu.xml",
+ "fecha": "2026-12-09T12:04:46+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)",
+ "total": 1,
+ "hallazgos": [
+  {
+   "tramo": [
+    187,
+    187
+   ],
+   "n": 384,
+   "hoja": 385,
+   "distancia": 1,
+   "texto": "Ccariyri.",
+   "contexto": "importuno en pedir que lcpaguen,M3nuro hala>a- firí, Halajafití, Anfiri, Inturt, Ccariyri. Pedir; May tha, Mayfitha. Pedir importunamente qle pagué •Manuro haÏÏajafitha,",
+   "caja": [
+    1012,
+    1140,
+    1251,
+    1200
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n384/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0385.jp2/892,1020,479,300/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

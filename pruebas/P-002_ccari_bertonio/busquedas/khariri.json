@@ -1,0 +1,677 @@
+{
+ "fuente": "F-001",
+ "identificador": "vocabulariodelal00bert",
+ "consulta": "khariri",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "vocabulariodelal00bert_djvu.xml",
+ "fecha": "2026-12-09T12:04:58+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)",
+ "total": 30,
+ "hallazgos": [
+  {
+   "tramo": [
+    29,
+    29
+   ],
+   "n": 31,
+   "hoja": 32,
+   "distancia": 1,
+   "texto": "Marcakharari,",
+   "contexto": "pitha. El qnecíU abarcado. MaecAkhA fiica,o käpithapita. El que abarca. Marcakharari, vel KapirhapJTi. ilbíhar cubriendo el plato eon í»tra. Placona kumphikhata-",
+   "caja": [
+    1223,
+    905,
+    1619,
+    957
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n31/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0032.jp2/1103,785,636,292/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    312,
+    312
+   ],
+   "n": 32,
+   "hoja": 33,
+   "distancia": 1,
+   "texto": ")!rlaley:Li4?:iciaaKhariia,#",
+   "contexto": "de ra c^Eaiíeta per dó 4e UírAíi la tabecaXeautata-. p )!rlaley:Li4?:iciaaKhariia,# íicenci.í charata// tomau c'íIs vocablo ~ie ios eÍDaÁolcs. ifi. n-^",
+   "caja": [
+    1159,
+    2216,
+    1911,
+    2281
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n32/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0033.jp2/1039,2096,992,305/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    144,
+    144
+   ],
+   "n": 112,
+   "hoja": 113,
+   "distancia": 1,
+   "texto": "Halakhatiri.",
+   "contexto": "palabras, o con obras.Aro^UÍ-^ adtha,halakhatatha' El que afsi ayuda. Aroqwipirí,!; Halakhatiri. El que tiene ayudante alsv- Aro- quípírinijhalakhacirini. ' : •",
+   "caja": [
+    126,
+    2585,
+    443,
+    2633
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "83",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n112/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0113.jp2/6,2465,557,288/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    151,
+    151
+   ],
+   "n": 112,
+   "hoja": 113,
+   "distancia": 1,
+   "texto": "quípírinijhalakhacirini.",
+   "contexto": "afsi ayuda. Aroqwipirí,!; Halakhatiri. El que tiene ayudante alsv- Aro- quípírinijhalakhacirini. ' : • ^ El que no lo tiene. Aroquíp.rr'mi",
+   "caja": [
+    129,
+    2705,
+    782,
+    2781
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "83",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n112/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0113.jp2/9,2585,893,316/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    113,
+    113
+   ],
+   "n": 164,
+   "hoja": 165,
+   "distancia": 1,
+   "texto": "hakhíaríri.",
+   "contexto": "Maraha I Jiaquícarha,Ahufatha,Phutufu I -tha. Conciencia: Cbuyma. f Tener- la. Almani,a!mapa hakhíaríri. í .Examinarla para confelíar- Y MARÁ. Con r^ Tí, Chuy",
+   "caja": [
+    621,
+    2862,
+    898,
+    2910
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n164/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0165.jp2/501,2742,517,288/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    137,
+    137
+   ],
+   "n": 199,
+   "hoja": 200,
+   "distancia": 1,
+   "texto": "Vcakharii.",
+   "contexto": "en filia latha del verbo. De mas defto : Vcatlia, Vcakharii. Demonío:Supayo: Antigiianientc dezian: Hahuari,ciue esfafltaf , ma: f Eniemonniado: Supa-",
+   "caja": [
+    1304,
+    2194,
+    1573,
+    2250
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n199/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0200.jp2/1184,2074,509,296/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    233,
+    233
+   ],
+   "n": 207,
+   "hoja": 208,
+   "distancia": 1,
+   "texto": "arokhatiriuífajvel",
+   "contexto": "arequi- pa tha, Halaquipatha, Arokhá.'T: tatha, con ti. I Deftauorecido, AroqulpíriuiTaj, arokhatiriuífajvel araquípírí-,- nÍaira>arokhatiriníttiíav —!. Desfigurarfe^ Maamucurba,maa: uquípiacha,vide, Demudarle. Desfio tirado, Ttokhco",
+   "caja": [
+    1768,
+    1782,
+    2260,
+    1839
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "178",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n207/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0208.jp2/1648,1662,732,297/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    235,
+    235
+   ],
+   "n": 207,
+   "hoja": 208,
+   "distancia": 1,
+   "texto": "nÍaira>arokhatiriníttiíav",
+   "contexto": "Halaquipatha, Arokhá.'T: tatha, con ti. I Deftauorecido, AroqulpíriuiTaj, arokhatiriuífajvel araquípírí-,- nÍaira>arokhatiriníttiíav —!. Desfigurarfe^ Maamucurba,maa: uquípiacha,vide, Demudarle. Desfio tirado, Ttokhco mita, cea",
+   "caja": [
+    1766,
+    1847,
+    2510,
+    1902
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "178",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n207/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0208.jp2/1646,1727,928,295/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    103,
+    103
+   ],
+   "n": 213,
+   "hoja": 214,
+   "distancia": 1,
+   "texto": "khariithá,",
+   "contexto": "&c: Hueca vrntha,raarathá(k'C .Pefpnes de mnclios mefes^o anos Mayllakha, Aea khariithá, Delpues de vno,:dos, tjes días, a- f)os;5¿c.Paya, quimfa vraquípa .",
+   "caja": [
+    1208,
+    1917,
+    1465,
+    1971
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "184",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n213/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0214.jp2/1088,1797,497,294/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    15,
+    15
+   ],
+   "n": 237,
+   "hoja": 238,
+   "distancia": 1,
+   "texto": "kharii'",
+   "contexto": "tiempo venias amís ma nos; Ccairá hurpí amparáháro kallttit:íhata. EncimaKhana>veI kharii' i* Ef- tar ercínra 'Jela niefa'&c. Mtffa khancatha.i' Ponet* encima",
+   "caja": [
+    1209,
+    690,
+    1410,
+    739
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n237/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0238.jp2/1089,570,441,289/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    167,
+    167
+   ],
+   "n": 253,
+   "hoja": 254,
+   "distancia": 1,
+   "texto": "Ifukhafirí,",
+   "contexto": "Librp hufcufi. Efciïchar; líukiiafithA, G.chicchi' A. P DEL Eíc EfaKlu: Ifukhafirí, Chapa,.vel Micchuyri. ± Ponerla: Ifu- , khaatha^chapa irpkhacatha, ií panocatha.",
+   "caja": [
+    2032,
+    443,
+    2315,
+    506
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n253/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0254.jp2/1912,323,523,303/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    222,
+    222
+   ],
+   "n": 276,
+   "hoja": 277,
+   "distancia": 1,
+   "texto": "Yakhaniri",
+   "contexto": "cala. Galgo: Sunianocafa,ana. Galgo qne eoge In primera vez: Taynirí, Yakhaniri anocara. Gallina, Atahual^pa. Gallina claecla: Saflri, Pic«tiri¿ Gallina ponedera; 1/luahuachiri.",
+   "caja": [
+    1306,
+    2522,
+    1581,
+    2572
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "247",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n276/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0277.jp2/1186,2402,515,290/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    232,
+    232
+   ],
+   "n": 342,
+   "hoja": 343,
+   "distancia": 1,
+   "texto": "ftpkharíjatha.",
+   "contexto": "Heua reca.ado.a otrode^al^bra: Qbnita,,TiU\". ra, Cacha, t Embiark; hura qhuítatha, ftpkharíjatha. Ato apaatha: t EmbVarle con re- dro a lupadre, Pedroro anquí.",
+   "caja": [
+    1340,
+    2752,
+    1722,
+    2825
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n342/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0343.jp2/1220,2632,622,313/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    346,
+    346
+   ],
+   "n": 357,
+   "hoja": 358,
+   "distancia": 1,
+   "texto": "lá^pnfihaampiikhariíta.",
+   "contexto": "■ •/' --^f • Nauio de dos,tres,qu4t:rn¡ ciilMer ú«;Hií5lpnkharora, PáyaítiHiti^ lá^pnfihaampiikhariíta. Nawipcon íus vehs; Cat{íaníjÍAi ' cchihKáníhnampiri • . - Níblí:",
+   "caja": [
+    1722,
+    1838,
+    2334,
+    1906
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n357/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0358.jp2/1602,1718,852,308/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    316,
+    317
+   ],
+   "n": 377,
+   "hoja": 378,
+   "distancia": 1,
+   "texto": "cha ririjaqui",
+   "contexto": "VIH- nacata/Vlliíiaque. ' \" \" Parece q Pedro dará: Fédro cha ririjaqui vllinsque. Eíla n»ane'^ ^' rá rio fe ácóttíbda bí^n fíitoalti",
+   "caja": [
+    1722,
+    1814,
+    2518,
+    1941
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n377/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0378.jp2/1602,1694,972,367/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    34,
+    36
+   ],
+   "n": 415,
+   "hoja": 416,
+   "distancia": 1,
+   "texto": "Sarákharu- ri",
+   "contexto": "Pronto p^ara ir dojidr le mandan. - Cï^oita cama farirí, Sarákharu- - ri caliaqíiíbá^ae. ' . Pronto para, obedecerrGuna lurA. m a [At",
+   "caja": [
+    779,
+    839,
+    1585,
+    941
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "586",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n415/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0416.jp2/659,719,1046,342/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    165,
+    166
+   ],
+   "n": 461,
+   "hoja": 462,
+   "distancia": 1,
+   "texto": "Vcakha rii",
+   "contexto": "paayatha. Signtficaeton: Hamuttaña, En vna fignificauion:Maa hinnuta nana. Si^me ntc; Vcakha rii a r quí r í . Silencio. Ärauaaña,Cchnkhata' na,Vidc CaHar.",
+   "caja": [
+    2004,
+    794,
+    2270,
+    842
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "432",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n461/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0462.jp2/1884,674,506,288/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    232,
+    232
+   ],
+   "n": 528,
+   "hoja": 529,
+   "distancia": 1,
+   "texto": "Arokhatirini,",
+   "contexto": "Aroqnipatha, ídem. Aroquipíriní, El que tiene q^aíé biielua por el. Arokhatirini, ídem- Arokhatírini vifa. El que no ti?- ne quien buelua",
+   "caja": [
+    1085,
+    2276,
+    1620,
+    2329
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "25",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n528/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0529.jp2/965,2156,775,293/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    234,
+    234
+   ],
+   "n": 528,
+   "hoja": 529,
+   "distancia": 1,
+   "texto": "Arokhatírini",
+   "contexto": "Aroquipíriní, El que tiene q^aíé biielua por el. Arokhatirini, ídem- Arokhatírini vifa. El que no ti?- ne quien buelua por el.",
+   "caja": [
+    1084,
+    2341,
+    1437,
+    2388
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "25",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n528/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0529.jp2/964,2221,593,287/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    52,
+    52
+   ],
+   "n": 541,
+   "hoja": 542,
+   "distancia": 1,
+   "texto": "Qacac.khariithatCargarre",
+   "contexto": "carga. Gatatuitatha. Meter arraílran- do. Catat.ín'jVha, Sacar íirraftrando fallafutha: ídem. Qacac.khariithatCargarre mucho Catiputa, Plata chafalonía. Catutha, Tomar,/ tocar. Catuttatha; Tocar,o retobar.",
+   "caja": [
+    731,
+    1559,
+    1405,
+    1625
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "38",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n541/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0542.jp2/611,1439,914,306/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    87,
+    87
+   ],
+   "n": 541,
+   "hoja": 542,
+   "distancia": 1,
+   "texto": "CatHkhariita,",
+   "contexto": "1. Hnanthi catatha , Inficionara de rarna,bttbas,&:c. CatnkharuthajTomar en bra(^os. CatHkhariita, El que tiene en brat^os. Caturanatha: Llegarfeparatocar o hulearle lo",
+   "caja": [
+    761,
+    2337,
+    1221,
+    2396
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "38",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n541/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0542.jp2/641,2217,700,299/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    257,
+    257
+   ],
+   "n": 613,
+   "hoja": 614,
+   "distancia": 1,
+   "texto": "Halakhacirini:",
+   "contexto": "Hazía a nolotros, Halakhatatha; Caer encima. Ha íakhatathajArokhatatha. Aya datjfauorecer. Halakhacirini: yno tiuc tiene quien le fauorefca. H.ülakhatiríni vifa: Q^c no",
+   "caja": [
+    1640,
+    2368,
+    2122,
+    2421
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "110",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n613/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0614.jp2/1520,2248,722,293/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    264,
+    264
+   ],
+   "n": 613,
+   "hoja": 614,
+   "distancia": 1,
+   "texto": "H.ülakhatiríni",
+   "contexto": "íakhatathajArokhatatha. Aya datjfauorecer. Halakhacirini: yno tiuc tiene quien le fauorefca. H.ülakhatiríni vifa: Q^c no Ic tiene. Halakliatirivífa. ídem Halaquipatha: idcm,fttUoreccr, Halaquípirí.",
+   "caja": [
+    1639,
+    2497,
+    2002,
+    2548
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "110",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n613/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0614.jp2/1519,2377,603,291/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    134,
+    134
+   ],
+   "n": 649,
+   "hoja": 650,
+   "distancia": 1,
+   "texto": "Sarakhariishuampii-",
+   "contexto": "f Ccapakhcat tí, vel Qhueiekhcat.ti: Dar en las peñas, \"t Sarakhariishuampii- kharii:HazerleaIa vela-i\" Qhne tirhapti Encontrarle con otro. A P. Del",
+   "caja": [
+    1014,
+    2748,
+    1540,
+    2815
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "146",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n649/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0650.jp2/894,2628,766,307/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    135,
+    135
+   ],
+   "n": 649,
+   "hoja": 650,
+   "distancia": 1,
+   "texto": "kharii:HazerleaIa",
+   "contexto": "Ccapakhcat tí, vel Qhueiekhcat.ti: Dar en las peñas, \"t Sarakhariishuampii- kharii:HazerleaIa vela-i\" Qhne tirhapti Encontrarle con otro. A P. Del Hna.",
+   "caja": [
+    741,
+    2815,
+    1218,
+    2860
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "146",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n649/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0650.jp2/621,2695,717,285/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    47,
+    47
+   ],
+   "n": 700,
+   "hoja": 701,
+   "distancia": 1,
+   "texto": "khariilakana,El",
+   "contexto": "Si aittaña lukana, ElquecíUeiv treel medio y mínimo. •f HiU- khariilakana,El dedo index- Lükana: Hueífo d-elas manos, o pies délos carntrosxon",
+   "caja": [
+    43,
+    1081,
+    485,
+    1139
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "197",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n700/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0701.jp2/0,961,605,298/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    194,
+    194
+   ],
+   "n": 726,
+   "hoja": 727,
+   "distancia": 1,
+   "texto": "hakb(aririti:",
+   "contexto": "s: C o m • fí. f Mttafa apuqat hanihaqtte hakb(aririti: Nj tefpera a na* diecomo fi yafacrarerior. Mita: XiciTipP- i",
+   "caja": [
+    947,
+    663,
+    1303,
+    709
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "223",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n726/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0727.jp2/827,543,596,286/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    199,
+    199
+   ],
+   "n": 743,
+   "hoja": 744,
+   "distancia": 1,
+   "texto": "Paakharii",
+   "contexto": "Pañí. Paakharu, Paaqnipa, Pa.icata: Tercero en orden, idcll,defpues delfcgundo; como, Paakharii íquiña. La tercera cama» Paa kharuncatha: Eftar en terccf r",
+   "caja": [
+    2242,
+    1040,
+    2491,
+    1089
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "240",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n743/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0744.jp2/2122,920,452,289/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    264,
+    264
+   ],
+   "n": 757,
+   "hoja": 758,
+   "distancia": 1,
+   "texto": "Phakhfarírija.vel",
+   "contexto": "churatba; Uar Iq^sra vno pa# ra que le recrce,y'derenfade. < Phakhfarírija.vel Aparirija; Pa- rece que el tiempo elcnmpara. • Phakhfacchuquitha: Efcampar 7'",
+   "caja": [
+    1595,
+    2383,
+    2067,
+    2447
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "254",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n757/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0758.jp2/1475,2263,712,304/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    14,
+    14
+   ],
+   "n": 851,
+   "hoja": 852,
+   "distancia": 1,
+   "texto": "fcíínihakhíariricramtiiSeas",
+   "contexto": "-Vn^efcudim gr.inJe, o fuente también para embí.irpreientes&c. Tcaibstc.inama ,chiTr.s chuama fcíínihakhíariricramtiiSeas feno- ra,o eícndiila,o lo que tu qni- lieres, que no",
+   "caja": [
+    709,
+    750,
+    1423,
+    812
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n851/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0852.jp2/589,630,954,302/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

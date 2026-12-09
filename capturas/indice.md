@@ -33,3 +33,9 @@ Generado con `./lab indice`. Cada imagen tiene al lado su ficha .json.
 | [C-0027](C-0027_F-002_h0039.jpg) | F-002 | 39 | 21 | P-001 | Paredes, 1920: 21. Variante: la víctima no lo vio; siente dolor y ve «la terribl |
 | [C-0028](C-0028_F-002_h0039.jpg) | F-002 | 39 | 21 | P-001 | Paredes, 1920: 21, nota 1, citando a Villagómez. El maestro deja a sus discípulo |
 | [C-0029](C-0029_F-002_h0279.jpg) | F-002 | 279 | 261 | P-001 | Paredes, 1920: 261. Otro extractor: el que mata a alguien saca «la grasa de la b |
+| [C-0031](C-0031_F-001_h0199.jpg) | F-001 | 199 | 169 de la primera parte | P-002 | Bertonio, 1612, I: 169. «Degollar: Cunca ccariratha, Cuchuratha, Cchuncchu itura |
+| [C-0032](C-0032_F-001_h0385.jpg) | F-001 | 385 | 355 de la primera parte | P-002 | Bertonio, 1612, I: 355. «Pedigüeño, importuno en pedir que le paguen, Manuro hal |
+| [C-0033](C-0033_F-001_h0762.jpg) | F-001 | 762 | sin leer | P-002 | Bertonio, 1612, II. «Phattatha: vel Ccaritha. Cortar, Isi phattaraqueto; Cortado |
+| [C-0035](C-0035_F-004_h0196.jpg) | F-004 | 196 | 169 | P-002 | Cotejo en la copia de Chile, p. 169 (folio leído). «Degollar: Cunca ccariratha,  |
+| [C-0036](C-0036_F-001_h0564.jpg) | F-001 | 564 | 60 de la segunda parte | P-002 | Bertonio, 1612, II: 60. «Cunca halaraatha, caricatha, vel Ccariratha: Cortar la  |
+| [C-0037](C-0037_F-004_h0382.jpg) | F-004 | 382 | 355 | P-002 | Cotejo en la copia de Chile, p. 355 (folio leído). La misma lista para «Pedigüeñ |

@@ -3,7 +3,7 @@ codigo: P-002
 tipo: prueba
 titulo: ¿Registra Bertonio (1612) un «el que corta» hecho con la raíz ccari-?
 fecha: '2026-12-09'
-estado: preregistrada, sin ejecutar
+estado: cerrada
 contraste: coherencia documental
 fuentes: [F-001, F-004]
 ejecuta: Claude busca, lee en la imagen y coteja en la segunda copia de 1612; el autor confirma; la etimología queda para alguien que hable aymara
@@ -64,3 +64,7 @@ No decide la fonología. No usa diccionarios modernos. No traduce *kharisiri*.
 ## G · Coste
 
 Media hora.
+
+---
+
+Cerrada el 9 de diciembre de 2026. El resultado está en `resultado.md`.

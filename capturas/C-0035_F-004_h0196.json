@@ -1,0 +1,30 @@
+{
+ "codigo": "C-0035",
+ "tipo": "captura",
+ "fuente": "F-004",
+ "titulo_fuente": "Vocabulario de la lengua aymara",
+ "para": "P-002",
+ "n": 195,
+ "hoja": 196,
+ "pagina_impresa": "169",
+ "pagina_estado": "leída en la imagen",
+ "origen": "url",
+ "original": "2cb87813de30e1c33190a901ceb06310206666f5ccef3914a76326596b5a1487",
+ "url_fuente": "http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0014761.pdf",
+ "region": {
+  "x": 30,
+  "y": 630,
+  "ancho": 380,
+  "alto": 115,
+  "unidad": "px"
+ },
+ "pixeles": [
+  380,
+  115
+ ],
+ "sha256": "b5241001d5431420e74223379378d96c2eb7469f9b9a6a2fb0c1e6f2fa6d2b5b",
+ "nota": "Cotejo en la copia de Chile, p. 169 (folio leído). «Degollar: Cunca ccariratha, Cuchuratha, Cchuncchu ituratha, Halaraatha, Aymuratha».",
+ "dudas": [],
+ "fecha": "2026-12-09T12:08:09+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)"
+}

@@ -1,0 +1,38 @@
+{
+ "codigo": "C-0032",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "P-002",
+ "n": 384,
+ "hoja": 385,
+ "pagina_impresa": "355 de la primera parte",
+ "pagina_estado": "leída en la otra copia de 1612 (F-004)",
+ "identificador": "vocabulariodelal00bert",
+ "region": {
+  "x": 920,
+  "y": 880,
+  "ancho": 920,
+  "alto": 340,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2574,
+   3543
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0385.jp2/920,880,920,340/920,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n384/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  920,
+  340
+ ],
+ "sha256": "c38dc105f435c24cd2309da3074376e7fd7bb97c8ce17a4755dd5b40983355e1",
+ "nota": "Bertonio, 1612, I: 355. «Pedigüeño, importuno en pedir que le paguen, Manuro halajasiri, Halajasiri, Ansiri, Inturi, Ccariyri». El único nombre de agente con ccari-, y no es de cortar.",
+ "dudas": [
+  "El folio se leyó en la copia de Chile (C-0037), no en esta imagen."
+ ],
+ "fecha": "2026-12-09T12:08:07+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)"
+}

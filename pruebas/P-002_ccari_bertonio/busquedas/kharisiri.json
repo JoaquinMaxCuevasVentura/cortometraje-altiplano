@@ -1,0 +1,16 @@
+{
+ "fuente": "F-001",
+ "identificador": "vocabulariodelal00bert",
+ "consulta": "kharisiri",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "vocabulariodelal00bert_djvu.xml",
+ "fecha": "2026-12-09T12:04:52+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)",
+ "total": 0,
+ "hallazgos": [],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

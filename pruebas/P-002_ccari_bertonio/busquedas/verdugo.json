@@ -1,0 +1,127 @@
+{
+ "fuente": "F-001",
+ "identificador": "vocabulariodelal00bert",
+ "consulta": "verdugo",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "vocabulariodelal00bert_djvu.xml",
+ "fecha": "2026-12-09T12:05:10+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)",
+ "total": 5,
+ "hallazgos": [
+  {
+   "tramo": [
+    184,
+    184
+   ],
+   "n": 634,
+   "hoja": 635,
+   "distancia": 0,
+   "texto": "Verdugo.",
+   "contexto": "mu- 'chasvezes. Híbuahihuatha:Morír amenudo gentCjO animales. Hihuárttátha,Samcarttatha:Der mayar^tcner parafifínós. Híhuaacamaíia: Verdugo. Hihuañá,vel hihua: Muerte. Hthuaaña: Macanea. Hiuiti. Mortal. Híüiyri; Matador, fí",
+   "caja": [
+    1528,
+    1596,
+    1782,
+    1661
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "131",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n634/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0635.jp2/1408,1476,494,305/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    46,
+    46
+   ],
+   "n": 497,
+   "hoja": 498,
+   "distancia": 1,
+   "texto": "verrugo",
+   "contexto": "que h ay ch j acá m ana Hatjiie hibuaacamana, verrugo Ver?as,o varas.Quira, \"t-Xt^char, con eílas; Qníranchathai Vergel. Muya, vide jardin;¡",
+   "caja": [
+    1359,
+    1284,
+    1561,
+    1328
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n497/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0498.jp2/1239,1164,442,284/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    104,
+    105
+   ],
+   "n": 555,
+   "hoja": 556,
+   "distancia": 1,
+   "texto": "verde. GopachatÍ5ft'>Copanchatha.:",
+   "contexto": "Cüpa,vpl Nina nina: Giifíj no ca mo luciérnaga. G£>pa,Gchokbña¿ Color verde. GopachatÍ5ft'>Copanchatha.: Dar deverd<;.. Gopachcifitha: . Verdegnearí€0' menear a poncrfe verde.! Gopachanocat^a,3.flue»",
+   "caja": [
+    731,
+    2226,
+    1582,
+    2355
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "52",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n555/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0556.jp2/611,2106,1091,369/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    107,
+    108
+   ],
+   "n": 555,
+   "hoja": 556,
+   "distancia": 1,
+   "texto": "deverd<;.. Gopachcifitha:",
+   "contexto": "Giifíj no ca mo luciérnaga. G£>pa,Gchokbña¿ Color verde. GopachatÍ5ft'>Copanchatha.: Dar deverd<;.. Gopachcifitha: . Verdegnearí€0' menear a poncrfe verde.! Gopachanocat^a,3.flue» Poner í le",
+   "caja": [
+    735,
+    2354,
+    1118,
+    2484
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "52",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n555/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0556.jp2/615,2234,623,370/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    114,
+    115
+   ],
+   "n": 555,
+   "hoja": 556,
+   "distancia": 1,
+   "texto": "verde.! Gopachanocat^a,3.flue»",
+   "contexto": "verde. GopachatÍ5ft'>Copanchatha.: Dar deverd<;.. Gopachcifitha: . Verdegnearí€0' menear a poncrfe verde.! Gopachanocat^a,3.flue» Poner í le verde elcampp con los feni- brados.K Gopakhíríj",
+   "caja": [
+    736,
+    2481,
+    1427,
+    2613
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "52",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n555/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0556.jp2/616,2361,931,372/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

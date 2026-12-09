@@ -1,0 +1,61 @@
+{
+ "fuente": "F-001",
+ "identificador": "vocabulariodelal00bert",
+ "consulta": "degollar",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "vocabulariodelal00bert_djvu.xml",
+ "fecha": "2026-12-09T12:05:21+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)",
+ "total": 2,
+ "hallazgos": [
+  {
+   "tramo": [
+    88,
+    88
+   ],
+   "n": 198,
+   "hoja": 199,
+   "distancia": 0,
+   "texto": "Degollar",
+   "contexto": "algo, r Yakhafitha,Ch«chttathÄ. Defuera del pueblo: l'ampÄtha. .Dc'f\"«^* ^^^^^^* Ancathi: Degollar :Cunc.vccÄriratha, Cu- churatha,Cchuncchu ituratha, HalaraathaíAymnratha. D^goll.ndo: Cehuncchuitnrata. I>el,o dela,qaandD fignífica",
+   "caja": [
+    85,
+    2028,
+    322,
+    2094
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n198/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0199.jp2/0,1908,442,306/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    225,
+    225
+   ],
+   "n": 599,
+   "hoja": 600,
+   "distancia": 0,
+   "texto": "Degollar,cortar",
+   "contexto": "las vñas. Cchumij.itha, ídem* Gchtmcchu, chhikhna: Cabeca* Cchancchu itaT3tha,HaIaraathaí y Degollar,cortar cabera. Cchuncchnni: Matador de algtin hombre. HaqcchuncchunijHa que cchuncchu matha:",
+   "caja": [
+    1715,
+    1888,
+    2152,
+    1948
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "96",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n599/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0600.jp2/1595,1768,677,300/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

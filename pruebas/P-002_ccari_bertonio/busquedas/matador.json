@@ -1,0 +1,281 @@
+{
+ "fuente": "F-001",
+ "identificador": "vocabulariodelal00bert",
+ "consulta": "matador",
+ "parametros": {
+  "difuso": 1,
+  "parcial": true,
+  "antiguo": true
+ },
+ "ocr": "vocabulariodelal00bert_djvu.xml",
+ "fecha": "2026-12-09T12:05:15+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)",
+ "total": 12,
+ "hallazgos": [
+  {
+   "tramo": [
+    166,
+    166
+   ],
+   "n": 339,
+   "hoja": 340,
+   "distancia": 0,
+   "texto": "Matador:",
+   "contexto": ". ch i ï^iiiUaacba,HiUtCÄach4, vi de jupra ^pagíir. Mutile: H¿hiiaaíitha,Hüiiu»ta- Matador: Hihaayrí,<!kc. Matadfira, Qucí i. Maca. «Macado: ídem, Mata, Qyeri. Mate",
+   "caja": [
+    724,
+    2631,
+    1218,
+    2684
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n339/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0340.jp2/604,2511,734,293/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    267,
+    268
+   ],
+   "n": 523,
+   "hoja": 524,
+   "distancia": 0,
+   "texto": "ma tador",
+   "contexto": "mato aotro,por juílieia, opor algún cafo. Antbil'aatha a£liuo: Matar al ma tador de otro Ro.Hnabuaparó antilaai'ma: Mira nofeascau- fa que muera tras",
+   "caja": [
+    1676,
+    2461,
+    2462,
+    2558
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "20",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n523/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0524.jp2/1556,2341,1018,337/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    228,
+    228
+   ],
+   "n": 599,
+   "hoja": 600,
+   "distancia": 0,
+   "texto": "Matador",
+   "contexto": "ídem* Gchtmcchu, chhikhna: Cabeca* Cchancchu itaT3tha,HaIaraathaí y Degollar,cortar cabera. Cchuncchnni: Matador de algtin hombre. HaqcchuncchunijHa que cchuncchu matha: Ir a al^u",
+   "caja": [
+    2041,
+    1958,
+    2288,
+    2006
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "96",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n599/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0600.jp2/1921,1838,487,288/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    193,
+    193
+   ],
+   "n": 634,
+   "hoja": 635,
+   "distancia": 0,
+   "texto": "Matador,",
+   "contexto": "Híhuaacamaíia: Verdugo. Hihuañá,vel hihua: Muerte. Hthuaaña: Macanea. Hiuiti. Mortal. Híüiyri; Matador, fí ihua ai: La muerte en tiempo paíTado,© auer muerto.",
+   "caja": [
+    1521,
+    1854,
+    1779,
+    1903
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "131",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n634/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0635.jp2/1401,1734,498,289/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    146,
+    147
+   ],
+   "n": 225,
+   "hoja": 226,
+   "distancia": 1,
+   "texto": "Chpquenclia.camaua.„ Dorar",
+   "contexto": "Donzellaividc hic- Doncella: ]^orar:ChoqupnchatHajV€l Cbo- quena apa^hatatha» Dorado: Gho(:|iïencïlat%, DiOrador: Chpquenclia.camaua.„ Dorar las pajabcas efcuiandoí'e. Sumatíarí? arijfitha: vi. Su n.i^^ ^^orittir: íquitha:",
+   "caja": [
+    732,
+    2290,
+    1596,
+    2403
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "196",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n225/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0226.jp2/612,2170,1104,353/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    308,
+    308
+   ],
+   "n": 440,
+   "hoja": 441,
+   "distancia": 1,
+   "texto": "Reicatador,o",
+   "contexto": "Rel'catar có plata o eon^tras^co* :]' faf; Haurukufitha. p : Reicatador,o inerGader:tíaurukii Relcatador mny dicftro-, Qnella , yaphichuriri,Cca'tn-, AnchaaU fi r^i",
+   "caja": [
+    986,
+    2521,
+    1352,
+    2576
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "411",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n440/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0441.jp2/866,2401,606,295/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    310,
+    310
+   ],
+   "n": 440,
+   "hoja": 441,
+   "distancia": 1,
+   "texto": "Relcatador",
+   "contexto": "plata o eon^tras^co* :]' faf; Haurukufitha. p : Reicatador,o inerGader:tíaurukii Relcatador mny dicftro-, Qnella , yaphichuriri,Cca'tn-, AnchaaU fi r^i 5Cca cu",
+   "caja": [
+    990,
+    2585,
+    1309,
+    2638
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "411",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n440/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0441.jp2/870,2465,559,293/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    44,
+    45
+   ],
+   "n": 459,
+   "hoja": 460,
+   "distancia": 1,
+   "texto": "Mata D'oñaRiaria",
+   "contexto": "comedimiéto. Matay,Mamítay,vran(e había do foiamente con ella. Portille no diremos Mata D'oñaRiaria hiuí.Por dc-zír la S. Doña Ma- ría murio:Síno diremos Ttaüa Doña",
+   "caja": [
+    1092,
+    1204,
+    1557,
+    1252
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "430",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n459/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0460.jp2/972,1084,705,288/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    72,
+    72
+   ],
+   "n": 546,
+   "hoja": 547,
+   "distancia": 1,
+   "texto": "Refcatador",
+   "contexto": "canina. Mankathá chuyma catiquipíto: ídem. Ccatiquíptatha. Salir de bobo. Ccatuhaquc. Refcatador que compra muchp. Ccatnni haque. ídem. Gcatu. Mercado,© Placa. C^^znha.",
+   "caja": [
+    528,
+    1595,
+    847,
+    1644
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "43",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n546/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0547.jp2/408,1475,559,289/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    111,
+    111
+   ],
+   "n": 552,
+   "hoja": 553,
+   "distancia": 1,
+   "texto": "kaymata:Corr<",
+   "contexto": ", alborotado orao el a- ^iia,o tener vagnedodv cabera Kaymajl, kaymata:Corr< .npido. Dizeíe de la beiiida c comida. Kayriintha: lagar alLíní.",
+   "caja": [
+    282,
+    2248,
+    696,
+    2294
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "49",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n552/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0553.jp2/162,2128,654,286/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    10,
+    11
+   ],
+   "n": 567,
+   "hoja": 568,
+   "distancia": 1,
+   "texto": "mata: Dos",
+   "contexto": "6^- Cén' SEGVN clefpiies delle en qiie eí^amos. Ccarí mi mata: Dos ano& anees di lie en que eftamo?. Ccurina:\" E\" la",
+   "caja": [
+    1032,
+    486,
+    1361,
+    528
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": "64",
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n567/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0568.jp2/912,366,569,282/1000,/0/default.jpg"
+  },
+  {
+   "tramo": [
+    115,
+    115
+   ],
+   "n": 789,
+   "hoja": 790,
+   "distancia": 1,
+   "texto": "refcatador,o",
+   "contexto": "Quellaya .1. Ancha alafirírMerca der que vende mucho , grande refcatador,o gitcra. Oiieilaya: Hierro de CaftíIIa. Qnellaya vifcatCadena de hierra Qnellayaccahua,",
+   "caja": [
+    1755,
+    1351,
+    2101,
+    1414
+   ],
+   "ancho_hoja": 2574,
+   "alto_hoja": 3543,
+   "pagina_automatica": null,
+   "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n789/mode/1up",
+   "url_region": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0790.jp2/1635,1231,586,303/1000,/0/default.jpg"
+  }
+ ],
+ "advertencia": "Coincidencias de OCR: se leen en la imagen antes de citarlas."
+}

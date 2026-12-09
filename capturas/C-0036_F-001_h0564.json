@@ -1,0 +1,38 @@
+{
+ "codigo": "C-0036",
+ "tipo": "captura",
+ "fuente": "F-001",
+ "titulo_fuente": "Vocabulario de la lengua aymara. Primera parte",
+ "para": "P-002",
+ "n": 563,
+ "hoja": 564,
+ "pagina_impresa": "60 de la segunda parte",
+ "pagina_estado": "leída en la otra copia de 1612 (F-004)",
+ "identificador": "vocabulariodelal00bert",
+ "region": {
+  "x": 520,
+  "y": 1985,
+  "ancho": 1280,
+  "alto": 330,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2574,
+   3543
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/vocabulariodelal00bert%2Fvocabulariodelal00bert_jp2.zip%2Fvocabulariodelal00bert_jp2%2Fvocabulariodelal00bert_0564.jp2/520,1985,1280,330/1100,/0/default.jpg",
+ "url_lector": "https://archive.org/details/vocabulariodelal00bert/page/n563/mode/1up",
+ "pagina_automatica": "60",
+ "confianza_paginas_ia": 29,
+ "pixeles": [
+  1100,
+  284
+ ],
+ "sha256": "497078d979c1fcf9596426d97ebcfb1332022ca22dc765797b7f35b1b52c72e9",
+ "nota": "Bertonio, 1612, II: 60. «Cunca halaraatha, caricatha, vel Ccariratha: Cortar la cabeça degollar». La raíz ccari- con sentido de degollar. Rehace C-0030, que cortaba la glosa.",
+ "dudas": [
+  "El folio se leyó en la copia de Chile (PDF p. 562: «60 Cun SEGVNDA P. DEL Cun»), no en esta imagen; las dos copias coinciden en la entrada."
+ ],
+ "fecha": "2026-12-09T12:08:36+00:00",
+ "herramienta": "lab 0.1.0 (commit 391d80f)"
+}
