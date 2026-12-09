@@ -3,10 +3,10 @@ codigo: D-009
 tipo: decisión
 titulo: El tono. Terror con estética de wéstern en el altiplano, con un ente que no se explica
 fecha: '2026-12-09'
-estado: propuesta; decide el autor
+estado: propuesta; el autor descartó el camino D y adelantó época y víctima (F)
 contraste: potencia poética y coherencia documental
 dudas:
-- De Werwulf, de Eggers, solo se sabe lo anunciado (de memoria, una película de época con estreno previsto para fines de 2026). No se ha visto y no se desarma hasta que el autor la vea.
+- De Werwulf, de Eggers, solo se sabe lo anunciado (de memoria, una película de época con estreno previsto para fines de 2026). No se ha visto y no se desarma hasta que el autor la vea. *Actualización del 9 de diciembre de 2026: lo anunciado está ahora en O-003, con sus fuentes; el estreno en EE. UU. es el 25 de diciembre de 2026.*
 - Lo que se dice del wéstern son rasgos generales del género, no de películas concretas.
 - Lo de Botelho sale del fichero del autor, cotejado con la transcripción y no con el libro impreso.
 ---
@@ -51,7 +51,7 @@ Paredes da, sin quererlo, la forma de lo incomprensible. Explica al kharisiri tr
 
 El hábito es una ropa quitada a un muerto, y debajo hay algo más viejo que nadie nombra. La película puede mostrar las tres explicaciones y dejar que ninguna alcance. Esa es la parte «más allá de lo comprensible», y tiene fuente.
 
-## D · Un quinto camino: «El forastero de julio»
+## D · Un quinto camino: «El forastero de julio» (descartado por el autor, F)
 
 **En una línea.** A mediados de julio llega por el camino un hombre con hábito, seguido de un lego con cajones de lata. Mientras se queda, la gente se consume y el pueblo lincha al equivocado; a mediados de agosto se va, y nadie sabe qué había debajo del hábito.
 
@@ -75,3 +75,20 @@ Junta los caminos de D-007: el wéstern y el despojo de «La sequía» (B 3), el
 2. Si «El forastero de julio» es el camino, o si se queda con otro de D-007.
 3. La época. El wéstern empuja hacia el siglo XIX o principios del XX; Paredes escribe en 1920.
 4. Quién es la víctima central, si la hay, o si la protagonista es la comunidad.
+
+## F · Lo que respondió el autor (9 de diciembre de 2026)
+
+«Creo que el camino es otro / La época podría ser en 1920 / La víctima podría ser la comunidad».
+
+| Pregunta de E | Respuesta | Qué cambia |
+|---|---|---|
+| 1. El tono | No la discutió; el tono es suyo (A) | D-009 sigue como tono |
+| 2. El camino | No es «El forastero de julio»: el autor tiene otro, que todavía no ha descrito | D queda descartado. No se borra: sus piezas siguen disponibles una por una, cada una con su fuente |
+| 3. La época | 1920, con un «podría» | Es el año en que Paredes describe, página por página, qué hace el kharisiri (P-001). La película pasaría en el tiempo de su fuente, como hace Eggers con *Werwulf* (O-003, B) |
+| 4. La víctima | La comunidad, con un «podría» | No hay una víctima central: la protagonista es colectiva. Y la comunidad puede ser a la vez la que se consume y la que acusa, la que no alcanza a ver humano a quien culpa (O-003, B) |
+
+**Lo que no cambia.** La regla de C: lo que la gente cree y hace se muestra exacto; lo que el ente es no se explica nunca.
+
+**Lo que queda en espera.** P-005 se pensó para una víctima y un cuerpo. Con la comunidad como víctima, su estímulo cambia, y se rehace cuando haya escena.
+
+**Lo que falta.** Que el autor describa su camino: si es uno de los cuatro de D-007, una mezcla, o algo que no está aquí. Con eso empieza la escaleta.

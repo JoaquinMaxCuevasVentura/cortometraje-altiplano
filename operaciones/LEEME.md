@@ -17,3 +17,4 @@ Cada afirmación sobre la referencia lleva su lugar: página, minuto o captura. 
 |---|---|
 | O-001 | El *Nosferatu* de Eggers (2024): el procedimiento como horror |
 | O-002 | Dos escenas de Lynch: la idea que mata y la huella que llega después |
+| O-003 | El *Werwulf* de Eggers (2026): lo anunciado, antes de verlo. Provisional |

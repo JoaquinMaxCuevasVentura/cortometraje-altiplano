@@ -40,3 +40,4 @@ Generado con `./lab indice`. Cada imagen tiene al lado su ficha .json.
 | [C-0036](C-0036_F-001_h0564.jpg) | F-001 | 564 | 60 de la segunda parte | P-002 | Bertonio, 1612, II: 60. «Cunca halaraatha, caricatha, vel Ccariratha: Cortar la  |
 | [C-0037](C-0037_F-004_h0382.jpg) | F-004 | 382 | 355 | P-002 | Cotejo en la copia de Chile, p. 355 (folio leído). La misma lista para «Pedigüeñ |
 | [C-0038](C-0038_F-001_h0003.jpg) | F-001 | 3 | s/n | D-004 | Portada del ejemplar de la John Carter Brown Library (D-004, B 8). Primera parte |
+| [C-0039](C-0039_F-001_h0551.jpg) | F-001 | 551 | 47 de la segunda parte | O-001 | Bertonio, 1612, II: 47. «Kari: Mentiroso. Kari kari: Acostumbrado a mentir. Kari |
