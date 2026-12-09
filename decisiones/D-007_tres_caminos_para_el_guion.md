@@ -121,3 +121,5 @@ Juntas dan un cuarto camino.
 **Lo que es nuestro y se declara:** el sueño contado antes, la feria y el momento en que aparece el rostro. **Pinturas:** unas 18 a 30, con un exterior de día y un interior de noche.
 
 Es una mezcla de B 1 y B 2: el procedimiento de B 1 y el fuera de campo de B 2, con el presentimiento como motor.
+
+> **Actualización, 9 de diciembre.** El autor dio el tono de la película: terror con estética de wéstern en el altiplano, con una leyenda andina como ente más allá de lo comprensible. D-009 lo cruza con las fuentes y propone un quinto camino, «El forastero de julio», que junta los cuatro.
