@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0042",
+ "tipo": "captura",
+ "fuente": "F-007",
+ "titulo_fuente": "Extirpacion de la idolatria del Piru",
+ "para": "O-004",
+ "n": 55,
+ "hoja": 56,
+ "pagina_impresa": "34",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "extirpaciondelai00arri",
+ "region": {
+  "x": 0,
+  "y": 2155,
+  "ancho": 3064,
+  "alto": 738,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   3064,
+   4208
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/extirpaciondelai00arri%2Fextirpaciondelai00arri_jp2.zip%2Fextirpaciondelai00arri_jp2%2Fextirpaciondelai00arri_0056.jp2/0,2155,3064,738/1600,/0/default.jpg",
+ "url_lector": "https://archive.org/details/extirpaciondelai00arri/page/n55/mode/1up",
+ "pagina_automatica": "34",
+ "confianza_paginas_ia": 36,
+ "pixeles": [
+  1600,
+  385
+ ],
+ "sha256": "3c36da03330d19e05fad1471ebc96b3be84c6995fe3c398b3aa3f8eccd59f545",
+ "nota": "Arriaga, 1621: 34. El Pacaricuc, velar toda la noche cantando endechas; cierran la puerta por donde sacaron al difunto; esparcen harina de maíz o de quinua para ver, por las pisadas, si vuelve el difunto.",
+ "dudas": [],
+ "fecha": "2026-12-11T14:42:55+00:00",
+ "herramienta": "lab 0.1.0 (commit 24aad6d)"
+}

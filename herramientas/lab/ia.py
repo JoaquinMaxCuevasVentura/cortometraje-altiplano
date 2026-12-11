@@ -50,7 +50,7 @@ def lienzos(identificador: str, cache: Path) -> list[dict]:
     for n, lienzo in enumerate(man.get("items", [])):
         cuerpo = lienzo["items"][0]["items"][0]["body"]
         servicio = cuerpo["service"][0]["id"]
-        m = re.search(r"_(\d{4,})\.jp2$", unquote(servicio))
+        m = re.search(r"_(\d{4,})\.(?:jp2|tif|tiff|jpg)$", unquote(servicio))  # los escaneos de Google traen TIFF
         etiqueta = lienzo.get("label", {})
         salida.append({
             "n": n,

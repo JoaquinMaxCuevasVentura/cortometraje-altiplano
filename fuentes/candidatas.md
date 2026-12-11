@@ -97,3 +97,11 @@ Encontrada con la API de OpenAlex el 9 de diciembre: 238 trabajos. SciELO bloque
 | José Miguel Sotelo Silva, «El Kharisiri, el imaginario y los procesos de colonización del imaginario en el mundo andino: siglo XVI al XIX» (2023) | `doi:10.58011/mwex-1h87` | Las capas históricas del ente (D-009, C) |
 
 Sin acceso abierto, para biblioteca: César Augusto Barahona Calderón, *Kharisiri. ¿Animal o humano?* (2018), para la forma animal; y el libro de Alison Spedding.
+
+## I · Fuentes como las de Eggers, en archive.org (11 de diciembre)
+
+El autor pidió libros de archive.org que hicieran, para el altiplano, lo que hacen para *Werwulf* las fuentes de Eggers. Se buscaron con la API de archive.org. De cada candidata se miró si es de dominio público y qué encuentra su OCR.
+
+- **Entraron cuatro,** leídas en la imagen: Molina, hacia 1575, en la traducción de Markham de 1873 (F-006); Arriaga, 1621 (F-007); Saavedra, 1903 (F-008), y Bandelier, 1910 (F-009). Están en O-004.
+- **Las que esperan,** con su identificador y el motivo, están en O-004, E: Villagómez (1649), el *Confessionario* de 1585, Acosta (1590), dos obras más de Bandelier, Valdizán y Maldonado (1922), Wachtel (1994, en préstamo controlado) y *Raza de bronce* (1919, sin primera edición en archive.org).
+- **No se usan** las copias de la edición crítica moderna de Molina ni las de *Raza de bronce* subidas por particulares: sus derechos no están claros.

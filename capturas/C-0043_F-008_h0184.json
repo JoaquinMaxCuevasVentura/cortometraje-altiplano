@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0043",
+ "tipo": "captura",
+ "fuente": "F-008",
+ "titulo_fuente": "El ayllu",
+ "para": "O-004",
+ "n": 183,
+ "hoja": 184,
+ "pagina_impresa": "171",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "elayllu00saavgoog",
+ "region": {
+  "x": 0,
+  "y": 634,
+  "ancho": 2100,
+  "alto": 2039,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2100,
+   3704
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/elayllu00saavgoog%2Felayllu00saavgoog_tif.zip%2Felayllu00saavgoog_tif%2Felayllu00saavgoog_0184.tif/0,634,2100,2039/1600,/0/default.jpg",
+ "url_lector": "https://archive.org/details/elayllu00saavgoog/page/n183/mode/1up",
+ "pagina_automatica": "171",
+ "confianza_paginas_ia": 100,
+ "pixeles": [
+  1600,
+  1554
+ ],
+ "sha256": "3d6491fceeecd80a0df1325779db6073a1cca3010889d135590f6b55762db4f7",
+ "nota": "Saavedra, 1903: 171. «La criminalidad aymara en el proceso Mohoza», abril de 1901: «la hecatombe humana del templo de Mohoza». La mirada letrada: «degenerada hasta la deshumanización».",
+ "dudas": [],
+ "fecha": "2026-12-11T14:42:58+00:00",
+ "herramienta": "lab 0.1.0 (commit 24aad6d)"
+}

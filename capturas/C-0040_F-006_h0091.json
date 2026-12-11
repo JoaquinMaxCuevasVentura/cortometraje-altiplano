@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0040",
+ "tipo": "captura",
+ "fuente": "F-006",
+ "titulo_fuente": "Narratives of the rites and laws of the Yncas",
+ "para": "O-004",
+ "n": 90,
+ "hoja": 91,
+ "pagina_impresa": "60",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "narrativesrites00moligoog",
+ "region": {
+  "x": 0,
+  "y": 1711,
+  "ancho": 4590,
+  "alto": 2209,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   4590,
+   6204
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/narrativesrites00moligoog%2Fnarrativesrites00moligoog_tif.zip%2Fnarrativesrites00moligoog_tif%2Fnarrativesrites00moligoog_0091.tif/0,1711,4590,2209/1600,/0/default.jpg",
+ "url_lector": "https://archive.org/details/narrativesrites00moligoog/page/n90/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": null,
+ "pixeles": [
+  1600,
+  770
+ ],
+ "sha256": "8970fef6e8eebd9fb5fe830d6fa48958b48a26bd9b8aaf0d9eb4a838357f08e9",
+ "nota": "Molina (c. 1575), trad. Markham, 1873: 60. El rumor de 1560: un ungüento de los cuerpos de los indios pedido desde España; no llevan nada a casa de un español, por miedo a que los maten para sacarlo. Y el «engaño del Diablo»: las huacas resucitadas, unidas a Pachacama y a Titicaca.",
+ "dudas": [],
+ "fecha": "2026-12-11T14:42:52+00:00",
+ "herramienta": "lab 0.1.0 (commit 24aad6d)"
+}

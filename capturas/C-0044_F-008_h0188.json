@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0044",
+ "tipo": "captura",
+ "fuente": "F-008",
+ "titulo_fuente": "El ayllu",
+ "para": "O-004",
+ "n": 187,
+ "hoja": 188,
+ "pagina_impresa": "175",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "elayllu00saavgoog",
+ "region": {
+  "x": 0,
+  "y": 1077,
+  "ancho": 2100,
+  "alto": 2315,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   2100,
+   3704
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/elayllu00saavgoog%2Felayllu00saavgoog_tif.zip%2Felayllu00saavgoog_tif%2Felayllu00saavgoog_0188.tif/0,1077,2100,2315/1600,/0/default.jpg",
+ "url_lector": "https://archive.org/details/elayllu00saavgoog/page/n187/mode/1up",
+ "pagina_automatica": "175",
+ "confianza_paginas_ia": 100,
+ "pixeles": [
+  1600,
+  1764
+ ],
+ "sha256": "7f94039336c0d87bea0d6a53f6c84c3afbb7d5ad03a1eddac556c3e07246a0d0",
+ "nota": "Saavedra, 1903: 175. «se transforma en una fiera temible de faz descompuesta»; «el cura de Mohoza, hombre casi anciano y rico». Sigue en la p. 176, que se leyó en el visor (el servidor IIIF da error 400 en esa hoja).",
+ "dudas": [],
+ "fecha": "2026-12-11T14:43:00+00:00",
+ "herramienta": "lab 0.1.0 (commit 24aad6d)"
+}

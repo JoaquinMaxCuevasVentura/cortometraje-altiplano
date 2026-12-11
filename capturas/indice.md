@@ -41,3 +41,8 @@ Generado con `./lab indice`. Cada imagen tiene al lado su ficha .json.
 | [C-0037](C-0037_F-004_h0382.jpg) | F-004 | 382 | 355 | P-002 | Cotejo en la copia de Chile, p. 355 (folio leído). La misma lista para «Pedigüeñ |
 | [C-0038](C-0038_F-001_h0003.jpg) | F-001 | 3 | s/n | D-004 | Portada del ejemplar de la John Carter Brown Library (D-004, B 8). Primera parte |
 | [C-0039](C-0039_F-001_h0551.jpg) | F-001 | 551 | 47 de la segunda parte | O-001 | Bertonio, 1612, II: 47. «Kari: Mentiroso. Kari kari: Acostumbrado a mentir. Kari |
+| [C-0040](C-0040_F-006_h0091.jpg) | F-006 | 91 | 60 | O-004 | Molina (c. 1575), trad. Markham, 1873: 60. El rumor de 1560: un ungüento de los  |
+| [C-0041](C-0041_F-009_h0208.jpg) | F-009 | 208 | 102 | O-004 | Bandelier, 1910: 102. En tierra firme, el pajarito «tiolas» quita «the fat of th |
+| [C-0042](C-0042_F-007_h0056.jpg) | F-007 | 56 | 34 | O-004 | Arriaga, 1621: 34. El Pacaricuc, velar toda la noche cantando endechas; cierran  |
+| [C-0043](C-0043_F-008_h0184.jpg) | F-008 | 184 | 171 | O-004 | Saavedra, 1903: 171. «La criminalidad aymara en el proceso Mohoza», abril de 190 |
+| [C-0044](C-0044_F-008_h0188.jpg) | F-008 | 188 | 175 | O-004 | Saavedra, 1903: 175. «se transforma en una fiera temible de faz descompuesta»; « |

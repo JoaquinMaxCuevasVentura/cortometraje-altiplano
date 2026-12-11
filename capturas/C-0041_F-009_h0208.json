@@ -1,0 +1,36 @@
+{
+ "codigo": "C-0041",
+ "tipo": "captura",
+ "fuente": "F-009",
+ "titulo_fuente": "The islands of Titicaca and Koati",
+ "para": "O-004",
+ "n": 207,
+ "hoja": 208,
+ "pagina_impresa": "102",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "islandsoftiticac00banduoft",
+ "region": {
+  "x": 0,
+  "y": 362,
+  "ancho": 1722,
+  "alto": 1251,
+  "unidad": "px del lienzo IIIF",
+  "lienzo": [
+   1722,
+   2652
+  ]
+ },
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/islandsoftiticac00banduoft%2Fislandsoftiticac00banduoft_jp2.zip%2Fislandsoftiticac00banduoft_jp2%2Fislandsoftiticac00banduoft_0208.jp2/0,362,1722,1251/1600,/0/default.jpg",
+ "url_lector": "https://archive.org/details/islandsoftiticac00banduoft/page/n207/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 41,
+ "pixeles": [
+  1600,
+  1163
+ ],
+ "sha256": "fac7a328f85f097324fbea7ec7950598eedec0e8b04f4980a867ebd7d2298fc6",
+ "nota": "Bandelier, 1910: 102. En tierra firme, el pajarito «tiolas» quita «the fat of the heart» al pasar volando, y la persona muere. El ladrido del perro en la noche oscura es mal agüero; el alcalde de Challa creyó ver una figura oscura cerca de la puerta.",
+ "dudas": [],
+ "fecha": "2026-12-11T14:42:54+00:00",
+ "herramienta": "lab 0.1.0 (commit 24aad6d)"
+}
