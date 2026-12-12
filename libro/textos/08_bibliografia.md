@@ -32,15 +32,17 @@ Rivière, Gilles (1991). «Lik'ichiri y kharisiri... A propósito de las represe
 
 Botelho Gosálvez, Raúl (1982 [1945]). *Altiplano*. 7.ª ed. La Paz: Librería Editorial Juventud. Citado por la transcripción de la UMSA; las páginas se cotejan con el impreso.
 
+## Cotejadas en una página que mandó el autor
+
+Canessa, Andrew (2000). «Fear and Loathing on the Kharisiri Trail. Alterity and Identity in the Andes». La página 712 se leyó en la imagen, en una copia de JSTOR. Las otras páginas citadas (705, 707, 710-711) y los datos de la revista, por cotejar.
+
+Choque Canqui, Roberto, y Esteban Ticona Alejo (1996). *Jesús de Machaqa: la marka rebelde*, 2. La página 304, del anexo «Yapa 5», está en aymara y se leyó en la imagen. La traducción, por cotejar con hablantes.
+
 ## Según los cuadernos de lectura
 
 Lo que sigue se conoce por los dos cuadernos que armaron lectores del autor (O-006). Las citas que vienen de aquí están marcadas «por cotejar» hasta que alguien las lea en un ejemplar.
 
 Arguedas, Alcides (2006 [1919]). *Raza de bronce*. Caracas: Biblioteca Ayacucho.
-
-Canessa, Andrew (2000). «Fear and Loathing on the Kharisiri Trail. Alterity and Identity in the Andes».
-
-Choque Canqui, Roberto, y Esteban Ticona Alejo (1996). *Jesús de Machaqa: la marka rebelde*, 2.
 
 Molina, Cristóbal de (2010 [c. 1575]). *Relación de las fábulas y ritos de los incas*. Ed. de Paloma Jiménez del Campo.
 

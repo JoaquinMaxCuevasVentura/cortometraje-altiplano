@@ -40,7 +40,7 @@ Sale `libro/salida/cuentan_libro_del_proyecto.pdf`. El índice necesita los núm
 
 ## Lo que hay que saber antes de leerlo
 
-- Es un **documento de trabajo.** Lo marcado «por cotejar» viene de los cuadernos de lectura y no se leyó en su original: Warisata (Canessa, 2000), Jesús de Machaca (Choque y Ticona, 1996), Rivera Cusicanqui, Wachtel, Arguedas y la edición de Molina de 2010.
+- Es un **documento de trabajo.** Lo marcado «por cotejar» viene de los cuadernos de lectura y no se leyó en su original: Rivera Cusicanqui, Wachtel, Arguedas, la edición de Molina de 2010 y las otras páginas de Canessa. Warisata (Canessa, 2000: 712) y Jesús de Machaca (Choque y Ticona, 1996: 304) ya se cotejaron en las páginas que mandó el autor (O-006, F). El testimonio de Machaca está en aymara, y su traducción pasa por hablantes.
 - Las páginas de Botelho vienen de la guía y del fichero del autor, o de la transcripción de la UMSA: se cotejan con el impreso.
 - Los **facsímiles** son de obras de dominio público. Los textos con derechos, como Churata, Rivière o Branca, se citan sin imagen.
 - **Los renders no son el corto.** Son el esqueleto para los pasteles del autor (D-008).

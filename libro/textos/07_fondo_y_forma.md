@@ -57,7 +57,7 @@ El camino, las piedras, el perro y la campanilla vienen del relato de Ácora que
 | El atado de leña que nadie entra | 5 | Molina, ed. 2010: 95 |
 | La campanilla | 7, 12 | Paredes, 1920: 20 (C-0025); Rivière, 1991: 31, nota 17 |
 | El frasco de grasa | 6 | Fernández Juárez, 2006: 52; Rivière, 1991: 26 |
-| El bonete del cura | 8 | Choque y Ticona, 1996: 304, según los cuadernos (por cotejar) |
+| El bonete del cura | 8 | Choque y Ticona, 1996: 304: el cura se saca el sombrero, *sumiru*, y una prenda pequeña, *jisk'a q'aspa*, que los cuadernos traducen como bonete (por cotejar con hablantes) |
 | La piedra y el tokoro | 2 | Churata, 1928 (C-0019, C-0021) |
 | La mecha de sebo | 3 | Botelho, 1982 [1945]: 31-32, según el fichero |
 | Las antorchas y los cuernos | 8 | Arguedas, *Raza de bronce*, ed. Ayacucho, 2006: 274-278, según los cuadernos (por cotejar) |

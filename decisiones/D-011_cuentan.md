@@ -8,7 +8,7 @@ contraste: potencia poética y coherencia documental
 para: guion/escaleta.fountain
 dudas:
 - 'El relato de Ácora es oral y de hoy: lo contó Quispe a Branca en 2014, sobre una historia de su padre, sin fecha. Llevarlo a 1920 es una decisión del corto, y se declara.'
-- 'Warisata (Canessa, 2000: 712) y Machaca (Choque y Ticona, 1996: 304) siguen por cotejar (O-006). Entran en la escaleta marcados así.'
+- 'Warisata (Canessa, 2000: 712) y Machaca (Choque y Ticona, 1996: 304) siguen por cotejar (O-006). Entran en la escaleta marcados así. *Actualización del 12 de diciembre de 2026: el autor mandó las dos páginas, y las dos se leyeron en la imagen (O-006, F).*'
 - 'Lo que se dice de Werwulf sale del informe que trajo el autor y no está comprobado (O-003, F). Se toman lógicas, no datos.'
 ---
 `2026 · Cortometraje Altiplano · Decisión · D-011`
@@ -92,3 +92,11 @@ La escaleta pasa a la versión 2 con este camino: trece escenas y una voz (`guio
 | lik'i | Grasa: «El término lik´ichiri hace resaltar su carácter como recolector de grasa, lik´i» | Fernández Juárez, 2006: 52 |
 | lakani phaxi | Agosto, «el mes que tiene boca» | Fernández Juárez, 2006: 51 |
 | arumanakaxa janiwa sarañati | «no se camina en las noches», dicho por una madre de Ancasaya | Branca, 2018: 290 |
+
+## H · Actualización, 12 de diciembre de 2026: Warisata y Machaca, cotejados
+
+El autor mandó las dos páginas que faltaban (O-006, F).
+
+- **Warisata** (fila 5 de D) está cotejado. La razón para matar al cura la da el narrador, Eustaquio: solo matándolo se rompe el hechizo. El relato pasa «por la zona de Warisata».
+- **Machaca** (fila 7) está cotejado, pero el testimonio está en aymara. El cura se saca el sombrero y pide perdón y paciencia a sus «wawanaka», sus hijos. La traducción castellana de la escaleta y del guion viene de los cuadernos, y la revisa un hablante.
+- **Queda para el autor:** ¿el cura habla aymara, como en el testimonio?

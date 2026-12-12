@@ -12,7 +12,7 @@ decision: Qué hallazgos de los cuadernos cambian el camino del autor, cuáles a
 refutacion: 'Un hallazgo se retira si su cita no aparece en la fuente. Si el cotejo de la muestra hubiera fallado, ningún hallazgo entraría sin cotejo propio.'
 dudas:
 - 'Los cuadernos se hicieron con los PDF de la carpeta del autor, incluidas copias que el laboratorio no usa (O-005, A). Sus citas son breves y van con su página: valen como notas de lectura. Lo que no se pudo cotejar aquí se marca «por cotejar».'
-- 'Dos hallazgos centrales no se pudieron cotejar: el relato de Warisata (Canessa, 2000: 712) y el cura de Jesús de Machaca en 1921 (Choque y Ticona, 1996: 304). Hay que verlos en un ejemplar antes de citarlos.'
+- 'Dos hallazgos centrales no se pudieron cotejar: el relato de Warisata (Canessa, 2000: 712) y el cura de Jesús de Machaca en 1921 (Choque y Ticona, 1996: 304). Hay que verlos en un ejemplar antes de citarlos. *Actualización del 12 de diciembre de 2026: el autor mandó las dos páginas, y las dos se leyeron en la imagen (F).*'
 - 'Las capturas de páginas que acompañan los cuadernos (el RAR y el anexo del cuaderno 2) son imágenes de libros con derechos. No entran en git.'
 ---
 `2026 · Cortometraje Altiplano · Operación · O-006`
@@ -73,3 +73,45 @@ La duda del final deja de ser abstracta: está entre los dos desenlaces que regi
 ## E · La operación
 
 **Dejar que lo que no se buscaba corrija lo que se buscaba.** La lectura a ciegas trajo el perro con campanilla, la frase dicha al cruzarse y la sonrisa en el camino. La lectura guiada trajo Warisata y Machaca. Las dos sirven, pero solo después del cotejo.
+
+## F · Actualización, 12 de diciembre de 2026: Warisata y Machaca, cotejados
+
+El autor mandó las dos páginas que faltaban, en PDF. Se leyeron en la imagen. Las copias quedan fuera de git, en `fuentes/_cache/autor/`, porque tienen derechos.
+
+### F 1 · Warisata (Canessa, 2000: 712)
+
+Es una copia de JSTOR. El relato es de Eustaquio, de Pocobaya, y Canessa lo cita en inglés. Coincide con el cuaderno, con tres precisiones:
+
+- No pasa en Warisata. Unos hombres del pueblo andaban «around the area of Warisata».
+- Es el cura el que tira un saco: «The priest entered the warehouse but knocked over a sack». El ruido despierta a uno, que despierta a los demás. Persiguen al cura, lo alcanzan y lo matan.
+- La razón es de Eustaquio, no de Canessa: «The kharisiri had to be killed, said Eustaquio, because it is only by killing a kharisiri that his spell can be broken». Después, Canessa propone dos explicaciones suyas («This is perhaps because…»).
+
+En la misma página hay tres cosas que no se buscaban:
+
+- se cree que el ataque del kharisiri no tiene cura;
+- en Pocobaya dicen que duerme a su víctima recitando oraciones o con huesos quemados o molidos;
+- Pastuku se curó con grasa humana comprada en las farmacias de Achacachi, y desde entonces «makes sure to lock his door at night».
+
+**Estado:** cotejado.
+
+### F 2 · Jesús de Machaca (Choque y Ticona, 1996: 304)
+
+La página es del anexo «Yapa 5» y **está en aymara**. Es el testimonio de Wenceslao Guarachi, respuesta 43, a una pregunta de Esteban Ticona sobre la sublevación. Sin ser hablante, se puede leer esto:
+
+- Llegan a la casa del cura, «kura utar».
+- El cura se saca el sombrero y una prenda pequeña de la cabeza: «sumir asarasisaw, uka jisk'a q'aspap asarasisaw». *Sumiru* es sombrero. Los cuadernos traducen la otra prenda como bonete.
+- Pide: «Ukat pirunxapxakita, ukham ast pasinshasipjakima wawanaka». Hay tres palabras que sostienen la traducción de los cuadernos, «Perdónenme, tengan paciencia, hijos»:
+  - *pirun-*, de perdón, y *pasinsha-*, de paciencia, son palabras castellanas dentro del aymara;
+  - *wawanaka* quiere decir hijos.
+- La casa no se quema: «ni kura ut ni phichhaniwapkis ni kunas».
+- Una frase parece decir que casi matan también al cura: «Niyas kuray tur jiwanañ munapxänxa». Queda para un hablante.
+
+Hay dos cosas que no están en esta página: el nombre del cura, Demetrio Encinas, y la fecha, 1921. Vienen de los cuadernos y siguen por cotejar. Además, «perdonar» es la lectura de los cuadernos: lo que dice el testimonio es que la casa no se quemó.
+
+**Estado:** cotejado el episodio. La traducción castellana, por cotejar con hablantes.
+
+### F 3 · Lo que cambia
+
+- La escena 6 del guion anota Warisata: el yatiri no necesita decir que hay que matar al kharisiri, porque la comunidad lo sabe. Es una propuesta.
+- En la escena 8, la súplica ya tiene fuente. La frase castellana va como traducción, con el original al margen.
+- **Una pregunta para el autor.** En el testimonio, el cura habla en aymara con palabras castellanas. ¿El cura del corto habla aymara?

@@ -444,7 +444,7 @@ FUENTES_MAPA = [  # año, etiqueta, cómo se leyó, claves que la nombran en el 
     (1919, "Arguedas", "cuadernos", ["Arguedas"]), (1920, "Paredes", "imagen", ["Paredes"]),
     (1928, "Churata", "imagen", ["Churata"]), (1945, "Botelho", "texto", ["Botelho"]),
     (1951, "Tschopik", "otros", ["Tschopik"]), (1984, "Rivera C.", "cuadernos", ["Rivera"]),
-    (1991, "Rivière", "texto", ["Rivière"]), (1996, "Choque y Ticona", "cuadernos", ["Choque"]),
+    (1991, "Rivière", "texto", ["Rivière"]), (1996, "Choque y Ticona", "imagen", ["Choque"]),
     (1997, "Lynch", "cine", ["Lynch"]), (2000, "Canessa", "cuadernos", ["Canessa"]),
     (2006, "Fernández J.", "texto", ["Fernández Juárez"]), (2018, "Branca", "texto", ["Branca"]),
     (2026, "Eggers", "cine", ["Eggers"]),
