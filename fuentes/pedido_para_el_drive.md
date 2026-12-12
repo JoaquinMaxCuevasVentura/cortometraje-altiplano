@@ -5,7 +5,7 @@ titulo: Libros para el Drive del autor
 fecha: '2026-12-11'
 estado: pedido al autor
 dudas:
-- El título exacto del estudio de Morote Best sobre el ñakaq (Tradición, Cusco, 1951-1952) no se pudo confirmar.
+- 'Morote Best: una bibliografía da «El degollador (Ñakaq)», Tradición (Cusco) 11 (4): 67-91, 1951; otra fuente fecha el manuscrito hacia 1952. Se confirma con el número de la revista.'
 - 'Los datos de Spedding (Mama Huaco, 2011) salen de una sola reseña (Revista Colombiana de Antropología, 2012).'
 ---
 `2026 · Cortometraje Altiplano · Fuentes · Pedido para el Drive`
@@ -51,8 +51,8 @@ Lo que está en archive.org en dominio público ya lo leo desde aquí. Esta list
 | 12 | Juan Ansión (ed.), *Pishtacos: de verdugos a sacaojos* (Lima: Tarea, 1989) | La historia del extractor, del verdugo colonial al presente: las capas de D-009, C |
 | 13 | Mary Weismantel, *Cholas and Pishtacos: Stories of Race and Sex in the Andes* (Chicago, 2001) | El extractor como blanco y forastero: el cura de D-010 |
 | 14 | Anthony Oliver-Smith, «The Pishtaco: Institutionalized Fear in Highland Peru», *Journal of American Folklore* 82 (1969) | El miedo como institución de una comunidad |
-| 15 | Efraín Morote Best, su estudio sobre el ñakaq o degollador (*Tradición*, Cusco, 1951-1952; título exacto por confirmar) | El primer estudio folklórico del extractor |
-| 16 | Cristóbal de Molina, *Relación de las fábulas y ritos de los Incas*, en castellano: un ejemplar legítimo de la edición crítica moderna, o la de Lima de 1916, de dominio público | Citar a Molina en su lengua y no en la traducción de Markham (O-004) |
+| 15 | Efraín Morote Best, «El degollador (Ñakaq)», *Tradición* (Cusco), 1951 | El primer estudio folklórico del extractor |
+| 16 | Cristóbal de Molina, *Relación de las fábulas y ritos de los Incas*, en castellano: la edición crítica de Paloma Jiménez del Campo (Madrid: Iberoamericana / Fráncfort: Vervuert, 2010), en un ejemplar legítimo, o la de Lima de 1916, de dominio público | Citar a Molina en su lengua y no en la traducción de Markham (O-004) |
 
 ## E · 4. 1920, la comunidad y Mohoza
 
