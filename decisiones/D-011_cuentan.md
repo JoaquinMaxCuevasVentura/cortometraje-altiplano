@@ -3,7 +3,7 @@ codigo: D-011
 tipo: decisión
 titulo: «Cuentan». El camino del autor, con el cura de Ácora en el centro
 fecha: '2026-12-12'
-estado: propuesta; el autor pidió juntar los dos caminos de O-006; decide el autor
+estado: adoptada por el autor, con sus respuestas (G)
 contraste: potencia poética y coherencia documental
 para: guion/escaleta.fountain
 dudas:
@@ -58,7 +58,7 @@ Lo cuenta Quispe a Branca el 15 de agosto de 2014; es una historia de su padre (
 | 8 | Amanece. A lo lejos, una figura colgada «al mitad del cerro». Plano general | Branca, 2018: 289 | Ácora |
 | 9 | Alguien despierta y cuenta que soñó con el cura pálido. Un sueño dentro de otro | D-010; Paredes, 1920: 20 | Del autor |
 | 10 | Esa noche, otra vez: «dan dan dan dan dan» | D-010; Branca, 2018: 289 | Del autor |
-| 11 | A la mañana, el cura aparece. La voz: «Cuentan, pero no sé hasta qué punto es verdad…» | D-010; Branca, 2018: 289 | Del autor; el cierre, de Ácora |
+| 11 | A la mañana, en la puerta de la casa cural, solo está el perro. La voz: «Cuentan, pero no sé hasta qué punto es verdad…» | D-011, G; Branca, 2018: 289 | Del autor; el cierre, de Ácora |
 
 **Lo que se declara como nuestro:** llevar el relato de Ácora a 1920 y a la historia de la mujer; la voz que cuenta; juntar Ácora, Warisata y Machaca en un solo pueblo; la harina en el umbral.
 
@@ -72,3 +72,23 @@ Lo cuenta Quispe a Branca el 15 de agosto de 2014; es una historia de su padre (
 ## F · Lo siguiente
 
 La escaleta pasa a la versión 2 con este camino: trece escenas y una voz (`guion/escaleta.fountain`; la versión 1 queda en el historial de git). Antes de citar Warisata y Machaca, hay que cotejarlos. El storyboard de Blender tiene los planos de la versión 1; los nuevos (las piedras, el cerro y la puerta de la casa cural, de noche) se modelan cuando el autor apruebe la versión 2.
+
+## G · Lo que respondió el autor (12 de diciembre de 2026)
+
+| Pregunta de E | Respuesta | Qué cambia |
+|---|---|---|
+| 1. La voz que cuenta | «una mujer, habla en español pero con los vocablos aymara» | La voz es de una mujer. No se dice si es la de la historia. Sus palabras aymaras tienen que tener fuente y pasar por hablantes (D-004, B 1) |
+| 2. El cuerpo en el cerro | «la figura del cerro se ve aunque sea pequeña» | El paso 8 muestra la figura colgada, chica, a media ladera |
+| 3. La súplica | «si entra la suplica» | El cura se quita el bonete y pide paciencia, y no alcanza. Machaca sigue por cotejar |
+| 4. El final | «a la mañana solo aparece el perro» | En el paso 11 no aparece el cura: en su puerta solo está el perro |
+
+**Lo que hace el final nuevo.** La comunidad colgó a un hombre en el cerro, y a la mañana el perro sigue ahí. La duda ya no es si el cura vive, sino qué era. Y si las pisadas en la harina de la mujer son de perro, lo que la atormentaba sigue suelto.
+
+**Vocablos aymaras con fuente,** para la voz (los elige el autor):
+
+| Vocablo | Qué es | Fuente |
+|---|---|---|
+| kharisiri, khari-khari, lik'ichiri | Nombres del ente | Rivière, 1991: 25; Fernández Juárez, 2006: 52 |
+| lik'i | Grasa: «El término lik´ichiri hace resaltar su carácter como recolector de grasa, lik´i» | Fernández Juárez, 2006: 52 |
+| lakani phaxi | Agosto, «el mes que tiene boca» | Fernández Juárez, 2006: 51 |
+| arumanakaxa janiwa sarañati | «no se camina en las noches», dicho por una madre de Ancasaya | Branca, 2018: 290 |

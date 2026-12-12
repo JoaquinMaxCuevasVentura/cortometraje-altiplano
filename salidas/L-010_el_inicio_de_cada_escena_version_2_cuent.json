@@ -1,0 +1,65 @@
+{
+ "codigo": "L-010",
+ "tipo": "lámina",
+ "fecha": "2026-12-12",
+ "para": "D-008",
+ "titulo": "El inicio de cada escena, versión 2 («Cuentan»)",
+ "items": [
+  {
+   "etiqueta": "E01 · Chujlla, amanecer",
+   "url": "storyboard/inicios/E01_valores.png"
+  },
+  {
+   "etiqueta": "E02 · Casa del curandero, día",
+   "url": "storyboard/inicios/E02_valores.png"
+  },
+  {
+   "etiqueta": "E03 · Chujlla, noche: la harina",
+   "url": "storyboard/inicios/E03_valores.png"
+  },
+  {
+   "etiqueta": "E04 · Sementeras, día",
+   "url": "storyboard/inicios/E04_valores.png"
+  },
+  {
+   "etiqueta": "E05 · Casa cural, día: la leña",
+   "url": "storyboard/inicios/E05_valores.png"
+  },
+  {
+   "etiqueta": "E06 · Plaza, tarde: el yatiri",
+   "url": "storyboard/inicios/E06_valores.png"
+  },
+  {
+   "etiqueta": "E07 · Camino entre piedras: el perro",
+   "url": "storyboard/inicios/E07_valores.png"
+  },
+  {
+   "etiqueta": "E08 · Casa cural, noche: la súplica",
+   "url": "storyboard/inicios/E08_valores.png"
+  },
+  {
+   "etiqueta": "E09 · Chujlla, noche: se oye",
+   "url": "storyboard/inicios/E09_valores.png"
+  },
+  {
+   "etiqueta": "E10 · El cerro, amanecer",
+   "url": "storyboard/inicios/E10_valores.png"
+  },
+  {
+   "etiqueta": "E11 · Chujlla: alguien despierta",
+   "url": "storyboard/inicios/E11_valores.png"
+  },
+  {
+   "etiqueta": "E12 · Chujlla, noche: la campanilla",
+   "url": "storyboard/inicios/E12_valores.png"
+  },
+  {
+   "etiqueta": "E13 · Casa cural, mañana: solo el perro",
+   "url": "storyboard/inicios/E13_valores.png"
+  },
+  {
+   "etiqueta": "E13b · Inserto: pisadas en la harina",
+   "url": "storyboard/inicios/E13b_valores.png"
+  }
+ ]
+}

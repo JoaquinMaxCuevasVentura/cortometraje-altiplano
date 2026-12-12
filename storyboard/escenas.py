@@ -5,8 +5,9 @@ Se corre con Blender 4.5 LTS, sin interfaz:
     blender -b -P storyboard/escenas.py -- [--escenas 1,3] [--muestras 48] [--ancho 1600]
                                            [--guardar] [--sin-render]
 
-Arma tres decorados (la chujlla, la casa del curandero y el pueblo), una escena de
-Blender por cada escena de la escaleta (E01 a E10) con su cámara, su luz y sus
+Arma cuatro decorados (la chujlla, la casa del curandero, el pueblo con su casa cural
+y el camino entre piedras), una escena de Blender por cada escena de la versión 2 de
+la escaleta (E01 a E13, más E13b, el inserto de la harina) con su cámara, su luz y sus
 figuras, y deja en storyboard/inicios/:
 
     E01_valores.png   el render en grises, sin líneas
@@ -22,6 +23,7 @@ volumen provisional: está ahí para encuadrar, no para decir cómo era.
 from __future__ import annotations
 
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -305,10 +307,23 @@ def figura(col, nombre, pose, lugar=(0, 0, 0), rot_z=0.0, ropa=None, piel=None):
             cilindro_entre(f"{nombre}_brazo", col, (0.18, 0, 1.3), (0.3, 0.05, 1.95), 0.045, ropa, r)
             cilindro_entre(f"{nombre}_prueba", col, (0.3, 0.05, 1.95), (0.31, 0.05, 2.07), 0.03,
                            material("vidrio", 0.75), r)
-    elif pose == "cura":
+    elif pose in ("cura", "cura_bonete"):
         cono(f"{nombre}_sotana", col, (0, 0, 0), 0.28, 0.17, 1.38, material("sotana", 0.05), r)
         esfera(f"{nombre}_hombros", col, (0, 0, 1.36), 0.2, material("sotana", 0.05), r, escala=(1, 0.7, 0.45))
         esfera(f"{nombre}_cabeza", col, (0, 0, 1.56), 0.11, material("palido", 0.85), r)
+        if pose == "cura_bonete":  # el bonete, todavía puesto: la escena empieza antes de que se lo quite
+            caja(f"{nombre}_bonete", col, (0, 0, 1.7), (0.19, 0.19, 0.1), material("sotana", 0.05), padre=r)
+    elif pose == "perro":  # mira hacia +x; unos 55 cm a la cruz
+        oscuro = material("perro", 0.45)  # el color no lo dice el relato
+        esfera(f"{nombre}_cuerpo", col, (0, 0, 0.42), 0.5, oscuro, r, escala=(0.36, 0.14, 0.15))
+        esfera(f"{nombre}_pecho", col, (0.2, 0, 0.45), 0.5, oscuro, r, escala=(0.16, 0.13, 0.17))
+        esfera(f"{nombre}_cabeza", col, (0.38, 0, 0.6), 0.09, oscuro, r)
+        cilindro_entre(f"{nombre}_hocico", col, (0.42, 0, 0.59), (0.56, 0, 0.56), 0.035, oscuro, r)
+        for s in (-1, 1):
+            cono(f"{nombre}_oreja{s}", col, (0.36, s * 0.05, 0.66), 0.03, 0.005, 0.07, oscuro, r)
+            for x in (0.2, -0.22):
+                cilindro_entre(f"{nombre}_pata{s}{x}", col, (x, s * 0.07, 0.38), (x + 0.02, s * 0.07, 0.0), 0.032, oscuro, r)
+        cilindro_entre(f"{nombre}_cola", col, (-0.33, 0, 0.47), (-0.5, 0, 0.6), 0.025, oscuro, r)
     elif pose in ("sentada", "sentado"):
         cono(f"{nombre}_falda", col, (0, 0, 0), 0.42, 0.2, 0.32, ropa, r)
         cono(f"{nombre}_torso", col, (0, 0, 0.3), 0.24 if pose == "sentado" else 0.22, 0.13, 0.48, ropa, r)
@@ -327,6 +342,91 @@ def figura(col, nombre, pose, lugar=(0, 0, 0), rot_z=0.0, ropa=None, piel=None):
     else:
         raise ValueError(pose)
     return r
+
+
+def material_luz(nombre: str, fuerza: float, color=(1.0, 0.62, 0.3)) -> bpy.types.Material:
+    m = bpy.data.materials.get(nombre) or bpy.data.materials.new(nombre)
+    m.use_nodes = True
+    n = m.node_tree.nodes
+    for nodo in list(n):
+        n.remove(nodo)
+    em = n.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (*color, 1)
+    em.inputs["Strength"].default_value = fuerza
+    m.node_tree.links.new(em.outputs[0], n.new("ShaderNodeOutputMaterial").inputs["Surface"])
+    return m
+
+
+def antorcha(col, nombre, x, y, z):
+    """Una antorcha en la mano: palo, llama y su luz."""
+    cilindro_entre(f"{nombre}_palo", col, (x, y, z + 0.95), (x + 0.05, y, z + 1.85), 0.022, material("madera", 0.28))
+    esfera(f"{nombre}_llama", col, (x + 0.05, y, z + 1.92), 0.07, material_luz("llama", 25))
+    luz(col, f"{nombre}_luz", "POINT", (x + 0.05, y, z + 1.95), 35, color=(1.0, 0.55, 0.25), radio=0.08)
+
+
+def hoguera(col, nombre, x, y):
+    """Una hoguera en el cerro: de lejos, un punto de luz."""
+    z = altura(x, y)
+    esfera(f"{nombre}_fuego", col, (x, y, z + 0.8), 1.0, material_luz("fuego", 40))
+    luz(col, f"{nombre}_luz", "POINT", (x, y, z + 2.5), 6000, color=(1.0, 0.5, 0.2), radio=1.0)
+
+
+def harina(col, nombre="harina", lugar=(0, -1.08, 0.003), medidas=(0.7, 0.32, 0.006), huellas=False):
+    """Harina de quinua en el umbral (Arriaga, 1621: 34; C-0042)."""
+    caja(nombre, col, lugar, medidas, material("harina", 0.92))
+    if huellas:  # pisadas de perro, de la puerta hacia adentro
+        marca = material("huella", 0.42)
+        for k, (dx, dy) in enumerate([(-0.07, -0.12), (0.06, -0.04), (-0.06, 0.04), (0.07, 0.12)]):
+            esfera(f"{nombre}_huella{k}", col, (lugar[0] + dx, lugar[1] + dy, lugar[2] + 0.003), 0.028, marca,
+                   escala=(1.0, 1.25, 0.12))
+            for d in (-1, 0, 1):
+                esfera(f"{nombre}_dedo{k}{d}", col, (lugar[0] + dx + d * 0.022, lugar[1] + dy + 0.035, lugar[2] + 0.003),
+                       0.011, marca, escala=(1, 1, 0.12))
+
+
+def atado_de_lena(col, nombre, x, y, z):
+    """Un atado de leña que nadie entra (Molina, ed. 2010: 95)."""
+    madera = material("lena", 0.3)
+    for k in range(7):
+        dy, dz = (k % 3 - 1) * 0.06, 0.05 + (k // 3) * 0.06
+        cilindro_entre(f"{nombre}_{k}", col, (x - 0.5, y + dy, z + dz), (x + 0.5, y + dy + 0.02, z + dz), 0.035, madera)
+    cilindro_entre(f"{nombre}_atadura", col, (x, y - 0.12, z + 0.11), (x, y + 0.12, z + 0.11), 0.09, material("soga", 0.5))
+
+
+def roca(col, nombre, centro, tam, semilla):
+    bm = bmesh.new()
+    bmesh.ops.create_icosphere(bm, subdivisions=2, radius=1.0)
+    for v in bm.verts:
+        v.co *= 1 + 0.28 * noise.noise(v.co * 1.4 + Vector((semilla * 3.1, semilla, 0)))
+    ob = objeto(nombre, bm, col, material("piedra", 0.35))
+    ob.location = centro
+    ob.scale = tam
+    ob.rotation_euler.z = semilla
+    return ob
+
+
+def colgado(col, x, y):
+    """Lo que se ve a media ladera: un poste y una figura colgada. Forma provisional."""
+    z = altura(x, y)
+    madera = material("madera", 0.28)
+    cilindro_entre("poste", col, (x, y, z), (x, y, z + 3.4), 0.08, madera)
+    cilindro_entre("travesano", col, (x, y, z + 3.3), (x + 0.9, y, z + 3.3), 0.06, madera)
+    cilindro_entre("soga", col, (x + 0.8, y, z + 3.3), (x + 0.8, y, z + 2.86), 0.012, material("soga", 0.5))
+    cono("colgado_sotana", col, (x + 0.8, y, z + 1.25), 0.22, 0.16, 1.35, material("sotana", 0.05))
+    esfera("colgado_cabeza", col, (x + 0.83, y, z + 2.74), 0.11, material("palido", 0.85))
+
+
+def camino_entre_piedras(col):
+    """El camino de noche, con piedras para esconderse (Branca, 2018: 289). Forma provisional."""
+    caja("suelo_camino", col, (0, 40, -0.06), (200, 200, 0.1), material("tierra_lejos", 0.4))
+    caja("camino", col, (-0.3, 30, -0.005), (1.3, 70, 0.01), material("camino", 0.52))
+    for k, (x, y, s) in enumerate([(0.5, -0.8, (0.55, 0.45, 0.5)), (1.5, -1.0, (0.6, 0.5, 0.55)),
+                                   (2.6, 0.6, (0.35, 0.3, 0.3)), (2.4, -0.6, (0.4, 0.4, 0.35)),
+                                   (-1.6, 3.0, (0.5, 0.4, 0.35)), (1.4, 5.5, (0.4, 0.35, 0.3)),
+                                   (-1.9, 8.5, (0.7, 0.5, 0.45)), (1.8, 12.0, (0.5, 0.4, 0.3)),
+                                   (-2.2, 16.0, (0.8, 0.6, 0.5)), (2.5, 20.0, (0.6, 0.5, 0.4))]):
+        roca(col, f"roca_{k}", (x, y, s[2] * 0.4), s, k + 1)
+    esfera("loma_lejana", col, (-30, 260, -40), 90, material("tierra_lejos", 0.4), escala=(3.0, 1.0, 0.75))
 
 
 # ---------------------------------------------------------------- el pueblo
@@ -380,6 +480,10 @@ def pueblo(col):
     terreno(col, "terreno_lejos", 9000, 160, material("tierra_lejos", 0.42), hundir=1.5)
     iglesia(col)
     adobe = material("adobe", 0.62)
+    # La casa cural, junto a la iglesia, con la puerta hacia la plaza. Forma provisional.
+    chujlla(col, "casa_cural", ancho=6, fondo=4, alto=2.6, cumbrera=3.6, grosor=0.5, puerta="sur",
+            puerta_ancho=1.0, puerta_alto=2.0, muro=adobe, lugar=(9.5, 10, altura(9.5, 10) - 0.1),
+            interior=False, cruz=True)
     # Tres chujllas «que rodean al patio» (Botelho, 1982 [1945]: 30, según el fichero).
     grupos = [(-30, -12, 0.3), (32, -8, -0.2), (-20, 26, 0.1), (26, 30, 0.5), (-50, 8, -0.4),
               (52, 16, 0.2), (-64, 74, 0.0), (8, 96, 0.3), (72, 84, -0.3), (-10, 140, 0.2)]
@@ -537,55 +641,59 @@ def armar(op: dict) -> list[bpy.types.Scene]:
     set_pueblo = coleccion("decorado_pueblo")
     pueblo(set_pueblo)
 
+    set_camino = coleccion("decorado_camino")
+    camino_entre_piedras(set_camino)
+
     escenas = []
 
-    def nueva(n, decorados, **kw):
-        sc = escena(f"E{n:02d}", op, **kw)
+    def nueva(codigo, decorados, **kw):
+        sc = escena(codigo, op, **kw)
         for d in decorados:
             sc.collection.children.link(d)
-        propia = coleccion(f"E{n:02d}_camara_luz_figuras")
+        propia = coleccion(f"{codigo}_camara_luz_figuras")
         sc.collection.children.link(propia)
         escenas.append(sc)
         return sc, propia
 
+    # Versión 2 de la escaleta (D-011). Los números son los de la escaleta.
     # E01 · INT. CHUJLLA DE LA MUJER - AMANECER. Despierta con dolor.
-    sc, c = nueva(1, [set_chujlla, exterior], mundo=(0.55, 0.35), exposicion=0.6)
+    sc, c = nueva("E01", [set_chujlla, exterior], mundo=(0.55, 0.35), exposicion=0.6)
     figura(c, "mujer", "acostada", (-0.6, 0.82, 0.12), rot_z=math.pi)
     camara(sc, c, "cam_E01", (1.3, -1.0, 0.55), (-0.6, 0.8, 0.25), lente=22)
     luz(c, "amanecer", "AREA", (0, -3.2, 1.1), 260, mira=(-0.4, 0.6, 0.0), color=(0.8, 0.85, 1.0), tam=1.2)
 
     # E02 · INT. CASA DEL CURANDERO - DÍA. Ella pierde la cuenta del tiempo.
-    sc, c = nueva(2, [set_curandero], mundo=(0.6, 0.6), exposicion=1.6)
+    sc, c = nueva("E02", [set_curandero], mundo=(0.6, 0.6), exposicion=1.6)
     figura(c, "curandero", "sentado", (0.65, 0.25, 0), rot_z=math.pi)
     figura(c, "mujer", "sentada", (-0.65, 0.25, 0))
     camara(sc, c, "cam_E02", (-1.55, -1.25, 0.65), (0.1, 0.35, 0.55), lente=22)
     luz(c, "sol_por_la_puerta", "SUN", (6, 0, 6), 6.0, mira=(0, 0.2, 0), color=(1.0, 0.96, 0.9))
     luz(c, "rebote", "AREA", (2.6, 0, 0.9), 120, mira=(0, 0.2, 0.4), tam=0.8)
 
-    # E03 · INT. CHUJLLA DE LA MUJER - NOCHE. Llaman a la puerta.
-    sc, c = nueva(3, [set_chujlla, exterior], mundo=(0.0, 0.0), exposicion=1.2)
+    # E03 · INT. CHUJLLA DE LA MUJER - NOCHE. La harina en el umbral; llaman a la puerta.
+    sc, c = nueva("E03", [set_chujlla, exterior], mundo=(0.0, 0.0), exposicion=1.2)
     puerta_cerrada(c)
+    harina(c)
     figura(c, "mujer", "sentada_en_cama", (-0.4, 0.82, 0.12))
     camara(sc, c, "cam_E03", (-1.4, 1.2, 1.05), (0.0, -1.3, 0.7), lente=24)
     luz(c, "mecha_de_sebo", "POINT", (-1.45, -0.35, 1.22), 6, color=(1.0, 0.7, 0.4), radio=0.02)
     luz(c, "brasas", "POINT", (0, -0.1, 0.12), 5, color=(1.0, 0.45, 0.2), radio=0.2)
 
     # E04 · EXT. SEMENTERAS DEL PUEBLO - DÍA. La sequía.
-    sc, c = nueva(4, [set_pueblo], exposicion=0.0)
+    sc, c = nueva("E04", [set_pueblo], exposicion=0.0)
     cielo_altiplano(sc, c, 28, 20, fuerza=0.45)
     camara(sc, c, "cam_E04", (6, -130, altura(6, -130) + 0.7), (0, 0, altura(0, 0) + 28), lente=26)
 
-    # E05 · EXT. IGLESIA DEL PUEBLO - DÍA. El cura recién llegado; la comunidad lo mira.
-    sc, c = nueva(5, [set_pueblo], exposicion=-1.3)
-    cielo_altiplano(sc, c, 58, 160)
-    figura(c, "cura", "cura", (0, 7.2, altura(0, 7.2)), rot_z=0)
-    for k, (x, y) in enumerate([(-3.2, -22), (-1.6, -23.5), (0.4, -22.6), (2.3, -24), (-4.6, -24.8)]):
-        figura(c, f"comunario_{k}", "mujer_de_pie" if k % 2 else "hombre_de_pie", (x, y, altura(x, y)),
-               rot_z=math.radians(180 + (k - 2) * 6))
-    camara(sc, c, "cam_E05", (-3.0, -29.5, altura(-3, -29.5) + 1.55), (0, 7.5, altura(0, 7.5) + 2.2), lente=40)
+    # E05 · EXT. CASA CURAL - DÍA. El cura pasa; alguien dice «¿no será kharisiri?»; la leña afuera.
+    sc, c = nueva("E05", [set_pueblo], exposicion=-0.8)
+    cielo_altiplano(sc, c, 40, 300)
+    figura(c, "cura", "cura", (7.6, 5.4, altura(7.6, 5.4)), rot_z=math.pi)
+    figura(c, "comunario", "hombre_de_pie", (4.4, 1.8, altura(4.4, 1.8)), rot_z=math.radians(40))
+    atado_de_lena(c, "lena", 10.3, 7.25, altura(10.3, 7.25))
+    camara(sc, c, "cam_E05", (2.6, -4.2, altura(2.6, -4.2) + 1.6), (8.4, 6.8, altura(8.4, 6.8) + 1.3), lente=35)
 
-    # E06 · EXT. PLAZA DEL PUEBLO - TARDE. El yatiri da un culpable.
-    sc, c = nueva(6, [set_pueblo], exposicion=0.9)
+    # E06 · EXT. PLAZA DEL PUEBLO - TARDE. El yatiri dice lo que hay que hacer con un kharisiri.
+    sc, c = nueva("E06", [set_pueblo], exposicion=0.9)
     cielo_altiplano(sc, c, 10, 185)
     figura(c, "yatiri", "yatiri", (2, -3, altura(2, -3)), rot_z=math.radians(38))
     for k, grados in enumerate(g for g in range(248, 372, 9) if abs(g - 308) > 9):
@@ -593,35 +701,72 @@ def armar(op: dict) -> list[bpy.types.Scene]:
         x, y = 2 + 6.5 * math.cos(a), -3 + 6.5 * math.sin(a)
         figura(c, f"comunario_{k}", "mujer_de_pie" if k % 3 else "hombre_de_pie", (x, y, altura(x, y)),
                rot_z=math.atan2(-3 - y, 2 - x) + math.pi / 2)
-    figura(c, "cura", "cura", (0, 7.2, altura(0, 7.2)))
     camara(sc, c, "cam_E06", (8.8, -11.7, altura(8.8, -11.7) + 1.9), (1.5, -2, altura(1.5, -2) + 1.4), lente=30)
 
-    # E07 · INT. CHUJLLA DE LA MUJER - NOCHE. El linchamiento se oye.
-    sc, c = nueva(7, [set_chujlla, exterior], mundo=(0.0, 0.0), exposicion=1.6)
+    # E07 · EXT. CAMINO ENTRE PIEDRAS - NOCHE. Dos personas escondidas; viene un perro.
+    sc, c = nueva("E07", [set_camino], mundo=(0.05, 0.35), exposicion=1.6)
+    figura(c, "escondido_1", "acurrucada", (0.75, -0.55, 0), rot_z=math.radians(80))
+    figura(c, "escondido_2", "acurrucada", (1.45, -0.7, 0), rot_z=math.radians(100))
+    figura(c, "perro", "perro", (-0.3, 6.0, 0), rot_z=-math.pi / 2)
+    camara(sc, c, "cam_E07", (1.1, -2.2, 1.15), (-0.3, 6.0, 0.4), lente=40)
+    luz(c, "luna", "SUN", (0, 60, 20), 0.7, mira=(0, 0, 0), color=(0.72, 0.8, 1.0))
+
+    # E08 · EXT. CASA CURAL - NOCHE. La comunidad en la puerta; el cura sale, con el bonete.
+    sc, c = nueva("E08", [set_pueblo], mundo=(0.03, 0.4), exposicion=2.0)
+    figura(c, "cura", "cura_bonete", (9.5, 7.85, altura(9.5, 7.85)), rot_z=-math.pi / 2)
+    luz(c, "vela_adentro", "POINT", (9.5, 9.6, altura(9.5, 9.6) + 1.2), 60, color=(1.0, 0.65, 0.35), radio=0.05)
+    for k, grados in enumerate(range(205, 340, 12)):
+        a = math.radians(grados)
+        x, y = 9.5 + 5.0 * math.cos(a), 7.3 + 5.0 * math.sin(a)
+        figura(c, f"comunario_{k}", "mujer_de_pie" if k % 3 else "hombre_de_pie", (x, y, altura(x, y)),
+               rot_z=math.atan2(7.3 - y, 9.5 - x) + math.pi / 2)
+        if k % 3 == 0:
+            antorcha(c, f"antorcha_{k}", x + 0.25, y, altura(x, y))
+    for k, (x, y) in enumerate([(-70, 230), (45, 270), (120, 210)]):
+        hoguera(c, f"hoguera_{k}", x, y)
+    camara(sc, c, "cam_E08", (9.5, -4.5, altura(9.5, -4.5) + 2.0), (9.5, 8.0, altura(9.5, 8.0) + 2.0), lente=30)
+    luz(c, "luna", "SUN", (-40, -40, 30), 0.12, mira=(0, 0, 0), color=(0.72, 0.8, 1.0))
+
+    # E09 · INT. CHUJLLA DE LA MUJER - NOCHE. El castigo se oye desde aquí.
+    sc, c = nueva("E09", [set_chujlla, exterior], mundo=(0.0, 0.0), exposicion=1.6)
     puerta_cerrada(c)
     figura(c, "mujer", "acurrucada", (-1.15, -0.85, 0), rot_z=math.radians(40))
-    camara(sc, c, "cam_E07", (1.3, 1.0, 1.33), (-1.1, -0.85, 0.3), lente=20)
+    camara(sc, c, "cam_E09", (1.3, 1.0, 1.33), (-1.1, -0.85, 0.3), lente=20)
     luz(c, "brasas", "POINT", (0, -0.1, 0.1), 4, color=(1.0, 0.4, 0.15), radio=0.2)
 
-    # E08 · INT. CHUJLLA - AMANECER. Alguien despierta (la misma cámara que E01).
-    sc, c = nueva(8, [set_chujlla, exterior], mundo=(0.55, 0.35), exposicion=0.6)
+    # E10 · EXT. PUEBLO - AMANECER. A media ladera, la figura colgada: pequeña, pero se ve.
+    sc, c = nueva("E10", [set_pueblo], exposicion=1.0)
+    cielo_altiplano(sc, c, 6, 15)
+    colgado(c, 10, 230)
+    figura(c, "comunaria", "mujer_de_pie", (30, 40, altura(30, 40)), rot_z=math.radians(200))
+    camara(sc, c, "cam_E10", (40, 12, altura(40, 12) + 1.6), (11, 230, altura(11, 230) + 6.0), lente=85)
+
+    # E11 · INT. CHUJLLA - AMANECER. Alguien despierta (la misma cámara que E01).
+    sc, c = nueva("E11", [set_chujlla, exterior], mundo=(0.55, 0.35), exposicion=0.6)
     figura(c, "alguien", "sentada_en_cama", (-0.6, 0.82, 0.12), rot_z=math.pi + math.radians(15))
-    camara(sc, c, "cam_E08", (1.3, -1.0, 0.55), (-0.6, 0.8, 0.25), lente=22)
+    camara(sc, c, "cam_E11", (1.3, -1.0, 0.55), (-0.6, 0.8, 0.25), lente=22)
     luz(c, "amanecer", "AREA", (0, -3.2, 1.1), 260, mira=(-0.4, 0.6, 0.0), color=(0.8, 0.85, 1.0), tam=1.2)
 
-    # E09 · INT. CHUJLLA - NOCHE. La campanilla.
-    sc, c = nueva(9, [set_chujlla, exterior], mundo=(0.0, 0.0), exposicion=2.0)
+    # E12 · INT. CHUJLLA - NOCHE. Otra vez, la campanilla.
+    sc, c = nueva("E12", [set_chujlla, exterior], mundo=(0.0, 0.0), exposicion=2.0)
     puerta_cerrada(c, medidas=(0.6, 0.06, 1.26))  # holgada: la luna entra por las rendijas
-    camara(sc, c, "cam_E09", (-0.25, 0.75, 0.55), (0.0, -1.3, 0.65), lente=32)
+    harina(c)
+    camara(sc, c, "cam_E12", (-0.25, 0.75, 0.55), (0.0, -1.3, 0.65), lente=32)
     luz(c, "luna", "AREA", (0, -2.2, 0.8), 40, mira=(0, 0, 0.6), color=(0.75, 0.8, 1.0), tam=1.0)
 
-    # E10 · EXT. PUEBLO - MAÑANA. Aparece el cura.
-    sc, c = nueva(10, [set_pueblo], exposicion=0.0)
+    # E13 · EXT. CASA CURAL - MAÑANA. Solo aparece el perro (D-011, G).
+    sc, c = nueva("E13", [set_pueblo], exposicion=0.4)
     cielo_altiplano(sc, c, 16, 10)
-    figura(c, "cura", "cura", (0, 7.2, altura(0, 7.2)))
-    camara(sc, c, "cam_E10", (0, -42, altura(0, -42) + 1.6), (0, 8, altura(0, 8) + 3.2), lente=35)
+    figura(c, "perro", "perro", (9.5, 6.9, altura(9.5, 6.9)), rot_z=-math.pi / 2)
+    camara(sc, c, "cam_E13", (9.5, -7.0, altura(9.5, -7.0) + 1.3), (9.5, 7.8, altura(9.5, 7.8) + 1.1), lente=50)
 
-    return [s for s in escenas if op["escenas"] is None or int(s.name[1:]) in op["escenas"]]
+    # E13b · INT. CHUJLLA - MAÑANA. El inserto: pisadas en la harina del umbral.
+    sc, c = nueva("E13b", [set_chujlla, exterior], mundo=(0.55, 0.35), exposicion=0.4)
+    harina(c, huellas=True)
+    camara(sc, c, "cam_E13b", (0.35, -0.35, 0.62), (0.0, -1.08, 0.0), lente=35)
+    luz(c, "manana", "AREA", (0, -3.2, 1.1), 260, mira=(0, -0.6, 0.0), color=(0.95, 0.92, 0.85), tam=1.2)
+
+    return [s for s in escenas if op["escenas"] is None or int(re.match(r"E(\d+)", s.name).group(1)) in op["escenas"]]
 
 
 def main():
