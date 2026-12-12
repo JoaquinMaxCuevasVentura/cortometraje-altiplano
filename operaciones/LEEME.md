@@ -20,3 +20,4 @@ Cada afirmación sobre la referencia lleva su lugar: página, minuto o captura. 
 | O-003 | El *Werwulf* de Eggers (2026): lo anunciado, antes de verlo. Provisional |
 | O-004 | Las fuentes de Eggers, traducidas al altiplano: Molina, Arriaga, Saavedra y Bandelier |
 | O-005 | Lo que la etnografía del kharisiri dice del camino del autor: Rivière, Fernández Juárez y Branca |
+| O-006 | Lo que traen los cuadernos de lectura: Warisata, Ácora, Machaca y dos caminos |

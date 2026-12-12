@@ -76,3 +76,5 @@ Y el camino, ese mismo día, tal como lo escribió:
 4. **P-005** se rehace sobre la escena 1 de la escaleta.
 
 > **Actualización, 12 de diciembre.** O-005 contrasta este camino con la etnografía del kharisiri. El nombre está documentado; el cura como kharisiri y los santos óleos, también. Y hubo un linchamiento parecido en 1983, en Oruro, en medio de una sequía. O-005 propone cinco ajustes a la escaleta.
+
+> **Actualización, 12 de diciembre (2).** Los cuadernos de lectura (O-006) traen dos relatos aymaras de curas castigados como kharisiri (Warisata y Ácora) y un cura perdonado por su comunidad en Jesús de Machaca, en 1921. O-006 propone dos caminos: este, reforzado, o «La puerta del cura».

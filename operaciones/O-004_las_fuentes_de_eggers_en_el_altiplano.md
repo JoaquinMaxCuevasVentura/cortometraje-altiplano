@@ -42,6 +42,8 @@ Las cuatro son de dominio público y están en archive.org.
 
 **Molina pone la creencia en el siglo XVI.** El miedo a que el forastero saque la grasa de los cuerpos está registrado en 1560, trescientos sesenta años antes de Paredes, y nace del contacto con los españoles. El yatiri de D-010 no inventa nada: repite un miedo de siglos. La crisma del cura, la prueba que propone la escaleta, es el «ointment» de 1560 en un frasco de iglesia.
 
+> **Corrección, 12 de diciembre.** La fecha es una enmienda de los editores. El manuscrito de Molina dice «setenta»; Markham y la edición crítica de 2010 la corrigen a 1560, y otros editores leen 1571 (Molina, ed. 2010: 95, nota 242; O-006, A). Hay que decir «hacia 1560 o 1570». En castellano, el pasaje dice que los indios no llevaban «la leña, yerba o otras cosas» a casa de español, «por dezir no los matase allá dentro para les sacar el unto».
+
 **Molina y Saavedra miran desde el otro lado.** Para Molina, la creencia andina es un engaño del Diablo; para Saavedra, la comunidad que mata «se transforma en una fiera». Es la lógica de *Werwulf*, en la que la comunidad no alcanza a ver humano al acusado (O-003, B), pero dicha por los letrados. En la película las dos miradas se cruzan: la comunidad ve un kharisiri en el cura, y la ciudad letrada ve una fiera en la comunidad.
 
 **Mohoza es el antecedente.** En 1899, veintiún años antes de 1920, una comunidad aymara mata en un templo, y hay un cura de por medio. Saavedra lo cuenta con un juicio racista. Lo que pasó hay que leerlo en una fuente que no sea solo la suya (E).
