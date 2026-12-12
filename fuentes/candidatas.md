@@ -105,3 +105,5 @@ El autor pidió libros de archive.org que hicieran, para el altiplano, lo que ha
 - **Entraron cuatro,** leídas en la imagen: Molina, hacia 1575, en la traducción de Markham de 1873 (F-006); Arriaga, 1621 (F-007); Saavedra, 1903 (F-008), y Bandelier, 1910 (F-009). Están en O-004.
 - **Las que esperan,** con su identificador y el motivo, están en O-004, E: Villagómez (1649), el *Confessionario* de 1585, Acosta (1590), dos obras más de Bandelier, Valdizán y Maldonado (1922), Wachtel (1994, en préstamo controlado) y *Raza de bronce* (1919, sin primera edición en archive.org).
 - **No se usan** las copias de la edición crítica moderna de Molina ni las de *Raza de bronce* subidas por particulares: sus derechos no están claros.
+
+**Lo que no se alcanza desde aquí** (derechos, préstamos, papel o sitios que bloquean la búsqueda) se pidió al autor para su Drive privado: `fuentes/pedido_para_el_drive.md`.
