@@ -84,3 +84,21 @@ El autor subió 21 archivos. El detalle está en O-005, A.
 - **No se puede leer:** Condarco Morales es un escaneo sin texto. Haría falta pasarle OCR, o fotografiar solo el capítulo de Mohoza.
 - **No se usan,** porque son copias de Z-Library de obras con derechos, o un préstamo de archive.org descargado: Wachtel, Canessa, Weismantel, Oliver-Smith, Molina (ed. 2010), Rivera Cusicanqui, Larson, *Raza de bronce* (ed. Ayacucho) y Churata. Hay vías legítimas: el préstamo de archive.org leído en su visor, una biblioteca o la compra; el registro gratuito de JSTOR para Oliver-Smith; los repositorios de las universidades de los autores, y una edición de *Raza de bronce* de libre uso no comercial en biblioteca.org.ar.
 - **No llegaron:** Ansión, Morote Best, Choque Canqui y Ticona Alejo, y los escaneos de los trazos del autor.
+
+## I · Qué buscar en cada libro, si los lee el autor (12 de diciembre)
+
+Los capítulos que se nombran están comprobados en el sitio de la editorial o en su catálogo. Lo demás son preguntas: qué buscar y para qué escena. De cada hallazgo hace falta la página y la cita exacta, o una foto de la página.
+
+| Obra | Dónde mirar | Qué buscar | Para qué |
+|---|---|---|---|
+| Wachtel, *Gods and Vampires* (1994) | Ocho capítulos breves, 153 pp.: conviene leerlo entero. Empieza con «Yesterday and Today» y «The Day I Was God»; más adelante, «Parties in the Pampa» | Cómo se acusa de kharisiri dentro de Chipaya; quién acusa y a quién; si el propio etnógrafo, un forastero, cae bajo sospecha; qué le pasa al acusado | El cura recién llegado (escenas 5 y 6) y la comunidad que acusa |
+| Weismantel, *Cholas and Pishtacos* (2001) | Introducción, «Indian and White»; cap. 4, «Deadly Intercourse»; cap. 5, «White Men» | El extractor como hombre blanco o forastero; qué se dice de los curas; la grasa como riqueza que se va | El cura como figura del otro (D-010) |
+| Canessa, «Fear and Loathing on the Kharisiri Trail» (2000) | El artículo entero (*JRAI* 6 (4): 705-720). El repositorio de la Universidad de Essex lo registra | El kharisiri como frontera entre indio y no indio; qué significa la grasa; casos concretos de acusación | La lógica de O-003: la comunidad que no ve humano al acusado |
+| Oliver-Smith, «The Pishtaco» (1969) | El artículo entero, seis páginas (*Journal of American Folklore* 82: 363-368) | Qué conductas produce el miedo (no salir de noche, no recibir forasteros); a quién se teme | Las acciones exactas de la comunidad (D-009, C) |
+| Larson, *Trials of Nation Making* (2004) | Cap. 5, «Bolivia: Dangerous Pacts, Insurgent Indians» (pp. 202-245), y la conclusión | La rebelión de 1899, Mohoza, el juicio de Peñas, el discurso de la «guerra de razas» y lo que dice de Saavedra | Mohoza contado desde fuera de Saavedra (O-004, E) |
+| Rivera Cusicanqui, *Oprimidos pero no vencidos* (1984) | La parte de 1900 a 1930 | Los levantamientos de esos años (Jesús de Machaca, 1921; Chayanta, 1927); la relación entre la comunidad, el cura y las autoridades del pueblo | Cómo era una comunidad del altiplano hacia 1920 |
+| Molina, *Relación de las fábulas y ritos de los Incas*, ed. 2010 | El pasaje del Taki Onqoy, hacia el final, en castellano; y en el estudio de las editoras, lo que dicen de la «grasa humana» | La frase original sobre el ungüento de los cuerpos (1560), para citarla en castellano y no en la traducción de Markham | Escena 6 (O-004, B) |
+| Arguedas, *Raza de bronce* (1919) | Una edición de libre uso (biblioteca.org.ar) o la primera de 1919 | El cura del pueblo: cómo es y cómo trata a los comunarios; los yatiris y sus conjuros contra el granizo o la sequía; el levantamiento final, de noche | El cura, el yatiri y la violencia colectiva en una novela del altiplano de 1919 |
+| Churata, *El pez de oro* (1957) | El pasaje de Thumos y el glosario | Las palabras «khari», «karisiri», «laykha», «yatiri», «Thumos», «cura», «lik'i» | La escena 3 (el perro) y la voz del corto |
+
+Palabras para el índice de cualquiera de ellos: kharisiri, khari-khari, lik'ichiri, pishtaco, ñakaq, grasa, sebo, cura, fraile, campanilla, linchamiento, sequía, granizo, agosto.
