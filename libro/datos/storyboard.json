@@ -1,0 +1,387 @@
+[
+ {
+  "codigo": "E01",
+  "escena": "1",
+  "titulo": "INT. CHUJLLA DE LA MUJER - AMANECER",
+  "plano": "Plano conjunto bajo, desde el rincón",
+  "lente": "22 mm",
+  "altura": "0,55 m",
+  "angulo": "Picado leve hacia el camastro",
+  "movimiento": "Fijo. Al final, un acercamiento muy lento al costado de la mujer",
+  "duracion": "50 s",
+  "luz": "Amanecer frío por la única puerta (fuente de área exterior, 260 W, azulada); el resto en sombra",
+  "sonido": "Viento bajo; un gallo tarde; la respiración de ella",
+  "pastel": "Fundido con el dedo en el cuerpo dormido; veladura con solvente para el cardenal",
+  "transicion": "Corte en papel blanco (reserva) a la escena 2",
+  "fuentes": "Paredes, 1920: 19; Botelho, 1982 [1945]: 29-32",
+  "camara": [
+   1.3,
+   -1.0,
+   0.55
+  ],
+  "mira": [
+   -0.6,
+   0.8,
+   0.25
+  ],
+  "marca": {
+   "tipo": "empuje",
+   "centro": [
+    0.42,
+    0.5
+   ],
+   "escala": 0.72
+  }
+ },
+ {
+  "codigo": "E02",
+  "escena": "2",
+  "titulo": "INT. CASA DEL CURANDERO - DÍA",
+  "plano": "Plano conjunto rasante: ella en primer término, el curandero al fondo, la piedra entre los dos",
+  "lente": "22 mm",
+  "altura": "0,65 m",
+  "angulo": "A la altura de los ojos de quien está sentado",
+  "movimiento": "Fijo. El salto de tiempo se marca con el cambio de la luz",
+  "duracion": "70 s",
+  "luz": "Sol duro por la puerta del este (sol, intensidad 6) y un rebote suave adentro",
+  "sonido": "Un grillo; algo como el llanto de un recién nacido; el tokoro frotado en la piedra",
+  "pastel": "Frotado para la piedra; empaste en las figuras; reserva para el tiempo perdido",
+  "transicion": "Corte: la luz ya está en la pared",
+  "fuentes": "Churata, 1928 (C-0019, C-0021, C-0022)",
+  "camara": [
+   -1.55,
+   -1.25,
+   0.65
+  ],
+  "mira": [
+   0.1,
+   0.35,
+   0.55
+  ]
+ },
+ {
+  "codigo": "E03",
+  "escena": "3",
+  "titulo": "INT. CHUJLLA DE LA MUJER - NOCHE",
+  "plano": "Por encima del hombro de ella, hacia la puerta cerrada; la harina en el umbral",
+  "lente": "24 mm",
+  "altura": "1,05 m",
+  "angulo": "Picado suave",
+  "movimiento": "Fijo; al abrir la puerta, un corte al exterior (3A)",
+  "duracion": "80 s",
+  "luz": "La mecha de sebo en la repisa (puntual cálida, 6 W) y las brasas (5 W)",
+  "sonido": "Dos golpes; el viento en la puerta; un ladrido que no es el de siempre",
+  "pastel": "Esgrafiado para sacar la luz de la mecha de la masa oscura",
+  "transicion": "Corte a negro",
+  "fuentes": "Arriaga, 1621: 34; Bertonio, 1612, II: 357; Bandelier, 1910: 102",
+  "camara": [
+   -1.4,
+   1.2,
+   1.05
+  ],
+  "mira": [
+   0,
+   -1.3,
+   0.7
+  ]
+ },
+ {
+  "codigo": "E04",
+  "escena": "4",
+  "titulo": "EXT. SEMENTERAS DEL PUEBLO - DÍA",
+  "plano": "Plano general casi a ras del suelo agrietado; el pueblo en el horizonte; cielo enorme",
+  "lente": "26 mm",
+  "altura": "0,70 m",
+  "angulo": "Contrapicado leve: horizonte en el tercio inferior",
+  "movimiento": "Fijo, largo. El viento mueve el polvo, no la cámara",
+  "duracion": "40 s",
+  "luz": "Sol de media mañana (elevación 28°), cielo físico a 3.800 m",
+  "sonido": "Viento; puertas que se cierran a lo lejos",
+  "pastel": "Reserva para el cielo; incisión con punzón para las grietas",
+  "transicion": "Corte",
+  "fuentes": "Botelho, 1982 [1945]: 56 y 80",
+  "camara": [
+   6,
+   -130,
+   0.7
+  ],
+  "mira": [
+   0,
+   0,
+   28
+  ]
+ },
+ {
+  "codigo": "E05",
+  "escena": "5",
+  "titulo": "EXT. CASA CURAL - DÍA",
+  "plano": "Un comunario en primer término; el cura pasa frente a su puerta; el atado de leña en el umbral",
+  "lente": "35 mm",
+  "altura": "1,60 m",
+  "angulo": "A la altura de los ojos",
+  "movimiento": "Paneo lento que sigue al cura hasta su puerta",
+  "duracion": "45 s",
+  "luz": "Sol de media mañana de costado (elevación 40°)",
+  "sonido": "Pasos; la frase dicha al pasar; la puerta que se cierra",
+  "pastel": "Empaste para el adobe; la sotana como mancha plana",
+  "transicion": "Corte",
+  "fuentes": "Fernández Juárez, 2006: 54; Molina, ed. 2010: 95; Rivière, 1991: 26",
+  "camara": [
+   2.6,
+   -4.2,
+   1.6
+  ],
+  "mira": [
+   8.4,
+   6.8,
+   1.3
+  ],
+  "marca": {
+   "tipo": "paneo",
+   "desde": 0.38,
+   "hasta": 0.72
+  }
+ },
+ {
+  "codigo": "E06",
+  "escena": "6",
+  "titulo": "EXT. PLAZA DEL PUEBLO - TARDE",
+  "plano": "Detrás de la turba: el yatiri con el brazo en alto, en el hueco del círculo",
+  "lente": "30 mm",
+  "altura": "1,90 m",
+  "angulo": "Picado leve, por encima de las cabezas",
+  "movimiento": "Fijo. Las cabezas giran, no la cámara",
+  "duracion": "60 s",
+  "luz": "Sol bajo de la tarde (elevación 10°), sombras largas",
+  "sonido": "La voz baja del yatiri; el viento; nadie más habla",
+  "pastel": "Empaste para la multitud quieta; esgrafiado para el brillo del frasco",
+  "transicion": "Corte a la noche",
+  "fuentes": "Fernández Juárez, 2006: 52; Rivière, 1991: 26; Paredes, 1920: 19",
+  "camara": [
+   8.8,
+   -11.7,
+   1.9
+  ],
+  "mira": [
+   1.5,
+   -2,
+   1.4
+  ]
+ },
+ {
+  "codigo": "E07",
+  "escena": "7",
+  "titulo": "EXT. CAMINO ENTRE PIEDRAS - NOCHE",
+  "plano": "Desde atrás de las piedras, a la altura de los escondidos: el perro en el camino",
+  "lente": "40 mm",
+  "altura": "1,15 m",
+  "angulo": "Leve picado sobre el camino",
+  "movimiento": "Fijo. Corte en el silencio: el perro ya no está, está el cura",
+  "duracion": "90 s",
+  "luz": "La luna a contraluz (sol azulado, intensidad 0,7, elevación baja)",
+  "sonido": "La campanilla, de rato en rato: dan, dan, dan, dan, dan; respiraciones contenidas",
+  "pastel": "Veladura para la luz de la luna; frotado para las piedras",
+  "transicion": "Corte a negro",
+  "fuentes": "Branca, 2018: 289",
+  "camara": [
+   1.1,
+   -2.2,
+   1.15
+  ],
+  "mira": [
+   -0.3,
+   6,
+   0.4
+  ]
+ },
+ {
+  "codigo": "E08",
+  "escena": "8",
+  "titulo": "EXT. CASA CURAL - NOCHE",
+  "plano": "Detrás de la comunidad, de frente a la puerta: el cura en el umbral, con el bonete; hogueras en los cerros",
+  "lente": "30 mm",
+  "altura": "2,00 m",
+  "angulo": "Frontal, simétrico",
+  "movimiento": "Acercamiento muy lento hacia la puerta durante la súplica",
+  "duracion": "60 s",
+  "luz": "Antorchas (puntuales cálidas, 35 W), una vela adentro que recorta al cura y una luna débil",
+  "sonido": "Cuernos que se responden; las antorchas; la súplica; un paso",
+  "pastel": "Esgrafiado para las llamas sobre fondo negro",
+  "transicion": "Corte a negro",
+  "fuentes": "Choque y Ticona, 1996: 304 (por cotejar); Arguedas, ed. Ayacucho: 274-278 (por cotejar)",
+  "camara": [
+   9.5,
+   -4.5,
+   2.0
+  ],
+  "mira": [
+   9.5,
+   8,
+   2.0
+  ],
+  "marca": {
+   "tipo": "empuje",
+   "centro": [
+    0.5,
+    0.46
+   ],
+   "escala": 0.7
+  }
+ },
+ {
+  "codigo": "E09",
+  "escena": "9",
+  "titulo": "INT. CHUJLLA DE LA MUJER - NOCHE",
+  "plano": "Desde el rincón opuesto: ella acurrucada en la esquina; la puerta cerrada",
+  "lente": "20 mm",
+  "altura": "1,33 m",
+  "angulo": "Picado desde debajo de las vigas",
+  "movimiento": "Fijo",
+  "duracion": "60 s",
+  "luz": "Solo las brasas (puntual, 4 W)",
+  "sonido": "Golpes lejanos; azotes; una voz rota: «Sí... yo soy...»; de pronto, nada; algo respira",
+  "pastel": "Fundido para el cuerpo encogido; reserva para el silencio final",
+  "transicion": "Corte al amanecer",
+  "fuentes": "Branca, 2018: 289; Arguedas, ed. Ayacucho: 282-284 (por cotejar)",
+  "camara": [
+   1.3,
+   1.0,
+   1.33
+  ],
+  "mira": [
+   -1.1,
+   -0.85,
+   0.3
+  ]
+ },
+ {
+  "codigo": "E10",
+  "escena": "10",
+  "titulo": "EXT. PUEBLO - AMANECER",
+  "plano": "Teleobjetivo hacia la ladera: el poste y la figura colgada, pequeños pero visibles",
+  "lente": "85 mm",
+  "altura": "1,60 m",
+  "angulo": "Casi horizontal, hacia la ladera",
+  "movimiento": "Fijo, largo",
+  "duracion": "35 s",
+  "luz": "Sol rasante del amanecer (elevación 6°)",
+  "sonido": "El pueblo que empieza el día: agua, llamas, pasos; nadie habla del cerro",
+  "pastel": "Empaste para el cerro; la figura con una sola marca de incisión",
+  "transicion": "Corte",
+  "fuentes": "Branca, 2018: 289",
+  "camara": [
+   40,
+   12,
+   1.6
+  ],
+  "mira": [
+   11,
+   230,
+   6
+  ]
+ },
+ {
+  "codigo": "E11",
+  "escena": "11",
+  "titulo": "INT. CHUJLLA - AMANECER",
+  "plano": "La misma cámara que E01: alguien sentado en el camastro",
+  "lente": "22 mm",
+  "altura": "0,55 m",
+  "angulo": "Igual que E01",
+  "movimiento": "Fijo. La rima con E01 es la escena",
+  "duracion": "40 s",
+  "luz": "El mismo amanecer de E01",
+  "sonido": "Una respiración agitada; la voz que cuenta el sueño",
+  "pastel": "Igual que E01, pero con el cuerpo de pie: lo que cambia es la pose",
+  "transicion": "Corte a la noche",
+  "fuentes": "Paredes, 1920: 20; Canessa, 2000: 705 (por cotejar)",
+  "camara": [
+   1.3,
+   -1.0,
+   0.55
+  ],
+  "mira": [
+   -0.6,
+   0.8,
+   0.25
+  ]
+ },
+ {
+  "codigo": "E12",
+  "escena": "12",
+  "titulo": "INT. CHUJLLA - NOCHE",
+  "plano": "La puerta cerrada, de frente; la harina en el umbral",
+  "lente": "32 mm",
+  "altura": "0,55 m",
+  "angulo": "A la altura del camastro",
+  "movimiento": "Fijo",
+  "duracion": "30 s",
+  "luz": "La luna, solo por las rendijas de la puerta (fuente de área exterior, 40 W)",
+  "sonido": "La campanilla, lejos; después, más cerca",
+  "pastel": "Esgrafiado para las rendijas de luz",
+  "transicion": "Corte a la mañana",
+  "fuentes": "Paredes, 1920: 20; Rivière, 1991: 31, nota 17",
+  "camara": [
+   -0.25,
+   0.75,
+   0.55
+  ],
+  "mira": [
+   0,
+   -1.3,
+   0.65
+  ]
+ },
+ {
+  "codigo": "E13",
+  "escena": "13",
+  "titulo": "EXT. CASA CURAL - MAÑANA",
+  "plano": "De frente a la puerta, simétrico: solo el perro, en el umbral",
+  "lente": "50 mm",
+  "altura": "1,30 m",
+  "angulo": "Frontal",
+  "movimiento": "Fijo",
+  "duracion": "35 s",
+  "luz": "Sol bajo de la mañana, de costado (elevación 16°)",
+  "sonido": "Viento; nada más",
+  "pastel": "Empaste para el adobe; reserva alrededor del perro",
+  "transicion": "Corte al inserto",
+  "fuentes": "D-011, G; Branca, 2018: 289",
+  "camara": [
+   9.5,
+   -7,
+   1.3
+  ],
+  "mira": [
+   9.5,
+   7.8,
+   1.1
+  ]
+ },
+ {
+  "codigo": "E13b",
+  "escena": "13A",
+  "titulo": "INT. CHUJLLA DE LA MUJER - MAÑANA (inserto)",
+  "plano": "Inserto: la harina del umbral, con pisadas de perro que entran",
+  "lente": "35 mm",
+  "altura": "0,62 m",
+  "angulo": "Picado sobre el suelo",
+  "movimiento": "Fijo",
+  "duracion": "20 s",
+  "luz": "La mañana por la puerta abierta",
+  "sonido": "La voz: «Cuentan. Pero no sé hasta qué punto es verdad...»; después, el viento",
+  "pastel": "Incisión: las pisadas se marcan con el punzón sobre la capa clara",
+  "transicion": "Negro",
+  "fuentes": "Arriaga, 1621: 34; Branca, 2018: 289",
+  "camara": [
+   0.35,
+   -0.35,
+   0.62
+  ],
+  "mira": [
+   0,
+   -1.08,
+   0
+  ]
+ }
+]

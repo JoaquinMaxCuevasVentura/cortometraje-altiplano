@@ -1,0 +1,26 @@
+{
+ "codigo": "C-0047",
+ "tipo": "captura",
+ "fuente": "F-009",
+ "titulo_fuente": "The islands of Titicaca and Koati",
+ "para": "D-008",
+ "n": 666,
+ "hoja": 667,
+ "pagina_impresa": "lámina LXXXII",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "islandsoftiticac00banduoft",
+ "region": "hoja completa",
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/islandsoftiticac00banduoft%2Fislandsoftiticac00banduoft_jp2.zip%2Fislandsoftiticac00banduoft_jp2%2Fislandsoftiticac00banduoft_0667.jp2/full/1600,/0/default.jpg",
+ "url_lector": "https://archive.org/details/islandsoftiticac00banduoft/page/n666/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 41,
+ "pixeles": [
+  1600,
+  2464
+ ],
+ "sha256": "66ea832308d94a6ec521ffdc55eb4e97d838447440e4179c9e58ec3b30801e62",
+ "nota": "Bandelier, 1910, lámina LXXXII: «The village of Copacavana». Fotografía hacia 1895, impresa de costado. Referencia para el pueblo bajo el cerro. El pie se leyó en la hoja anterior (h. 666).",
+ "dudas": [],
+ "fecha": "2026-12-12T21:50:20+00:00",
+ "herramienta": "lab 0.1.0 (commit bc11b04)"
+}

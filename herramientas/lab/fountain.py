@@ -71,7 +71,9 @@ def leer(texto: str) -> tuple[dict, list[dict]]:
             el |= {"tipo": "sinopsis", "texto": " ".join(l.strip().lstrip("=").strip() for l in resto)}
         elif ESCENA.match(primera) or (primera.startswith(".") and not primera.startswith("..")):
             escena += 1
-            el |= {"tipo": "escena", "numero": escena, "texto": primera.lstrip(".").strip()}
+            forzado = re.search(r"\s*#([^#\s]+)#\s*$", primera)  # número de escena forzado: «#3A#»
+            texto = primera[:forzado.start()] if forzado else primera
+            el |= {"tipo": "escena", "numero": forzado.group(1) if forzado else escena, "texto": texto.lstrip(".").strip()}
             if len(resto) > 1:
                 elementos.append(el)
                 el = {"notas": [], "tipo": "accion", "texto": "\n".join(l.strip() for l in resto[1:])}
@@ -117,6 +119,13 @@ def _pieza(el: dict) -> str:
     return f'<div class="{tipo}">{texto}</div>'
 
 
+def _numero(n) -> str:
+    if isinstance(n, int):
+        return f"{n:02d}"
+    m = re.match(r"(\d+)(.*)", str(n))
+    return f"{int(m.group(1)):02d}{m.group(2)}" if m else html.escape(str(n))
+
+
 def a_html(elementos: list[dict]) -> str:
     """Una fila por escena: a la izquierda, su número y todas sus notas; a la derecha,
     el encabezado, la sinopsis y lo que sigue hasta la escena o sección siguiente."""
@@ -145,7 +154,7 @@ def a_html(elementos: list[dict]) -> str:
             continue
         if grupo is None:
             grupo = {"tipo": "escena" if tipo == "escena" else "bloque",
-                     "num": f'<p class="num">{el["numero"]:02d}</p>' if tipo == "escena" else "",
+                     "num": f'<p class="num">{_numero(el["numero"])}</p>' if tipo == "escena" else "",
                      "notas": [], "piezas": []}
         grupo["notas"] += el["notas"]
         grupo["piezas"].append(_pieza(el))

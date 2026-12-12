@@ -1,0 +1,259 @@
+/* Libro del proyecto «Cuentan». 225 × 300 mm: el 1.33:1 del corto, de pie.
+   Tres familias de Google Fonts, con licencia OFL:
+     Inter Tight   rótulos, títulos y cifras (la grotesca suiza de la referencia 1)
+     EB Garamond   el texto y las citas (la serif del catálogo de la referencia 2)
+     Courier Prime el guion y los datos técnicos
+   Papel #F2F1EC, tinta #141414, gris #8C8A84. El amarillo, solo para las dudas. */
+
+@font-face { font-family: "Inter Tight"; src: url("../diseno/tipos/InterTight-Variable.ttf"); font-weight: 100 900; }
+@font-face { font-family: "Inter Tight"; src: url("../diseno/tipos/InterTight-Italic-Variable.ttf"); font-weight: 100 900; font-style: italic; }
+@font-face { font-family: "EB Garamond"; src: url("../diseno/tipos/EBGaramond-Variable.ttf"); font-weight: 400 800; }
+@font-face { font-family: "EB Garamond"; src: url("../diseno/tipos/EBGaramond-Italic-Variable.ttf"); font-weight: 400 800; font-style: italic; }
+@font-face { font-family: "Courier Prime"; src: url("../diseno/tipos/CourierPrime-Regular.ttf"); }
+@font-face { font-family: "Courier Prime"; src: url("../diseno/tipos/CourierPrime-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Courier Prime"; src: url("../diseno/tipos/CourierPrime-Italic.ttf"); font-style: italic; }
+
+:root {
+  --papel: #F2F1EC;
+  --carta: #FAF9F5;
+  --tinta: #141414;
+  --gris: #8C8A84;
+  --tenue: #C9C7C0;
+  --amarillo: #F2E36B;
+  --sans: "Inter Tight", "Liberation Sans", sans-serif;
+  --serif: "EB Garamond", "Liberation Serif", serif;
+  --mono: "Courier Prime", "Liberation Mono", monospace;
+  --izq: 64mm;            /* cuatro de doce columnas: rótulos y notas */
+  --hilo: .35pt solid var(--tinta);
+}
+
+/* ---------- Páginas ---------- */
+
+@page {
+  size: 225mm 300mm;
+  margin: 22mm 18mm 20mm 18mm;
+  background: var(--papel);
+  @top-left { content: "Cuentan"; font: 600 7pt var(--sans); letter-spacing: .02em; vertical-align: bottom; padding-bottom: 4mm; }
+  @top-center { content: "Libro del proyecto"; font: 400 7pt var(--sans); color: var(--gris); vertical-align: bottom; padding-bottom: 4mm; }
+  @top-right { font: 400 7pt var(--sans); vertical-align: bottom; padding-bottom: 4mm; }
+  @bottom-left { content: "Cortometraje Altiplano · 2026"; font: 400 7pt var(--sans); color: var(--gris); vertical-align: top; padding-top: 4mm; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font: 600 7pt var(--sans); vertical-align: top; padding-top: 4mm; }
+}
+@page desnuda { margin: 0; @top-left { content: none; } @top-center { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
+@page inicio { @top-right { content: "Presentación"; } }
+@page guion { @top-right { content: "I · Guion"; } }
+@page storyboard { @top-right { content: "II · Storyboard técnico"; } }
+@page ensayos { @top-right { content: "III · Ensayos"; } }
+@page fondo { @top-right { content: "IV · Fondo y forma"; } }
+@page antologia { @top-right { content: "V · Antología"; } }
+@page dossier { @top-right { content: "VI · Dossier"; } }
+@page biblio { @top-right { content: "Bibliografía"; } }
+
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html, body { margin: 0; padding: 0; background: var(--papel); }
+body { color: var(--tinta); font: 400 10.6pt/1.42 var(--serif); font-variant-numeric: oldstyle-nums; font-kerning: normal; text-rendering: geometricPrecision; }
+em { font-style: italic; }
+strong { font-weight: 600; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+.desnuda { page: desnuda; }
+.inicio { page: inicio; }
+.guion { page: guion; }
+.storyboard { page: storyboard; }
+.ensayos { page: ensayos; }
+.fondo { page: fondo; }
+.antologia { page: antologia; }
+.dossier { page: dossier; }
+.biblio { page: biblio; }
+.salto { break-before: page; }
+.marca-pagina { position: absolute; left: 0; top: 0; font-size: 4pt; color: #888; }
+
+/* Rótulo: la etiqueta pequeña de las referencias 1 y 2 */
+.rotulo { font: 500 7pt/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--tinta); font-variant-numeric: lining-nums tabular-nums; }
+.rotulo.gris, .gris { color: var(--gris); }
+
+/* ---------- Cubierta y contracubierta ---------- */
+
+.cubierta { width: 225mm; height: 300mm; background: var(--tinta); color: var(--papel); position: relative; overflow: hidden; }
+.cubierta img.puerta { position: absolute; left: 0; top: 0; width: 225mm; height: 168.75mm; object-fit: cover; }
+.cubierta .titulo { position: absolute; left: 14mm; top: 166mm; font: 700 92pt/0.86 var(--sans); letter-spacing: -.045em; margin: 0; }
+.cubierta .sub { position: absolute; left: 15mm; top: 205mm; width: 120mm; font: 400 15pt/1.2 var(--sans); letter-spacing: -.01em; }
+.cubierta .rejilla { position: absolute; left: 15mm; right: 15mm; bottom: 14mm; display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 4mm; border-top: .35pt solid var(--papel); padding-top: 2.5mm; }
+.cubierta .rejilla div { font: 400 7pt/1.35 var(--sans); }
+.cubierta .rejilla b { display: block; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin-bottom: .8mm; }
+.cubierta .esquina { position: absolute; top: 12mm; font: 500 7pt var(--sans); letter-spacing: .06em; text-transform: uppercase; }
+
+.contra { width: 225mm; height: 300mm; background: var(--papel); position: relative; }
+.contra img { position: absolute; left: 18mm; top: 30mm; width: 189mm; }
+.contra .texto { position: absolute; left: calc(18mm + var(--izq)); right: 18mm; top: 185mm; font: 400 12.5pt/1.4 var(--serif); }
+.contra .pie { position: absolute; left: 18mm; right: 18mm; bottom: 14mm; display: flex; justify-content: space-between; border-top: var(--hilo); padding-top: 2.5mm; font: 500 7pt var(--sans); letter-spacing: .06em; text-transform: uppercase; }
+
+/* ---------- Portadilla e índice ---------- */
+
+.portadilla { height: 256mm; position: relative; }
+.portadilla h1 { font: 700 54pt/.9 var(--sans); letter-spacing: -.04em; margin: 0; }
+.portadilla .sub { font: 400 15pt/1.2 var(--sans); margin-top: 4mm; width: 120mm; letter-spacing: -.01em; }
+.portadilla .ficha { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: var(--izq) 1fr; row-gap: 2mm; border-top: var(--hilo); padding-top: 3mm; }
+.portadilla .ficha .rotulo { padding-top: .6mm; }
+.portadilla .ficha div:not(.rotulo) { font: 400 9pt/1.4 var(--sans); }
+
+.indice h2 { font: 700 30pt/1 var(--sans); letter-spacing: -.03em; margin: 0 0 12mm; }
+.indice ol { list-style: none; margin: 0; padding: 0; border-top: var(--hilo); }
+.indice li { display: grid; grid-template-columns: 14mm calc(var(--izq) - 14mm) 1fr 14mm; border-bottom: .35pt solid var(--tenue); padding: 2.4mm 0 2.6mm; align-items: baseline; }
+.indice li .n { font: 600 8pt var(--sans); }
+.indice li .t { font: 600 15pt/1.1 var(--sans); letter-spacing: -.02em; }
+.indice li .d { font: 400 9.5pt/1.35 var(--serif); color: #3a3936; }
+.indice li .p { font: 500 8pt var(--sans); text-align: right; font-variant-numeric: tabular-nums lining-nums; }
+.indice li.sub .t { font: 400 10pt/1.2 var(--sans); padding-left: 0; }
+.indice li.sub { padding: 1.4mm 0 1.6mm; }
+
+/* ---------- Aperturas de sección (a sangre, en negro) ---------- */
+
+.apertura { width: 225mm; height: 300mm; background: var(--tinta); color: var(--papel); position: relative; overflow: hidden; }
+.apertura .num { position: absolute; left: 14mm; top: 10mm; font: 700 210pt/.8 var(--sans); letter-spacing: -.06em; }
+.apertura .tit { position: absolute; left: 15mm; top: 128mm; font: 600 40pt/1 var(--sans); letter-spacing: -.035em; width: 190mm; }
+.apertura .que { position: absolute; left: calc(18mm + var(--izq)); width: 110mm; top: 150mm; font: 400 12pt/1.42 var(--serif); }
+.apertura .lista { position: absolute; left: 15mm; right: 15mm; bottom: 14mm; border-top: .35pt solid var(--papel); padding-top: 2.5mm; display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 4mm; row-gap: 1.2mm; font: 400 7pt/1.35 var(--sans); }
+.apertura .lista b { font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.apertura img.fondo { position: absolute; right: 0; top: 0; width: 120mm; opacity: .9; }
+
+/* ---------- Texto corrido: rótulo a la izquierda, texto en ocho columnas ---------- */
+
+.cabeza { display: grid; grid-template-columns: var(--izq) 1fr; border-top: var(--hilo); padding-top: 2.6mm; margin-bottom: 16mm; }
+.cabeza .rotulo { padding-top: 1mm; }
+.cabeza h1 { font: 600 30pt/1.02 var(--sans); letter-spacing: -.03em; margin: 0; }
+.cabeza .bajada { grid-column: 2; font: 400 12.5pt/1.38 var(--serif); margin-top: 5mm; color: #2c2b29; }
+
+.prosa > p, .prosa > ul, .prosa > ol, .prosa > blockquote { margin-left: var(--izq); }
+.prosa p { margin-top: 0; margin-bottom: 0; text-indent: 0; orphans: 3; widows: 3; }
+.prosa p + p { text-indent: 5mm; }
+.prosa h2 { display: grid; grid-template-columns: var(--izq) 1fr; font: 600 11.5pt/1.25 var(--sans); letter-spacing: -.01em; margin: 9mm 0 3mm; break-after: avoid; }
+.prosa h2::before { content: counter(apartado, decimal-leading-zero); counter-increment: apartado; font: 500 7pt var(--sans); letter-spacing: .06em; padding-top: 1.2mm; }
+.prosa { counter-reset: apartado; }
+.prosa ul, .prosa ol { padding-left: 5mm; margin-top: 1.5mm; margin-bottom: 2mm; }
+.prosa li { margin-bottom: 1mm; }
+.prosa blockquote { margin-right: 0; padding-left: 5mm; border-left: var(--hilo); font-size: 10pt; }
+.prosa table { width: 100%; border-collapse: collapse; margin: 5mm 0 6mm; font: 400 8pt/1.35 var(--sans); break-inside: auto; font-variant-numeric: lining-nums; }
+.prosa th { text-align: left; font: 500 6.8pt/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; border-top: var(--hilo); border-bottom: .35pt solid var(--tenue); padding: 1.6mm 3mm 1.6mm 0; }
+.prosa td { vertical-align: top; border-bottom: .35pt solid var(--tenue); padding: 1.6mm 3mm 1.8mm 0; }
+.prosa td:first-child { width: var(--izq); padding-right: 4mm; }
+.prosa tr { break-inside: avoid; }
+.prosa td em { font-style: italic; }
+
+.ensayo + .ensayo, .salto-ensayo { break-before: page; }
+
+/* ---------- El guion ---------- */
+
+.portada-guion { height: 256mm; position: relative; }
+.portada-guion .t { margin-left: var(--izq); padding-top: 50mm; font: 700 34pt/1 var(--mono); letter-spacing: -.02em; }
+.portada-guion .c { margin-left: var(--izq); margin-top: 5mm; font: 400 11pt/1.4 var(--mono); }
+.portada-guion .notas { position: absolute; bottom: 0; left: 0; right: 0; display: grid; grid-template-columns: var(--izq) 1fr; border-top: var(--hilo); padding-top: 3mm; }
+.portada-guion .notas p { grid-column: 2; margin: 0 0 1.6mm; font: 400 8.4pt/1.4 var(--mono); }
+
+.guion-cuerpo .fila { display: grid; grid-template-columns: var(--izq) 1fr; column-gap: 0; margin-top: 4.5mm; }
+.guion-cuerpo .fila.escena { margin-top: 8mm; break-inside: auto; }
+.guion-cuerpo .margen { padding-right: 6mm; font: 400 7pt/1.38 var(--sans); color: #3b3a37; }
+.guion-cuerpo .margen p { margin: 0 0 1.6mm; break-inside: avoid; }
+.guion-cuerpo .margen .num { font: 700 20pt/1 var(--sans); letter-spacing: -.03em; color: var(--tinta); margin-bottom: 3mm; }
+.guion-cuerpo .margen .rol { font: 600 6.2pt var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--tinta); }
+.guion-cuerpo .margen .duda { background: var(--amarillo); padding: .6mm 1.2mm; }
+.guion-cuerpo .texto { font: 400 10pt/1.36 var(--mono); padding-right: 6mm; }
+.guion-cuerpo .texto > div { margin-bottom: 3mm; }
+.guion-cuerpo .texto .escena { font-weight: 700; border-top: var(--hilo); padding-top: 1.6mm; break-after: avoid; }
+.guion-cuerpo .texto > .dialogo { break-inside: avoid; }
+.guion-cuerpo .texto .dialogo .dialogo { margin: 0 18mm 0 16mm; }
+.guion-cuerpo .texto .dialogo .personaje { margin-left: 34mm; break-after: avoid; }
+.guion-cuerpo .texto .dialogo .acotacion { margin-left: 26mm; }
+.guion-cuerpo .texto .transicion { text-align: right; }
+.guion-cuerpo .texto .centrado { text-align: center; }
+.guion-cuerpo .texto .sinopsis { color: var(--gris); font-style: italic; }
+.guion-cuerpo .salto { break-before: page; }
+.guion-cuerpo .fila.seccion { border-top: var(--hilo); padding-top: 2mm; margin-top: 10mm; }
+
+/* ---------- Storyboard ---------- */
+
+.linea-tiempo { display: flex; height: 13mm; border-top: var(--hilo); border-bottom: var(--hilo); margin: 4mm 0 3mm; }
+.linea-tiempo div { border-left: .35pt solid var(--tinta); padding: 1.4mm 1mm; font: 600 6.6pt/1.2 var(--sans); position: relative; overflow: hidden; }
+.linea-tiempo div:first-child { border-left: 0; }
+.linea-tiempo div span { display: block; font-weight: 400; color: var(--gris); }
+.linea-tiempo div.voz { background: var(--tenue); }
+.regla { position: relative; height: 4mm; font: 400 6.6pt var(--sans); color: var(--gris); font-variant-numeric: tabular-nums lining-nums; margin-bottom: 9mm; }
+.regla span { position: absolute; top: 0; transform: translateX(-50%); }
+.regla span:first-child { transform: none; }
+.contactos { display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 3mm; row-gap: 4mm; }
+.contactos figure { margin: 0; }
+.contactos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #ddd; }
+.contactos figcaption { font: 500 6.6pt/1.25 var(--sans); margin-top: 1.2mm; }
+.contactos figcaption span { color: var(--gris); font-weight: 400; display: block; }
+.leyenda { display: grid; grid-template-columns: var(--izq) 1fr; margin-top: 10mm; border-top: var(--hilo); padding-top: 2.6mm; }
+.leyenda p { margin: 0 0 2mm; font: 400 8.4pt/1.42 var(--sans); }
+
+.lamina { break-before: page; height: 256mm; display: grid; grid-template-rows: auto auto 1fr; }
+.lamina .arriba { display: grid; grid-template-columns: var(--izq) 1fr auto; align-items: end; border-top: var(--hilo); padding-top: 2.4mm; margin-bottom: 4mm; }
+.lamina .arriba .cod { font: 700 40pt/.82 var(--sans); letter-spacing: -.045em; }
+.lamina .arriba .enc { font: 700 9.4pt/1.3 var(--mono); padding-right: 4mm; }
+.lamina .arriba .dur { font: 600 20pt/1 var(--sans); letter-spacing: -.02em; text-align: right; font-variant-numeric: lining-nums tabular-nums; }
+.lamina .cuadro { position: relative; width: 189mm; height: 141.75mm; background: #1d1d1d; }
+.lamina .cuadro img { width: 100%; height: 100%; object-fit: cover; }
+.lamina .cuadro svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.lamina .bajo { display: grid; grid-template-columns: 60mm 1fr; column-gap: 4mm; margin-top: 4mm; }
+.lamina .bajo .lineas img { width: 60mm; height: 45mm; object-fit: cover; border: .35pt solid var(--tenue); background: #fff; }
+.lamina .bajo .lineas p { font: 400 6.4pt/1.3 var(--sans); color: var(--gris); margin: 1.2mm 0 3mm; }
+.lamina .esquemas { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3mm; }
+.lamina .esquemas svg { width: 100%; height: auto; }
+.datos { display: grid; grid-template-columns: 24mm 1fr; border-top: var(--hilo); font: 400 7.6pt/1.34 var(--sans); align-content: start; }
+.datos dt, .datos dd { margin: 0; border-bottom: .35pt solid var(--tenue); padding: 1.15mm 0 1.25mm; }
+.datos dt { font: 500 6.2pt/1.5 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--gris); }
+.datos dd.mono { font: 400 7.8pt/1.32 var(--mono); }
+
+/* ---------- Fondo y forma: láminas de Bandelier ---------- */
+
+.placas { break-before: page; }
+.placa { display: grid; grid-template-columns: var(--izq) 1fr; border-top: var(--hilo); padding-top: 2.6mm; margin-bottom: 8mm; break-inside: avoid; }
+.placa img { max-height: 112mm; width: auto; max-width: 100%; }
+.placa .pie { padding-right: 6mm; font: 400 7.6pt/1.4 var(--sans); }
+.placa .pie b { display: block; font: 600 9pt/1.25 var(--sans); margin: 1.4mm 0 1.6mm; }
+.placa .pie i { font-family: var(--serif); font-size: 9.4pt; }
+
+/* ---------- Antología ---------- */
+
+.rama { display: grid; grid-template-columns: var(--izq) 1fr; border-top: var(--hilo); padding-top: 2.6mm; margin: 9mm 0 4mm; break-after: avoid; }
+.rama h2 { font: 600 17pt/1 var(--sans); letter-spacing: -.025em; margin: 0; }
+.entrada { display: grid; grid-template-columns: var(--izq) 1fr; background: var(--carta); padding: 5mm 6mm 5.5mm 0; margin-bottom: 3mm; break-inside: avoid; }
+.entrada .quien { padding: 0 6mm 0 5mm; font: 400 7.6pt/1.4 var(--sans); }
+.entrada .quien b { display: block; font: 600 9pt/1.25 var(--sans); margin-bottom: 1mm; }
+.entrada .quien i { display: block; font: italic 400 9.6pt/1.25 var(--serif); margin-bottom: 1.6mm; }
+.entrada .quien .ref { font-variant-numeric: lining-nums; }
+.entrada .quien .estado { margin-top: 3mm; }
+.entrada blockquote { margin: 0; font: 400 13.2pt/1.36 var(--serif); }
+.entrada .nota { font: 400 8pt/1.45 var(--sans); margin-top: 3mm; color: #34332f; }
+.entrada figure { margin: 4mm 0 0; }
+.entrada figure img { max-height: 70mm; width: auto; max-width: 100%; border: .35pt solid var(--tenue); }
+.entrada figcaption { font: 400 6.4pt/1.3 var(--sans); color: var(--gris); margin-top: 1.2mm; }
+
+/* ---------- Dossier ---------- */
+
+.constelacion svg { width: 189mm; height: auto; display: block; }
+.ficha-doc { display: grid; grid-template-columns: var(--izq) 1fr; border-top: var(--hilo); padding: 2.6mm 0 4mm; break-inside: avoid; }
+.ficha-doc .cod { font: 700 17pt/1 var(--sans); letter-spacing: -.03em; }
+.ficha-doc .meta { font: 400 6.8pt/1.35 var(--sans); color: var(--gris); margin-top: 1.6mm; padding-right: 6mm; }
+.ficha-doc h3 { font: 600 10.5pt/1.25 var(--sans); margin: 0 0 2.4mm; letter-spacing: -.01em; }
+.ficha-doc .preguntas { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 4mm; }
+.ficha-doc .preguntas div { font: 400 7.4pt/1.4 var(--sans); }
+.ficha-doc .preguntas div.dos { grid-column: span 2; }
+.ficha-doc .preguntas .rotulo { display: block; margin-bottom: 1mm; color: var(--gris); }
+.tabla-chica { width: 100%; border-collapse: collapse; font: 400 7pt/1.35 var(--sans); font-variant-numeric: lining-nums; }
+.tabla-chica th { text-align: left; font: 500 6.2pt var(--sans); letter-spacing: .06em; text-transform: uppercase; border-top: var(--hilo); border-bottom: .35pt solid var(--tenue); padding: 1.4mm 3mm 1.4mm 0; }
+.tabla-chica td { vertical-align: top; border-bottom: .35pt solid var(--tenue); padding: 1.3mm 3mm 1.5mm 0; }
+.tabla-chica tr { break-inside: avoid; }
+.tabla-chica td.cod { font-weight: 600; white-space: nowrap; }
+.tabla-chica td.mono { font: 400 6.8pt/1.35 var(--mono); }
+
+/* ---------- Bibliografía y colofón ---------- */
+
+.biblio-cuerpo > p { margin-left: var(--izq); padding-left: 6mm; text-indent: -6mm !important; margin-bottom: 2.2mm; font-size: 10pt; }
+.colofon { break-before: page; height: 256mm; position: relative; }
+.colofon .bloque { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: var(--izq) 1fr; row-gap: 3.4mm; border-top: var(--hilo); padding-top: 3mm; }
+.colofon .bloque div:not(.rotulo) { font: 400 8.2pt/1.45 var(--sans); }
+.colofon h2 { font: 700 30pt/1 var(--sans); letter-spacing: -.03em; margin: 0; }

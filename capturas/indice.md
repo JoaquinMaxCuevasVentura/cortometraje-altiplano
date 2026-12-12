@@ -46,3 +46,7 @@ Generado con `./lab indice`. Cada imagen tiene al lado su ficha .json.
 | [C-0042](C-0042_F-007_h0056.jpg) | F-007 | 56 | 34 | O-004 | Arriaga, 1621: 34. El Pacaricuc, velar toda la noche cantando endechas; cierran  |
 | [C-0043](C-0043_F-008_h0184.jpg) | F-008 | 184 | 171 | O-004 | Saavedra, 1903: 171. «La criminalidad aymara en el proceso Mohoza», abril de 190 |
 | [C-0044](C-0044_F-008_h0188.jpg) | F-008 | 188 | 175 | O-004 | Saavedra, 1903: 175. «se transforma en una fiera temible de faz descompuesta»; « |
+| [C-0045](C-0045_F-009_h0103.jpg) | F-009 | 103 | lámina X | D-008 | Bandelier, 1910, lámina X: «The Indian authorities (Ilacata and Alcalde) of Chal |
+| [C-0046](C-0046_F-009_h0117.jpg) | F-009 | 117 | lámina XII | D-008 | Bandelier, 1910, lámina XII: «Manuel Mamani, one of the leading medicine-men (La |
+| [C-0047](C-0047_F-009_h0667.jpg) | F-009 | 667 | lámina LXXXII | D-008 | Bandelier, 1910, lámina LXXXII: «The village of Copacavana». Fotografía hacia 18 |
+| [C-0048](C-0048_F-009_h0683.jpg) | F-009 | 683 | lámina LXXXIV | D-008 | Bandelier, 1910, lámina LXXXIV: «Church and Sanctuary of Copacavana». Fotografía |

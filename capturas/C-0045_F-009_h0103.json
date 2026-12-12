@@ -1,0 +1,26 @@
+{
+ "codigo": "C-0045",
+ "tipo": "captura",
+ "fuente": "F-009",
+ "titulo_fuente": "The islands of Titicaca and Koati",
+ "para": "D-008",
+ "n": 102,
+ "hoja": 103,
+ "pagina_impresa": "lámina X",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "islandsoftiticac00banduoft",
+ "region": "hoja completa",
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/islandsoftiticac00banduoft%2Fislandsoftiticac00banduoft_jp2.zip%2Fislandsoftiticac00banduoft_jp2%2Fislandsoftiticac00banduoft_0103.jp2/full/1600,/0/default.jpg",
+ "url_lector": "https://archive.org/details/islandsoftiticac00banduoft/page/n102/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 41,
+ "pixeles": [
+  1600,
+  2440
+ ],
+ "sha256": "3072e12e0998433c3ae6612a8034e435b49690b2c6530e925decad8acd1f2bd5",
+ "nota": "Bandelier, 1910, lámina X: «The Indian authorities (Ilacata and Alcalde) of Challa on Titicaca Island». Fotografía hacia 1895: dos autoridades con vara, ante un muro de adobe con techo de paja. Referencia de vestido y de arquitectura para el storyboard. El pie se leyó en la hoja de seda anterior (h. 102).",
+ "dudas": [],
+ "fecha": "2026-12-12T21:50:16+00:00",
+ "herramienta": "lab 0.1.0 (commit bc11b04)"
+}

@@ -1,0 +1,26 @@
+{
+ "codigo": "C-0046",
+ "tipo": "captura",
+ "fuente": "F-009",
+ "titulo_fuente": "The islands of Titicaca and Koati",
+ "para": "D-008",
+ "n": 116,
+ "hoja": 117,
+ "pagina_impresa": "lámina XII",
+ "pagina_estado": "leída en la imagen",
+ "identificador": "islandsoftiticac00banduoft",
+ "region": "hoja completa",
+ "url_recorte": "https://iiif.archive.org/image/iiif/3/islandsoftiticac00banduoft%2Fislandsoftiticac00banduoft_jp2.zip%2Fislandsoftiticac00banduoft_jp2%2Fislandsoftiticac00banduoft_0117.jp2/full/1600,/0/default.jpg",
+ "url_lector": "https://archive.org/details/islandsoftiticac00banduoft/page/n116/mode/1up",
+ "pagina_automatica": null,
+ "confianza_paginas_ia": 41,
+ "pixeles": [
+  1600,
+  2440
+ ],
+ "sha256": "67262e93409cbcea32d633e918125bf5858e4c8bdf43640e1ab07ad2bc001694",
+ "nota": "Bandelier, 1910, lámina XII: «Manuel Mamani, one of the leading medicine-men (Lay'ka) on Titicaca Island». Fotografía hacia 1895, ante un muro de adobe. Referencia para el curandero y el yatiri. El pie se leyó en la hoja de seda anterior (h. 116).",
+ "dudas": [],
+ "fecha": "2026-12-12T21:50:19+00:00",
+ "herramienta": "lab 0.1.0 (commit bc11b04)"
+}
