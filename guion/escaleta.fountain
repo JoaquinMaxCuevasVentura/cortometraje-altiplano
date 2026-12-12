@@ -1,11 +1,23 @@
 Title: Sin título
-Credit: Escaleta, versión 1
-Source: El camino del autor (decisiones/D-010)
-Draft date: 2026-12-09
+Credit: Escaleta, versión 2
+Source: «Cuentan» (decisiones/D-011), sobre el camino del autor (D-010)
+Draft date: 2026-12-12
 Notes:
 	Julio de 1920. Un pueblo del altiplano en la sequía.
 	Formato 1.33:1. Pastel al óleo.
-	Al margen, la fuente de cada escena. «Del autor» es lo que escribió el autor. «Propuesta» es de Claude, y la decide el autor. «Duda» espera respuesta.
+	Al margen, la fuente de cada escena. «Del autor» es lo que escribió el autor. «Propuesta» es de Claude, y la decide el autor. «Duda» espera respuesta. «Por cotejar» marca lo que aún no se leyó en su fuente.
+	La versión 1 está en el historial de git.
+
+# 0 · La voz
+
+Negro. Viento sobre el pajonal.
+
+VOZ (V.O.)
+Cuentan...
+
+[[Branca, 2018: 289: el relato de Ácora cierra con «Cuentan, pero no sé hasta qué punto es verdad…».]]
+[[Propuesta: que la película sea un relato contado (D-011, D, paso 0).]]
+[[Duda: ¿quién es la voz, y en qué lengua? (D-011, E 1)]]
 
 # 1 · La mujer
 
@@ -16,8 +28,7 @@ INT. CHUJLLA DE LA MUJER - AMANECER
 Luz gris por la puerta. Ella se toca el costado. No sabe qué pasó.
 
 [[Del autor: «Una mujer despierta con dolor».]]
-[[Paredes, 1920: 19 (C-0023, C-0024): la incisión en el lado derecho del vientre y «un ligero cardenal». La víctima despierta sin saber qué pasó, y un dolor «le anuncia que algo ha ocurrido».]]
-[[Propuesta: julio, porque el kharisiri anda en julio y agosto (Paredes, 1920: 19).]]
+[[Paredes, 1920: 19 (C-0023, C-0024): la incisión en el lado derecho del vientre y «un ligero cardenal». Un dolor «le anuncia que algo ha ocurrido».]]
 
 INT. CASA DEL CURANDERO - DÍA
 
@@ -26,99 +37,127 @@ INT. CASA DEL CURANDERO - DÍA
 Él cierra los ojos y escucha. Se oye algo, y él dice qué ser es. Frota el tokoro en una piedra. Corte: la luz es otra.
 
 [[Del autor: «el cura dero le hace perder el tiempo otra vez». Se lee «curandero» (D-010, duda 1).]]
-[[Churata, 1928, «El Kamili» (P-004; C-0015 a C-0022): «Pasa una hora? No lo sé». Con los ojos cerrados se oye algo, y el curandero dice qué ser es. El yatiri frota el tokoro en una piedra.]]
-[[Propuesta: el «otra vez» se cuenta con el montaje, con el mismo corte en papel blanco que separa la noche de la escena 1 (D-006).]]
-[[Duda: ¿el curandero y el yatiri de la escena 6 son la misma persona? En Churata son dos (D-010, E 2).]]
+[[Churata, 1928, «El Kamili» (P-004; C-0015 a C-0022): «Pasa una hora? No lo sé».]]
+[[Duda: ¿el curandero y el yatiri de la escena 6 son la misma persona? (D-010, E 2)]]
 
 INT. CHUJLLA DE LA MUJER - NOCHE
 
-= Llaman a la puerta. Ella abre: no hay nadie. Algo la atormenta, y no se ve.
+= Esparce harina junto a la puerta. Llaman. Abre: no hay nadie. El perro ladra distinto.
 
-Dos golpes. Afuera, el viento y la pampa vacía. El perro ladra distinto. Ella cierra. Lo que la atormenta ya está adentro.
+Antes de dormir, ella esparce harina de quinua en el umbral. Dos golpes. Afuera, el viento y la pampa vacía. El perro ladra, y no es su ladrido de siempre. Ella cierra. Lo que la atormenta ya está adentro.
 
 [[Del autor: «Llaman a la puerta, pero no hay nadie, algo la atormenta».]]
-[[Bertonio, 1612, II: 357 (C-0004): «Hazer ruydo la puerta quando tocan o llaman». La pregunta de Codex, P01: ¿quién llama?]]
-[[Paredes, 1920: 21 (C-0027): la víctima no lo vio; el kharisiri «se hizo invisible».]]
-[[Propuesta: el perro, como Thumos, cuyo ladrido «no es el mismo si en casa hay persona ajena a ella» (Churata, El pez de oro, p. 255 de la edición digital; D-004, B 4).]]
-[[D-009, C: lo que la atormenta no se muestra.]]
+[[Propuesta: la harina. Arriaga, 1621: 34 (C-0042): «Esparcen en algunas partes harina de Maiz, o de Quinua por la casa, para ver como ellos dizen si buelve el difunto, por las pisadas».]]
+[[Bandelier, 1910: 102 (C-0041): el ladrido del perro en la noche oscura es mal agüero, y alguien cree ver «a dark figure near our door».]]
 
-# 2 · La sequía
+# 2 · La sequía y el cura
 
 EXT. SEMENTERAS DEL PUEBLO - DÍA
 
-= La sequía golpea al pueblo.
+= La sequía golpea al pueblo. Las puertas se cierran.
 
 Plano general. La tierra partida hasta el horizonte. En el pueblo, una puerta se cierra, y otra.
 
 [[Del autor: «la sequía golpea al pueblo».]]
-[[Botelho, 1982 [1945]: 56, según el fichero del autor: las sementeras «se agrietan como paredes envejecidas».]]
-[[Propuesta: las puertas que se cierran. En Botelho, a los que huyen de la sequía los reciben «dándoles con las puertas» (p. 80, según el fichero).]]
-[[El plano general es el del wéstern (D-009, B).]]
+[[Botelho, 1982 [1945]: 56 y 80, según el fichero y la transcripción de la UMSA: las sementeras «se agrietan como paredes envejecidas»; a los que huyen los reciben «dándoles con las puertas».]]
 
-EXT. IGLESIA DEL PUEBLO - DÍA
+EXT. CASA CURAL - DÍA
 
-= El cura recién llegado, en la puerta de la iglesia. La comunidad lo mira.
-
-Desde lejos, la gente del pueblo. Él no la ve mirar.
+= El cura recién llegado pasa. Alguien dice en voz alta: «¿no será kharisiri?». Él finge no oír. En su umbral, un atado de leña que nadie entra.
 
 [[Del autor: «el cura recién llegado».]]
-[[Paredes, 1920: 19-20 (C-0023 a C-0025): la creencia ya explica al kharisiri como un fraile. Un cura recién llegado es lo que la creencia enseña a temer.]]
-[[Propuesta: no mostrar su llegada por el camino. Era de «El forastero de julio», que el autor descartó (D-009, D).]]
-
-# 3 · La culpa
+[[Propuesta: la frase dicha al pasar. Fernández Juárez, 2006: 54: «¿no será kharisiri?», dicho en voz alta como resguardo al cruzarse con alguien.]]
+[[Propuesta: la leña. Molina, ed. 2010: 95: no llevaban «la leña, yerba o otras cosas» a casa de español, «por dezir no los matase allá dentro para les sacar el unto».]]
+[[Rivière, 1991: 26: el kharisiri es casi siempre «un cura o un monje».]]
 
 EXT. PLAZA DEL PUEBLO - TARDE
 
-= El yatiri le da a la comunidad un culpable: el cura. Muestra una prueba.
+= El yatiri le dice a la comunidad lo que hay que hacer con un kharisiri. Muestra una prueba.
 
-La comunidad, reunida. El yatiri habla. Levanta algo que viene de la iglesia. Las miradas van hacia el cura.
+La comunidad, reunida. El yatiri habla. Levanta algo que viene de la casa cural. Las miradas van hacia allá.
 
-[[Del autor: «La comunidad manipulada por el yaturi culpa al cura recién llegado de las desgracias del pueblo». Se lee «yatiri» (D-010, duda 1).]]
-[[La inversión es del autor. En Botelho, 1982 [1945]: 67 (según el fichero; «Cosecha de piedras», §6), el acusado es el yatiri Basilio Quispe: de su ropa caen «dos muñequitos de lana» atravesados por una espina.]]
-[[Propuesta: la prueba es el frasco de los santos óleos. El kharisiri saca la grasa «para confeccionar la crisma de los bautismos» (Paredes, 1920: 19). La comunidad ve en la crisma lo que la creencia le enseñó a ver.]]
-[[Duda: el riesgo de que el yatiri sea solo un villano (D-010, E 5).]]
+[[Del autor: «La comunidad manipulada por el yaturi culpa al cura recién llegado de las desgracias del pueblo».]]
+[[Propuesta: el yatiri no miente; dice lo que la creencia manda: matar al kharisiri rompe el hechizo. Canessa, 2000: 712, relato de Warisata (por cotejar).]]
+[[Propuesta: la prueba, los santos óleos. Fernández Juárez, 2006: 52; Rivière, 1991: 26; Canessa, 2000: 710-711 (por cotejar).]]
+
+# 3 · El cerro
+
+EXT. CAMINO ENTRE PIEDRAS - NOCHE
+
+= Dos personas le salen al camino al cura. Ven venir un perro. Se esconden entre las piedras. Suena una campanilla.
+
+Luna. El camino. Dos sombras se adelantan y se agachan entre las piedras. Por el camino viene un perro. Se detiene. Suena una campanilla: dan, dan, dan, dan, dan. No se ve quién la toca. Cuando vuelven a mirar, en el camino está el cura.
+
+[[Branca, 2018: 289: el cura viene «convertido en forma de un perro, como un ilusionista para las personas, ¿no?»; «la campanilla te hace dormir»; «dan dan dan dan dan».]]
+[[D-009, C: el cambio de perro a hombre no se muestra.]]
+[[Propuesta: que sea de noche. El relato no lo dice.]]
+
+EXT. CASA CURAL - NOCHE
+
+= La comunidad, en la puerta del cura. Él sale, se quita el bonete y pide paciencia. No alcanza.
+
+Antorchas. En los cerros, hogueras; los cuernos se responden. El cura abre. Se quita el bonete.
+
+CURA
+Perdónenme, tengan paciencia, hijos.
+
+[[Por cotejar: Jesús de Machaca, 1921, el cura Demetrio Encinas (Choque y Ticona, 1996: 304, según el cuaderno 2). Allí la comunidad perdona; aquí, no.]]
+[[Arguedas, Raza de bronce, ed. Ayacucho: 274-278, según los cuadernos: hogueras en los cerros y cuernos que se responden antes del levantamiento.]]
+[[Duda: ¿entra esta súplica, que es de una comunidad que perdonó? (D-011, E 3)]]
 
 INT. CHUJLLA DE LA MUJER - NOCHE
 
-= Linchan al cura. No se ve: se oye, desde aquí. Lo que atormenta a la mujer sigue con ella.
+= Desde aquí se oye el castigo: azotes, una voz que confiesa, y de pronto nada. Lo que atormenta a la mujer sigue con ella.
 
-Ella, sola, en lo oscuro. A lo lejos, la turba: golpes, gritos, y algo peor. Adentro, lo que la atormenta no se ha ido.
+Ella, sola, en lo oscuro. A lo lejos, golpes y gritos; una voz que dice algo, a fuerza. Después, silencio. Adentro, lo que la atormenta no se ha ido.
 
 [[Del autor: «linchan al cura como en altiplano de Raúl Botelho, no se ve pero se escuchan las atrocidades que seguro le hicieron».]]
-[[Botelho, 1982 [1945]: 68-69, según el fichero. En «Cosecha de piedras», §6, el autor no dibuja el linchamiento: «un pastel de ese cuerpo sería otra efigie».]]
-[[Del autor: «sin embargo el ente que atormenta a la mujer es el Kari Kari».]]
-[[Propuesta: oír el linchamiento desde la chujlla, con el ente todavía allí. El pueblo castiga a uno; el ente es otro.]]
-[[Duda: el nombre «Kari Kari» no tiene fuente comprobada (D-010, duda 2).]]
+[[Branca, 2018: 289: lo azotan «hasta que reconoció que "sí yo soy, he sido [el kharisiri]"».]]
+[[Arguedas, ed. Ayacucho: 282-284, según el cuaderno 2: desde el cerro solo se oyen aullidos y gritos, hasta que «De pronto cesaron los ruidos».]]
+[[Del autor: «sin embargo el ente que atormenta a la mujer es el Kari Kari». Rivière, 1991: 25: «khari-khari» (O-005).]]
 
-# 4 · El despertar
+EXT. PUEBLO - AMANECER
+
+= Desde el pueblo, a lo lejos: una figura colgada a mitad del cerro.
+
+Plano general. El cerro ocupa el cuadro. A media ladera, algo cuelga, pequeño. Nadie mira hacia allá.
+
+[[Branca, 2018: 289: «lo colgaron allí en un cerro y lo dejaron colgado, dice, al mitad del cerro».]]
+[[El plano general es el del wéstern (D-009, B).]]
+[[Duda: ¿se ve la figura, o solo el cerro? (D-011, E 2)]]
+
+# 4 · Otra vez
 
 INT. CHUJLLA - AMANECER
 
 = Alguien despierta. Cuenta que soñó con el cura pálido. Lo de antes fue una pesadilla, o eso parece.
 
 [[Del autor: «Alguien despierta cuenta que solo con el cura pálido de esa pesadilla, osea un sueño dentro de otro». Se lee «soñó» (D-010, duda 1).]]
-[[Paredes, 1920: 20 (C-0025): el Kharisiri antiguo, con un «rostro pálido como la muerte y sombrío como la noche».]]
-[[Lynch: el sueño contado de día, en Mulholland Dr. (O-002, A 1; de memoria).]]
-[[Duda: ¿quién despierta, la mujer u otra persona? ¿A quién se lo cuenta? (D-010, E 3)]]
+[[Paredes, 1920: 20 (C-0025): el «rostro pálido como la muerte y sombrío como la noche».]]
+[[Propuesta: en el sueño, el cura sonríe. Canessa, 2000: 705, según el cuaderno 1: el kharisiri «will meet me on the path, perhaps in the gorge, and smile at me».]]
 
 INT. CHUJLLA - NOCHE
 
-= Esa noche, la campanilla.
+= Esa noche, otra vez, la campanilla.
 
-En lo oscuro, una campanilla, de rato en rato.
+En lo oscuro: dan, dan, dan, dan, dan.
 
-[[Del autor: «esa noche sueña la campanilla».]]
-[[Paredes, 1920: 20 (C-0025): el Kharisiri antiguo llevaba «una campanilla, cuyo lúgubre sonido se escuchaba de rato en rato».]]
-[[Duda: ¿suena o sueña? Si suena, se oye; si sueña, es otro sueño (D-010, duda 1).]]
+[[Del autor: «esa noche sueña la campanilla». Duda: ¿suena o sueña? (D-010, duda 1)]]
+[[Branca, 2018: 289; Paredes, 1920: 20 (C-0025): la campanilla, «cuyo lúgubre sonido se escuchaba de rato en rato».]]
+[[Rivière, 1991: 31, nota 17: también es la campanilla del cura que lleva la extrema unción a un moribundo (O-005).]]
 
 EXT. PUEBLO - MAÑANA
 
-= A la mañana aparece el cura. Queda la duda: si todo ocurrió en su cabeza o si lo torturaron.
+= El cura aparece en la puerta de la casa cural. En la harina del umbral de la mujer hay huellas.
 
-El cura, en la puerta de la iglesia. Nadie dice nada.
+El cura, en su puerta. Nadie dice nada. En la chujlla, la mujer mira el umbral: en la harina hay pisadas, y no se sabe si son de perro o de hombre.
+
+VOZ (V.O.)
+Cuentan, pero no sé hasta qué punto es verdad...
 
 [[Del autor: «a la mañana aparece el cura y la duda de saber si ocurrió todo en su cabeza o si lo torturaron».]]
-[[D-009, C: lo que la gente cree y hace se muestra exacto; lo que el ente es no se explica nunca. Como las tres explicaciones de Paredes (1920: 20), ninguna alcanza.]]
-[[Duda: ¿cómo aparece el cura: intacto, herido o solo de lejos? ¿Y el cardenal de la mujer, sigue? (D-010, E 4)]]
+[[Branca, 2018: 289: «Cuentan, pero no sé hasta qué punto es verdad…».]]
+[[Propuesta: las pisadas en la harina (Arriaga, 1621: 34), de perro o de hombre: la huella que llega después (O-002).]]
+[[Duda: ¿aparece el cura, o el perro? (D-011, E 4)]]
 
 > FIN <
