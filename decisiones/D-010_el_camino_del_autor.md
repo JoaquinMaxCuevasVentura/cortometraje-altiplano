@@ -8,7 +8,7 @@ contraste: coherencia documental y potencia poética
 para: guion/escaleta.fountain
 dudas:
 - 'Cuatro lecturas del texto del autor, por confirmar: «cura dero» como curandero; «yaturi» como yatiri; «solo» como soñó; y «sueña la campanilla»: ¿suena, y se oye, o sueña, y la campanilla es parte de otro sueño?'
-- 'El nombre «Kari Kari» para el ente no tiene todavía fuente comprobada (fuentes/candidatas.md, G). En Bertonio, «Kari kari» es «Acostumbrado a mentir» (1612, II: 47; C-0039): una pista, no una etimología.'
+- 'El nombre «Kari Kari» para el ente no tiene todavía fuente comprobada (fuentes/candidatas.md, G). En Bertonio, «Kari kari» es «Acostumbrado a mentir» (1612, II: 47; C-0039): una pista, no una etimología. Resuelta el 12 de diciembre de 2026: «khari-khari» y «kharikhari» son nombres aymaras del kharisiri (Rivière, 1991: 25; Fernández Juárez, 2006: 52), y Forbes lo registra como «Caricari» en 1870, según Branca (2018: 282). Ver O-005.'
 - 'Rivière (1991), Branca (2018) y Canessa (2000) tratan al kharisiri como figura del otro, según sus títulos. No se han leído, y tocan de lleno a un cura recién llegado al que la comunidad acusa.'
 - Lo de Botelho sale del fichero del autor y de «Cosecha de piedras», §6, cotejados con la transcripción y no con el libro impreso.
 ---
@@ -74,3 +74,5 @@ Y el camino, ese mismo día, tal como lo escribió:
 2. **El inicio de cada escena en Blender,** a pedido del autor: el primer plano de cada escena, modelado en gris, en 1.33:1, para que el autor lo dibuje encima con su estilo y sus materiales (D-008, actualización).
 3. **Antes del guion:** leer a Rivière, Branca y Canessa en una prueba nueva, y buscar fuentes de 1920 sobre la parroquia rural: el hábito del cura, la crismera, la iglesia. Es la literalidad de Eggers.
 4. **P-005** se rehace sobre la escena 1 de la escaleta.
+
+> **Actualización, 12 de diciembre.** O-005 contrasta este camino con la etnografía del kharisiri. El nombre está documentado; el cura como kharisiri y los santos óleos, también. Y hubo un linchamiento parecido en 1983, en Oruro, en medio de una sequía. O-005 propone cinco ajustes a la escaleta.

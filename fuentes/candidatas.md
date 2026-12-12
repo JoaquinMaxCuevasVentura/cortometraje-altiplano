@@ -107,3 +107,5 @@ El autor pidió libros de archive.org que hicieran, para el altiplano, lo que ha
 - **No se usan** las copias de la edición crítica moderna de Molina ni las de *Raza de bronce* subidas por particulares: sus derechos no están claros.
 
 **Lo que no se alcanza desde aquí** (derechos, préstamos, papel o sitios que bloquean la búsqueda) se pidió al autor para su Drive privado: `fuentes/pedido_para_el_drive.md`.
+
+**Leídos el 12 de diciembre,** en el Drive del autor: Rivière (1991), Fernández Juárez (2006) y Branca (2018), de la sección H. Lo que dicen está en O-005.

@@ -74,3 +74,13 @@ Lo que está en archive.org en dominio público ya lo leo desde aquí. Esta list
 ## G · Cuando estén
 
 Dime el nombre de la carpeta. Los leo con el conector de Google Drive, por orden de prioridad, y cada uno entra al laboratorio como fuente local (`./lab fuente nueva local:`) cuando una prueba o una operación lo pida.
+
+## H · Lo que llegó (12 de diciembre de 2026)
+
+El autor subió 21 archivos. El detalle está en O-005, A.
+
+- **Se usan:** Rivière (1991), Fernández Juárez (2006) y Branca (2018), los tres en acceso abierto; Barahona Calderón (2018) y un artículo de Conde Ventura (2020) sobre el ñakaq, también abiertos; y la transcripción de *Altiplano* de la Biblioteca Virtual de la UMSA.
+- **Son reseñas, no los libros:** Spedding, Millones, *El banquete aymara* y Duviols.
+- **No se puede leer:** Condarco Morales es un escaneo sin texto. Haría falta pasarle OCR, o fotografiar solo el capítulo de Mohoza.
+- **No se usan,** porque son copias de Z-Library de obras con derechos, o un préstamo de archive.org descargado: Wachtel, Canessa, Weismantel, Oliver-Smith, Molina (ed. 2010), Rivera Cusicanqui, Larson, *Raza de bronce* (ed. Ayacucho) y Churata. Hay vías legítimas: el préstamo de archive.org leído en su visor, una biblioteca o la compra; el registro gratuito de JSTOR para Oliver-Smith; los repositorios de las universidades de los autores, y una edición de *Raza de bronce* de libre uso no comercial en biblioteca.org.ar.
+- **No llegaron:** Ansión, Morote Best, Choque Canqui y Ticona Alejo, y los escaneos de los trazos del autor.
