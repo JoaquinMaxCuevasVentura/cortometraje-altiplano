@@ -91,3 +91,51 @@ Todo eso se documenta antes del guion, con fuentes de 1920 (D-010, F 3), o lo de
 - **No imita el pastel.** La textura la ponen los pasteles del autor (D-008, C).
 - **No dice cómo era 1920.** Dice dónde está cada cosa y de dónde viene la luz.
 - **No muestra al ente.** La regla de D-009, C vale también aquí.
+
+## El animatic (12 de diciembre de 2026)
+
+El autor pidió el corto entero con el modelado básico de Blender, los movimientos de cámara y lo que dice el libro técnico. Eso es un **animatic**: los cuadros del storyboard, cada uno con su duración, sus movimientos, sus transiciones, los diálogos y un sonido provisional. No es el corto: no hay pastel, los maniquíes no actúan y las voces no están grabadas.
+
+| Archivo | Qué es |
+|---|---|
+| `animatic.py` | Renderiza en Blender las tres tomas que se mueven y cuatro cuadros que faltaban. Usa los decorados de `escenas.py` sin cambiarlos |
+| `montaje.json` | La hoja de montaje. Por toma, en segundos: los cuadros, las acciones del guion, los diálogos, los rótulos de sonido, los efectos y la transición |
+| `montaje.py` | Arma el video: compone los cuadros a 24 por segundo, sintetiza el sonido y codifica con ffmpeg |
+| `animatic/` | Los cuadros renderizados y el video. **Fuera de git:** pesan y se rehacen |
+
+**Lo que se mueve**, según las láminas del libro técnico:
+
+- **E01:** un acercamiento muy lento al costado de la mujer, en los últimos 20 segundos. El cuadro termina en el 72 % del inicial.
+- **E05:** el cura cruza la plaza hasta su puerta y la cámara lo sigue con un paneo.
+- **E08:** el cura sale al umbral y se quita el bonete. La cámara se acerca durante la súplica, y al final alguien da un paso.
+
+**Los cuadros nuevos**, que pide el guion y no estaban en el storyboard:
+
+- **E02b:** la luz ya está en la pared, porque pasó el tiempo.
+- **E03a:** afuera de la puerta, no hay nadie.
+- **E05b:** la leña en el umbral, cuando el cura ya entró.
+- **E07b:** el cura, donde estaba el perro.
+
+**En pantalla:**
+- arriba, la toma, la escena, la lente, la altura, la inclinación, el movimiento, la duración y el tiempo, contado desde que empieza el corto, sin el título (el `.srt` cuenta desde el comienzo del video);
+- debajo, en Courier, lo que hace cada personaje, porque los maniquíes no se mueven;
+- abajo, los diálogos subtitulados. El cura de la escena 8 habla en aymara, con la frase del testimonio de Machaca y su traducción (D-011, I).
+
+**El sonido** es un esbozo hecho con ruido filtrado y osciladores. Lleva:
+- viento, de afuera y de adentro;
+- la campanilla, los golpes en la puerta y los portazos;
+- el tokoro en la piedra;
+- las brasas y las antorchas, y los cuernos de los cerros;
+- golpes y azotes lejanos, y respiraciones.
+
+Lo que no se sintetiza (el gallo, el perro, el llanto, los gritos) va entre corchetes, como rótulo.
+
+**Cómo se rehace**, con Blender 4.5, ffmpeg y numpy:
+
+```bash
+for t in E02b E03a E05b E07b; do blender -b -P storyboard/animatic.py -- --toma $t --muestras 32 --ancho 1600; done
+for t in E01 E05 E08; do blender -b -P storyboard/animatic.py -- --toma $t --muestras 8 --ancho 960; done
+python3 storyboard/montaje.py
+```
+
+Las tomas que se mueven se renderizan a 8 cuadros por segundo (E08, a 4), con 8 muestras y 960 × 720 píxeles, para que las tres entren en algo más de una hora con cuatro núcleos (75 minutos en esta máquina). `montaje.py` funde cada cuadro con el siguiente para llegar a 24. Para cambiar un tiempo, un diálogo o un sonido se edita `montaje.json` y se vuelve a correr `montaje.py`, que tarda unos minutos.

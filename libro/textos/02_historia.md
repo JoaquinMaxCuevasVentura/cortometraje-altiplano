@@ -14,7 +14,7 @@ Saavedra llegó a gobernar Bolivia desde 1921. Según Rivera Cusicanqui, su gobi
 
 ## Jesús de Machaca, 1921
 
-El levantamiento de Jesús de Machaca, un año después del de la película, empezó, según Rivera Cusicanqui, por «el encarcelamiento y muerte de un comunario en las celdas del corregimiento» (2010: 106, según los cuadernos; por cotejar). Un testigo, Wenceslao Guarachi, se lo contó en aymara a Esteban Ticona. Los comunarios llegaron a la casa del cura, y el cura se sacó el sombrero y les pidió: «Ukat pirunxapxakita, ukham ast pasinshasipjakima wawanaka». Los cuadernos de lectura lo traducen «Perdónenme, tengan paciencia, hijos». No le quemaron la casa (Choque y Ticona, 1996: 304; la traducción, por cotejar con hablantes). El corto toma esa súplica y le da otro final.
+El levantamiento de Jesús de Machaca, un año después del de la película, empezó, según Rivera Cusicanqui, por «el encarcelamiento y muerte de un comunario en las celdas del corregimiento» (2010: 106, según los cuadernos; por cotejar). Un testigo, Wenceslao Guarachi, se lo contó en aymara a Esteban Ticona. Los comunarios llegaron a la casa del cura, y el cura se sacó el sombrero y les pidió: «Ukat pirunxapxakita, ukham ast pasinshasipjakima wawanaka». Los cuadernos de lectura lo traducen «Perdónenme, tengan paciencia, hijos». No le quemaron la casa (Choque y Ticona, 1996: 304; la traducción, por cotejar con hablantes). El corto toma esa súplica, en aymara y sin cambios, y le da otro final (D-011, I).
 
 ## La comunidad y la hacienda
 

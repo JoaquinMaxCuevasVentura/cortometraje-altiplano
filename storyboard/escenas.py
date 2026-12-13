@@ -788,4 +788,5 @@ def main():
         print(f"Render {sc.name}")
 
 
-main()
+if __name__ == "__main__":  # animatic.py importa los decorados sin renderizar
+    main()

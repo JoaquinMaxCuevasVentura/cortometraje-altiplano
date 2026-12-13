@@ -100,3 +100,11 @@ El autor mandó las dos páginas que faltaban (O-006, F).
 - **Warisata** (fila 5 de D) está cotejado. La razón para matar al cura la da el narrador, Eustaquio: solo matándolo se rompe el hechizo. El relato pasa «por la zona de Warisata».
 - **Machaca** (fila 7) está cotejado, pero el testimonio está en aymara. El cura se saca el sombrero y pide perdón y paciencia a sus «wawanaka», sus hijos. La traducción castellana de la escaleta y del guion viene de los cuadernos, y la revisa un hablante.
 - **Queda para el autor:** ¿el cura habla aymara, como en el testimonio?
+
+## I · Lo que respondió el autor (12 de diciembre de 2026, 2)
+
+A la pregunta de H, el autor respondió: «si el cura habla en aymara pero con palabras castellanas, sería coherente».
+
+- **En la escena 8,** el cura dice la frase del testimonio de Machaca tal como está escrita: «Ukat pirunxapxakita, ukham ast pasinshasipjakima wawanaka» (Choque y Ticona, 1996: 304). Lleva un subtítulo con la traducción de los cuadernos: «Perdónenme. Tengan paciencia, hijos».
+- **En la escena 9,** la confesión, «Sí... yo soy...», sigue en castellano, como la cuenta el narrador de Ácora. Si debe ir en aymara, la frase la da un hablante: el laboratorio no inventa aymara.
+- **Pendiente:** un hablante revisa la pronunciación y la traducción antes de grabar.
