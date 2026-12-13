@@ -139,3 +139,25 @@ python3 storyboard/montaje.py
 ```
 
 Las tomas que se mueven se renderizan a 8 cuadros por segundo (E08, a 4), con 8 muestras y 960 × 720 píxeles, para que las tres entren en algo más de una hora con cuatro núcleos (75 minutos en esta máquina). `montaje.py` funde cada cuadro con el siguiente para llegar a 24. Para cambiar un tiempo, un diálogo o un sonido se edita `montaje.json` y se vuelve a correr `montaje.py`, que tarda unos minutos.
+
+## Los cuadros de entre medio y los prompts para el pastel (13 de diciembre de 2026)
+
+El autor pidió prompts en inglés para que GPT pase cada imagen del storyboard a pastel al óleo, con sus pasteles como referencia de estilo. Después pidió también las imágenes «de entre medio», donde cambian las poses o las formas.
+
+| Archivo | Qué es |
+|---|---|
+| `intermedios.py` | Renderiza los cuadros de entre medio con los decorados de `escenas.py` y los movimientos de `animatic.py`. Solo agrega lo que pide el guion: la manta apartada, el brazo que frota la piedra, la puerta abierta, la mecha que se inclina |
+| `intermedios/` | Catorce cuadros, en valores y en líneas, como los inicios. Diez son nuevos; cuatro son los cuadros fijos del animatic (E02b, E03a, E05b, E07b) |
+| `prompts_pastel.md` | Treinta prompts, uno por imagen y en el orden del corto: los catorce inicios, los catorce intermedios y dos variantes (E04 y E06) que usan la imagen del inicio |
+
+**El nombre de un intermedio dice cuándo pasa:** `E02_t27` es la toma E02 en el segundo 27, el mismo segundo de `montaje.json`.
+
+**Lo que GPT genere es exploración** (D-006, B). El pastel es del autor (D-008, C).
+
+Se rehacen con:
+
+```bash
+blender -b -P storyboard/intermedios.py -- --muestras 32 --ancho 1600
+```
+
+Con `--cuadros E03_t11,E08_t24` se rehacen solo esos. Los catorce tardan una media hora con cuatro núcleos.

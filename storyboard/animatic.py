@@ -247,4 +247,5 @@ def main():
     print(f"Toma {toma}: {sc.frame_end} cuadros")
 
 
-main()
+if __name__ == "__main__":  # intermedios.py importa los movimientos sin renderizar
+    main()
