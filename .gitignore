@@ -15,3 +15,6 @@ libro/salida/
 
 # Cuadros y video del animatic: pesan y se rehacen con storyboard/animatic.py y montaje.py
 storyboard/animatic/
+
+# Las manchas del storyboard: se rehacen con storyboard/manchas.py
+storyboard/manchas/

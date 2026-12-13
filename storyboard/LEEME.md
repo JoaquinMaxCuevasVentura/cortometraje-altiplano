@@ -154,6 +154,8 @@ El autor pidió prompts en inglés para que GPT pase cada imagen del storyboard 
 
 **Lo que GPT genere es exploración** (D-006, B). El pastel es del autor (D-008, C).
 
+**Versión 2.** En la primera prueba del autor, GPT copiaba los conos y las esferas de los maniquíes. Los prompts ahora usan el render solo como boceto, y describen personas y materiales reales. `manchas.py` desenfoca los grises para que GPT tome el encuadre y la luz, pero no la geometría: `python3 storyboard/manchas.py` escribe `storyboard/manchas/`, fuera de git.
+
 Se rehacen con:
 
 ```bash

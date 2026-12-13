@@ -49,3 +49,17 @@ El autor mandó cuatro de sus pasteles al óleo «para que veas características
 
 - El autor genera las imágenes y elige cuáles sirven como guía.
 - Si quiere, los intermedios entran también en el animatic: es editar `montaje.json` y volver a correr `montaje.py`.
+
+## F · El autor probó los prompts: versión 2 (13 de diciembre de 2026, 2)
+
+El autor generó E01, E01_t34 y E02 con GPT y dijo que el resultado «prácticamente copia las siluetas tal cual de las animatics, y no añade más detalle que el del modelado básico y plano». En E02, los dos personajes salieron como conos con una esfera encima.
+
+**Por qué pasó.** La versión 1 pedía conservar «la silueta de cada forma». Además pedía figuras sin cara, con ropa sin detalle. GPT siguió la instrucción: tomó los maniquíes como el tema y no como marcadores.
+
+**Lo que cambió:**
+- **El render pasa a ser un boceto de composición.** El prompt conserva la cámara, la lente, el lugar y el tamaño de cada cosa y la luz. Dice que los conos, las esferas y las cajas son marcadores, y pide pintar personas y cosas reales, con peso, anatomía, textura y desgaste.
+- **Cada prompt describe con detalle lo que hay en el cuadro.** El documento separa lo que tiene fuente (los muros, la paja, el brasero, el camastro, la harina, la sotana, el bonete) de lo que es hipótesis para explorar (la ropa de lana, las trenzas, el sombrero de fieltro, la puerta de tablas). La ropa sigue por documentar (D-010, F 3). O-006 da las pistas: las fotografías de 1899 y de 1910 y la silueta de los sombreros.
+- **`storyboard/manchas.py` hace una entrada nueva, la mancha.** Es el render desenfocado: 14 píxeles de radio en 1600. Guarda las masas y la luz y borra la geometría. Con un radio mayor se pierden el perro y el cura.
+- **El estilo se lee de nuevo.** En los pasteles del autor, la cara se borra pero el cuerpo es real: la figura del teléfono tiene manos, brazos y ropa con peso. La versión 1 lo había leído como «figuras sin rasgos».
+
+No se pudo probar aquí: el laboratorio no tiene GPT. Lo prueba el autor.
