@@ -1,10 +1,10 @@
 {
- "nota": "Hoja de montaje del animatic. Tiempos en segundos desde el inicio de cada toma. Las duraciones de E01 a E13b son las de libro/datos/storyboard.json; la voz inicial, 30 s. imagen: inicios:EXX (storyboard/inicios), cuadro:EXXx (animatic/cuadros, fijo) o mov:EXX (animatic/cuadros, animación con fps, desde y hasta). acciones: el guion, en pocas palabras, porque los maniquíes no actúan. subs: diálogo y voz. sdh: rótulos de los sonidos que no se sintetizan. sonidos: los efectos que montaje.py sintetiza. ambiente: viento_ext, viento_int, noche_ext, noche_int o nada.",
+ "nota": "Hoja de montaje del animatic. Tiempos en segundos desde el inicio de cada toma. Las duraciones de E01 a E13b son las de libro/datos/storyboard.json; la voz inicial, 30 s. imagen: inicios:EXX (storyboard/inicios), cuadro:EXXx (animatic/cuadros, fijo) o mov:EXX (animatic/cuadros, animación con fps, desde y hasta). acciones: el guion, en pocas palabras, porque los maniquíes no actúan. subs: diálogo y voz. sdh: rótulos de los sonidos que no se sintetizan. sonidos: marcas de la maqueta anterior. La copia usa sonido/foley.py y sonido/voces_guion.json. TITULO y FIN conservan el reloj sobre negro. Los créditos de sonido/cartelas.json van después. ambiente: viento_ext, viento_int, noche_ext, noche_int o nada.",
  "fps": 24,
  "ancho": 1440,
  "alto": 1080,
  "tomas": [
-  {"codigo": "TITULO", "duracion": 7, "imagen": [{"t": 0, "fuente": "titulo"}], "ambiente": "viento_ext", "nivel": 0.5},
+  {"codigo": "TITULO", "duracion": 7, "imagen": [{"t": 0, "fuente": "negro"}], "ambiente": "viento_ext", "nivel": 0.5},
   {"codigo": "VOZ", "escena": "", "titulo": "NEGRO", "duracion": 30, "imagen": [{"t": 0, "fuente": "negro"}], "ambiente": "viento_ext",
    "sdh": [{"t": 3, "d": 4, "texto": "Lejos, un perro."}],
    "subs": [{"t": 9, "d": 4, "quien": "VOZ DE MUJER", "texto": "Cuentan..."},
@@ -124,7 +124,7 @@
    "acciones": [{"t": 1, "d": 6, "texto": "En la harina del umbral, pisadas. Pisadas de perro, que entran."}],
    "subs": [{"t": 9, "d": 7, "quien": "VOZ DE MUJER", "texto": "Cuentan. Pero no sé hasta qué punto es verdad..."}],
    "transicion": {"tipo": "negro", "dur": 2}},
-  {"codigo": "FIN", "duracion": 12, "imagen": [{"t": 0, "fuente": "fin"}], "ambiente": "viento_ext", "nivel": 0.8,
+  {"codigo": "FIN", "duracion": 12, "imagen": [{"t": 0, "fuente": "negro"}], "ambiente": "viento_ext", "nivel": 0.8,
    "sdh": [{"t": 1, "d": 3, "texto": "Viento sobre el pajonal. Lejos, una campanilla, o el viento."}],
    "sonidos": [{"t": 2, "tipo": "campanilla", "lejos": true, "golpes": 3}]}
  ]

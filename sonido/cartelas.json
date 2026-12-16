@@ -1,0 +1,51 @@
+{
+  "titulo": "Lakani phaxi (La boca de agosto)",
+  "duracion_s": 118,
+  "fundido_s": 1,
+  "halacion": 1,
+  "grano_35mm": 3,
+  "cartelas": [
+    {
+      "id": "autor", "in_s": 3, "out_s": 18,
+      "linea": "Una cosa hecha por",
+      "nombre": "JOAQUIN MAX CUEVAS VENTURA"
+    },
+    {
+      "id": "voces", "in_s": 20, "out_s": 40,
+      "rotulo": "Voces",
+      "filas": [
+        ["La mujer", "[POR GRABAR]"],
+        ["El curandero", "[POR GRABAR]"],
+        ["El cura", "[POR GRABAR]"],
+        ["El yatiri", "[POR GRABAR]"],
+        ["Comunario", "[POR GRABAR]"]
+      ]
+    },
+    {
+      "id": "sonido", "in_s": 42, "out_s": 62,
+      "filas": [
+        ["Diseño de sonido", "JOAQUIN MAX CUEVAS VENTURA"],
+        ["Foley", "SÍNTESIS HÍBRIDA"],
+        ["Composiciones base", "STABLE AUDIO"],
+        ["Mezcla EBU R128", "4 STEMS MODULARES"]
+      ]
+    },
+    {
+      "id": "lecturas", "in_s": 64, "out_s": 98,
+      "frase": "SIEMPRE LO MISMO, PERO NUNCA IGUAL",
+      "firma": "Godofredo Iommi",
+      "lineas": [
+        "Cristóbal de Molina (c. 1575) · Ludovico Bertonio (1612) · Pablo José de Arriaga (1621) · Bautista Saavedra (1903) · Adolph F. Bandelier",
+        "(1910) · Alcides Arguedas (1919) · Manuel Rigoberto Paredes (1920) · Gamaliel Churata (1928) · Raúl Botelho Gosálvez (1945) · Gilles",
+        "Rivière (1991) · Roberto Choque y Esteban Ticona (1996) · Andrew Canessa (2000) · Gerardo Fernández Juárez (2006) · Domenico",
+        "Branca (2018)"
+      ]
+    },
+    {
+      "id": "pais", "in_s": 100, "out_s": 115,
+      "linea": "HECHO EN BOLIVIA",
+      "fecha": "XII · MMXXVI",
+      "pie": "TODOS LOS DERECHOS RESERVADOS"
+    }
+  ]
+}

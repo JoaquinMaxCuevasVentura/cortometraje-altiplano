@@ -1,0 +1,21 @@
+{
+  "lufs": {
+    "I": -23.0,
+    "LRA": 17.0,
+    "Peak": -4.3
+  },
+  "cuadros_audio": 42336000,
+  "error_maximo_unidades_pcm": [
+    1,
+    2
+  ],
+  "reemplazo": "Una definitiva estéreo a 22,05 kHz reemplaza solo E02_curandero. Se rechaza un exceso de una muestra.",
+  "sha256": {
+    "STEM_MUSICA.wav": "3cda6153b0a10fa922a48992584f06021869a18c59ede4205fc56fefe967e878",
+    "STEM_FOLEY.wav": "a1c8d5799c593060934ec69e70e88cd65eceba780cc150447ea3015dda41272f",
+    "STEM_VOCES_PROVISIONALES.wav": "0e6a767fbb183b79a80165fbac5f16837687bff357d2d7ec7bc913e12a51c66c",
+    "STEM_VOCES_FINALES.wav": "ff60f190b5da54a006a3c190cdfd353f1ef8fff09ddcce0b05ff9b393d94f4ac",
+    "STEM_M_AND_E.wav": "cc53c3173c63a5cdfc14fc7863daeeae437dbecf875e83dd99f7504050938dbd",
+    "MASTER_PROVISIONAL.wav": "fb30c429154d0acbce0e82d625bc79acb671e78a551e615f5606240ee2f0db7d"
+  }
+}

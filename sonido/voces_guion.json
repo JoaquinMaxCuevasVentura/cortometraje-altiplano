@@ -1,0 +1,590 @@
+[
+  {
+    "id": "V00_mujer_01",
+    "escena": "VOZ",
+    "personaje": "VOZ DE MUJER",
+    "texto": "Cuentan...",
+    "entrada_local_s": 9,
+    "in_s": 16,
+    "out_s": 20,
+    "max_s": 4,
+    "distancia": "junto al oído",
+    "eq": {
+      "pasa_altos_hz": 82,
+      "pasa_bajos_hz": 12800,
+      "presencia_2300_db": 0.6
+    },
+    "reverb": {
+      "rt60_s": 0.24,
+      "envio": 0.022
+    },
+    "pan": 0,
+    "objetivo_dbfs": -25,
+    "modelo": "es_AR-daniela-high",
+    "ritmo": 1.49
+  },
+  {
+    "id": "V00_mujer_02",
+    "escena": "VOZ",
+    "personaje": "VOZ DE MUJER",
+    "texto": "Era julio. Ya se sentía la boca de agosto,",
+    "entrada_local_s": 16,
+    "in_s": 23,
+    "out_s": 28.5,
+    "max_s": 5.5,
+    "distancia": "junto al oído",
+    "eq": {
+      "pasa_altos_hz": 82,
+      "pasa_bajos_hz": 12800,
+      "presencia_2300_db": 0.6
+    },
+    "reverb": {
+      "rt60_s": 0.24,
+      "envio": 0.022
+    },
+    "pan": 0,
+    "objetivo_dbfs": -25,
+    "modelo": "es_AR-daniela-high",
+    "ritmo": 1.49
+  },
+  {
+    "id": "V00_mujer_03",
+    "escena": "VOZ",
+    "personaje": "VOZ DE MUJER",
+    "texto": "el lakani phaxi, el mes que tiene boca.",
+    "entrada_local_s": 21.5,
+    "in_s": 28.5,
+    "out_s": 32.5,
+    "max_s": 4,
+    "distancia": "junto al oído",
+    "eq": {
+      "pasa_altos_hz": 82,
+      "pasa_bajos_hz": 12800,
+      "presencia_2300_db": 0.6
+    },
+    "reverb": {
+      "rt60_s": 0.24,
+      "envio": 0.022
+    },
+    "pan": 0,
+    "objetivo_dbfs": -25,
+    "modelo": "es_AR-daniela-high",
+    "ritmo": 1.26
+  },
+  {
+    "id": "V00_mujer_04",
+    "escena": "VOZ",
+    "personaje": "VOZ DE MUJER",
+    "texto": "Y la tierra no había dado nada.",
+    "entrada_local_s": 25.5,
+    "in_s": 32.5,
+    "out_s": 36.0,
+    "max_s": 3.5,
+    "distancia": "junto al oído",
+    "eq": {
+      "pasa_altos_hz": 82,
+      "pasa_bajos_hz": 12800,
+      "presencia_2300_db": 0.6
+    },
+    "reverb": {
+      "rt60_s": 0.24,
+      "envio": 0.022
+    },
+    "pan": 0,
+    "objetivo_dbfs": -25,
+    "modelo": "es_AR-daniela-high",
+    "ritmo": 1.49
+  },
+  {
+    "id": "E02_curandero",
+    "escena": "E02",
+    "personaje": "EL CURANDERO",
+    "texto": "Es el kirki.",
+    "entrada_local_s": 22.5,
+    "in_s": 109.5,
+    "out_s": 112.5,
+    "max_s": 3,
+    "distancia": "interior, frente a ella",
+    "eq": {
+      "pasa_altos_hz": 95,
+      "pasa_bajos_hz": 6600,
+      "presencia_2300_db": -0.5
+    },
+    "reverb": {
+      "rt60_s": 0.42,
+      "envio": 0.12
+    },
+    "pan": 0.14,
+    "objetivo_dbfs": -27,
+    "modelo": "es_ES-sharvard-medium",
+    "ritmo": 0.99
+  },
+  {
+    "id": "E02_mujer",
+    "escena": "E02",
+    "personaje": "VOZ DE MUJER",
+    "texto": "¿Pasa una hora? No lo sé.",
+    "entrada_local_s": 45,
+    "in_s": 132,
+    "out_s": 137,
+    "max_s": 5,
+    "distancia": "junto al oído",
+    "eq": {
+      "pasa_altos_hz": 82,
+      "pasa_bajos_hz": 12800,
+      "presencia_2300_db": 0.6
+    },
+    "reverb": {
+      "rt60_s": 0.24,
+      "envio": 0.022
+    },
+    "pan": 0,
+    "objetivo_dbfs": -25,
+    "modelo": "es_AR-daniela-high",
+    "ritmo": 1.49
+  },
+  {
+    "id": "E04_mujer_01",
+    "escena": "E04",
+    "personaje": "VOZ DE MUJER",
+    "texto": "Las sementeras se abrían como paredes viejas.",
+    "entrada_local_s": 22,
+    "in_s": 259,
+    "out_s": 264.5,
+    "max_s": 5.5,
+    "distancia": "junto al oído",
+    "eq": {
+      "pasa_altos_hz": 82,
+      "pasa_bajos_hz": 12800,
+      "presencia_2300_db": 0.6
+    },
+    "reverb": {
+      "rt60_s": 0.24,
+      "envio": 0.022
+    },
+    "pan": 0,
+    "objetivo_dbfs": -25,
+    "modelo": "es_AR-daniela-high",
+    "ritmo": 1.49
+  },
+  {
+    "id": "E04_mujer_02",
+    "escena": "E04",
+    "personaje": "VOZ DE MUJER",
+    "texto": "A los que bajaban buscando comida, les cerrábamos la puerta.",
+    "entrada_local_s": 28,
+    "in_s": 265,
+    "out_s": 271,
+    "max_s": 6,
+    "distancia": "junto al oído",
+    "eq": {
+      "pasa_altos_hz": 82,
+      "pasa_bajos_hz": 12800,
+      "presencia_2300_db": 0.6
+    },
+    "reverb": {
+      "rt60_s": 0.24,
+      "envio": 0.022
+    },
+    "pan": 0,
+    "objetivo_dbfs": -25,
+    "modelo": "es_AR-daniela-high",
+    "ritmo": 1.49
+  },
+  {
+    "id": "E05_comunario",
+    "escena": "E05",
+    "personaje": "UN COMUNARIO",
+    "texto": "¿No será kharisiri?",
+    "entrada_local_s": 3,
+    "in_s": 280,
+    "out_s": 283.5,
+    "max_s": 3.5,
+    "distancia": "plaza, de paso",
+    "eq": {
+      "pasa_altos_hz": 120,
+      "pasa_bajos_hz": 4700,
+      "presencia_2300_db": -1
+    },
+    "reverb": {
+      "rt60_s": 0.67,
+      "envio": 0.16
+    },
+    "pan": -0.29,
+    "objetivo_dbfs": -26,
+    "modelo": "es_ES-sharvard-medium",
+    "ritmo": 1.15,
+    "locutor": 0
+  },
+  {
+    "id": "E06_yatiri_01",
+    "escena": "E06",
+    "personaje": "EL YATIRI",
+    "texto": "El kharisiri anda. El que duerme no sabe.",
+    "entrada_local_s": 10,
+    "in_s": 332,
+    "out_s": 336,
+    "max_s": 4,
+    "distancia": "centro del círculo",
+    "eq": {
+      "pasa_altos_hz": 84,
+      "pasa_bajos_hz": 6200,
+      "presencia_2300_db": -0.7
+    },
+    "reverb": {
+      "rt60_s": 0.48,
+      "envio": 0.085
+    },
+    "pan": 0,
+    "objetivo_dbfs": -26,
+    "modelo": "es_ES-sharvard-medium",
+    "ritmo": 1.15,
+    "locutor": 0
+  },
+  {
+    "id": "E06_yatiri_02",
+    "escena": "E06",
+    "personaje": "EL YATIRI",
+    "texto": "Se levanta, se seca, se muere.",
+    "entrada_local_s": 14.2,
+    "in_s": 336.2,
+    "out_s": 340.2,
+    "max_s": 4,
+    "distancia": "centro del círculo",
+    "eq": {
+      "pasa_altos_hz": 84,
+      "pasa_bajos_hz": 6200,
+      "presencia_2300_db": -0.7
+    },
+    "reverb": {
+      "rt60_s": 0.48,
+      "envio": 0.085
+    },
+    "pan": 0,
+    "objetivo_dbfs": -26,
+    "modelo": "es_ES-sharvard-medium",
+    "ritmo": 1.1
+  },
+  {
+    "id": "E06_yatiri_03",
+    "escena": "E06",
+    "personaje": "EL YATIRI",
+    "texto": "Esto estaba en la casa del tata cura.",
+    "entrada_local_s": 28,
+    "in_s": 350,
+    "out_s": 354,
+    "max_s": 4,
+    "distancia": "centro del círculo",
+    "eq": {
+      "pasa_altos_hz": 84,
+      "pasa_bajos_hz": 6200,
+      "presencia_2300_db": -0.7
+    },
+    "reverb": {
+      "rt60_s": 0.48,
+      "envio": 0.085
+    },
+    "pan": 0,
+    "objetivo_dbfs": -26,
+    "modelo": "es_ES-sharvard-medium",
+    "ritmo": 1.15,
+    "locutor": 0
+  },
+  {
+    "id": "E06_yatiri_04",
+    "escena": "E06",
+    "personaje": "EL YATIRI",
+    "texto": "Es lik'i. Es grasa de gente.",
+    "entrada_local_s": 32.2,
+    "in_s": 354.2,
+    "out_s": 358.2,
+    "max_s": 4,
+    "distancia": "centro del círculo",
+    "eq": {
+      "pasa_altos_hz": 84,
+      "pasa_bajos_hz": 6200,
+      "presencia_2300_db": -0.7
+    },
+    "reverb": {
+      "rt60_s": 0.48,
+      "envio": 0.085
+    },
+    "pan": 0,
+    "objetivo_dbfs": -26,
+    "modelo": "es_ES-sharvard-medium",
+    "ritmo": 1.04,
+    "locutor": 0
+  },
+  {
+    "id": "E06_yatiri_05",
+    "escena": "E06",
+    "personaje": "EL YATIRI",
+    "texto": "Mientras ande, la tierra no va a dar.",
+    "entrada_local_s": 49,
+    "in_s": 371,
+    "out_s": 376,
+    "max_s": 5,
+    "distancia": "centro del círculo",
+    "eq": {
+      "pasa_altos_hz": 84,
+      "pasa_bajos_hz": 6200,
+      "presencia_2300_db": -0.7
+    },
+    "reverb": {
+      "rt60_s": 0.48,
+      "envio": 0.085
+    },
+    "pan": 0,
+    "objetivo_dbfs": -26,
+    "modelo": "es_ES-sharvard-medium",
+    "ritmo": 1.1
+  },
+  {
+    "id": "E08_cura_suplica_aym",
+    "escena": "E08",
+    "personaje": "EL CURA (en aymara)",
+    "texto": "Ukat pirunxapxakita, ukham ast pasinshasipjakima wawanaka.",
+    "entrada_local_s": 26,
+    "in_s": 498,
+    "out_s": 505,
+    "max_s": 7,
+    "distancia": "al fondo, umbral",
+    "eq": {
+      "pasa_altos_hz": 100,
+      "pasa_bajos_hz": 4600,
+      "presencia_2300_db": 0.7
+    },
+    "reverb": {
+      "rt60_s": 0.54,
+      "envio": 0.17
+    },
+    "pan": 0.02,
+    "objetivo_dbfs": -27,
+    "modelo": "es_ES-davefx-medium",
+    "ritmo": 1.14,
+    "subtitulo": "Perdónenme. Tengan paciencia, hijos.",
+    "idioma": "aymara",
+    "aviso": "Guía de duración con fonemas españoles. P-002 pendiente de cotejo con hablantes."
+  },
+  {
+    "id": "E09_gritos",
+    "escena": "E09",
+    "personaje": "VOCES LEJANAS",
+    "texto": "[Gritos sin palabras]",
+    "entrada_local_s": 10.33,
+    "in_s": 542.33,
+    "out_s": 546.93,
+    "max_s": 4.6,
+    "distancia": "calle, muy lejos",
+    "eq": {
+      "pasa_altos_hz": 215,
+      "pasa_bajos_hz": 1510,
+      "presencia_2300_db": -2.1
+    },
+    "reverb": {
+      "rt60_s": 1.22,
+      "envio": 0.37
+    },
+    "pan": 0.21,
+    "objetivo_dbfs": -36,
+    "modelo": null,
+    "ritmo": 1,
+    "sin_palabras": true
+  },
+  {
+    "id": "E09_cura_rota",
+    "escena": "E09",
+    "personaje": "VOZ DE HOMBRE",
+    "texto": "[Voz rota dos veces, sin palabras inteligibles]",
+    "entrada_local_s": 27,
+    "in_s": 559,
+    "out_s": 566,
+    "max_s": 7,
+    "distancia": "calle, detrás del muro",
+    "eq": {
+      "pasa_altos_hz": 185,
+      "pasa_bajos_hz": 520,
+      "presencia_2300_db": -3.5
+    },
+    "reverb": {
+      "rt60_s": 1.1,
+      "envio": 0.68
+    },
+    "pan": -0.16,
+    "objetivo_dbfs": -37,
+    "modelo": "es_ES-davefx-medium",
+    "ritmo": 1.14,
+    "sin_palabras": true
+  },
+  {
+    "id": "E09_cura_confesion",
+    "escena": "E09",
+    "personaje": "VOZ DEL CURA (lejos)",
+    "texto": "Sí... yo soy...",
+    "entrada_local_s": 36,
+    "in_s": 568,
+    "out_s": 573,
+    "max_s": 5,
+    "distancia": "detrás del muro",
+    "eq": {
+      "pasa_altos_hz": 160,
+      "pasa_bajos_hz": 1620,
+      "presencia_2300_db": -1.8
+    },
+    "reverb": {
+      "rt60_s": 1.05,
+      "envio": 0.37
+    },
+    "pan": -0.18,
+    "objetivo_dbfs": -30,
+    "modelo": "es_ES-davefx-medium",
+    "ritmo": 1.14
+  },
+  {
+    "id": "E10_mujer_01",
+    "escena": "E10",
+    "personaje": "VOZ DE MUJER",
+    "texto": "Lo colgaron allí, en el cerro.",
+    "entrada_local_s": 20,
+    "in_s": 612,
+    "out_s": 617,
+    "max_s": 5,
+    "distancia": "junto al oído",
+    "eq": {
+      "pasa_altos_hz": 82,
+      "pasa_bajos_hz": 12800,
+      "presencia_2300_db": 0.6
+    },
+    "reverb": {
+      "rt60_s": 0.24,
+      "envio": 0.022
+    },
+    "pan": 0,
+    "objetivo_dbfs": -25,
+    "modelo": "es_AR-daniela-high",
+    "ritmo": 1.49
+  },
+  {
+    "id": "E10_mujer_02",
+    "escena": "E10",
+    "personaje": "VOZ DE MUJER",
+    "texto": "Lo dejaron colgado, dicen, a mitad del cerro.",
+    "entrada_local_s": 25.5,
+    "in_s": 617.5,
+    "out_s": 623.5,
+    "max_s": 6,
+    "distancia": "junto al oído",
+    "eq": {
+      "pasa_altos_hz": 82,
+      "pasa_bajos_hz": 12800,
+      "presencia_2300_db": 0.6
+    },
+    "reverb": {
+      "rt60_s": 0.24,
+      "envio": 0.022
+    },
+    "pan": 0,
+    "objetivo_dbfs": -25,
+    "modelo": "es_AR-daniela-high",
+    "ritmo": 1.49
+  },
+  {
+    "id": "E11_alguien_01",
+    "escena": "E11",
+    "personaje": "ALGUIEN",
+    "texto": "Soñé con el cura.",
+    "entrada_local_s": 10,
+    "in_s": 637,
+    "out_s": 640.5,
+    "max_s": 3.5,
+    "distancia": "camastro",
+    "eq": {
+      "pasa_altos_hz": 88,
+      "pasa_bajos_hz": 7800,
+      "presencia_2300_db": 0.45
+    },
+    "reverb": {
+      "rt60_s": 0.38,
+      "envio": 0.09
+    },
+    "pan": 0.17,
+    "objetivo_dbfs": -26,
+    "modelo": "es_ES-sharvard-medium",
+    "ritmo": 1.04,
+    "locutor": 1
+  },
+  {
+    "id": "E11_alguien_02",
+    "escena": "E11",
+    "personaje": "ALGUIEN",
+    "texto": "Tenía la cara blanca. Blanca como la muerte.",
+    "entrada_local_s": 16,
+    "in_s": 643,
+    "out_s": 648,
+    "max_s": 5,
+    "distancia": "camastro",
+    "eq": {
+      "pasa_altos_hz": 88,
+      "pasa_bajos_hz": 7800,
+      "presencia_2300_db": 0.45
+    },
+    "reverb": {
+      "rt60_s": 0.38,
+      "envio": 0.09
+    },
+    "pan": 0.17,
+    "objetivo_dbfs": -26,
+    "modelo": "es_ES-sharvard-medium",
+    "ritmo": 1.15,
+    "locutor": 1
+  },
+  {
+    "id": "E11_alguien_03",
+    "escena": "E11",
+    "personaje": "ALGUIEN",
+    "texto": "Estaba en el camino y me sonreía.",
+    "entrada_local_s": 22,
+    "in_s": 649,
+    "out_s": 654,
+    "max_s": 5,
+    "distancia": "camastro",
+    "eq": {
+      "pasa_altos_hz": 88,
+      "pasa_bajos_hz": 7800,
+      "presencia_2300_db": 0.45
+    },
+    "reverb": {
+      "rt60_s": 0.38,
+      "envio": 0.09
+    },
+    "pan": 0.17,
+    "objetivo_dbfs": -26,
+    "modelo": "es_ES-sharvard-medium",
+    "ritmo": 1.15,
+    "locutor": 1
+  },
+  {
+    "id": "E13b_mujer",
+    "escena": "E13b",
+    "personaje": "VOZ DE MUJER",
+    "texto": "Cuentan. Pero no sé hasta qué punto es verdad...",
+    "entrada_local_s": 9,
+    "in_s": 741,
+    "out_s": 748,
+    "max_s": 7,
+    "distancia": "junto al oído",
+    "eq": {
+      "pasa_altos_hz": 82,
+      "pasa_bajos_hz": 12800,
+      "presencia_2300_db": 0.6
+    },
+    "reverb": {
+      "rt60_s": 0.24,
+      "envio": 0.022
+    },
+    "pan": 0,
+    "objetivo_dbfs": -25,
+    "modelo": "es_AR-daniela-high",
+    "ritmo": 1.49
+  }
+]

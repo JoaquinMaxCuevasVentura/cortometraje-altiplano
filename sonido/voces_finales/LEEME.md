@@ -1,0 +1,1 @@
+Coloca aquí únicamente archivos WAV con los identificadores de ../voces_guion.json. Por ejemplo, E02_curandero.wav. Al mezclar sustituye solo esa guía. Entrega la voz seca, sin efectos ni silencio de sincronización al principio.

@@ -1,24 +1,14 @@
 #!/usr/bin/env python3
-"""Monta el animatic de «Cuentan»: los cuadros de Blender, en el tiempo del libro técnico,
-con las acciones del guion, los diálogos subtitulados y un sonido provisional sintetizado.
+"""Copia de escucha de Lakani phaxi (La boca de agosto).
 
-    python3 storyboard/montaje.py            (necesita numpy, Pillow y ffmpeg con libx264)
+    python3 storyboard/montaje.py
     python3 storyboard/montaje.py --solo-sonido
-    python3 storyboard/montaje.py --cuadros 40,100.5,300     (cuadros sueltos, para revisar)
+    python3 storyboard/montaje.py --solo-video
+    python3 storyboard/montaje.py --cuadros 40,100.5,300
 
-Lee storyboard/montaje.json (la hoja de montaje), libro/datos/storyboard.json (los datos de
-cada toma) y los cuadros de storyboard/inicios y storyboard/animatic/cuadros. Escribe en
-storyboard/animatic/ (fuera de git):
-
-    cuentan_animatic_v1.mp4   1440 × 1080, 24 cuadros por segundo, H.264 y AAC
-    cuentan_animatic_v1.srt   los diálogos y los rótulos de sonido, aparte
-    sonido.wav                la mezcla provisional
-
-Lo que no es: no imita el pastel, los maniquíes no actúan (por eso el guion va en
-pantalla) y las voces no están grabadas (van como subtítulos). El sonido es un esbozo
-hecho con ruido filtrado y osciladores: viento, campanilla, golpes, cuernos, fuego,
-azotes lejanos y respiraciones. Lo que no se sintetiza (el gallo, el perro, el llanto,
-los gritos) va como rótulo entre corchetes.
+La mezcla, la copia de escucha y los créditos se escriben en sonido/exportacion.
+El registro de voces y los requisitos están en sonido/. La maquinaria anterior
+queda para cotejar las pruebas que la importan y para --maqueta-anterior.
 """
 
 from __future__ import annotations
@@ -246,7 +236,7 @@ def _pegar(pista: np.ndarray, x: np.ndarray, t: float):
         pista[i:i + m] += x[:m]
 
 
-def sonido() -> Path:
+def sonido_maqueta() -> Path:
     pista = np.zeros((int(TOTAL * SR) + SR, 2))
     for toma, t0 in zip(TOMAS, INICIO):
         d = toma["duracion"]
@@ -324,35 +314,6 @@ def cargar(ruta: str) -> Image.Image:
     return _cubrir(Image.open(ruta))
 
 
-def cartel(tipo: str) -> Image.Image:
-    im = Image.new("L", (W, H), 18)
-    d = ImageDraw.Draw(im)
-    chica = fuente("InterTight-Variable.ttf", 19, 600)
-    texto = fuente("InterTight-Variable.ttf", 25, 400)
-    if tipo == "titulo":
-        d.text((110, 90), "LIBRO DEL PROYECTO · CORTOMETRAJE ALTIPLANO", font=chica, fill=200)
-        d.text((W - 110, 90), "2026", font=chica, fill=200, anchor="ra")
-        d.text((100, 380), "Cuentan", font=fuente("InterTight-Variable.ttf", 190, 700), fill=242)
-        d.text((112, 615), "Animatic, versión 1. No es el corto: es su esqueleto.", font=texto, fill=230)
-        d.line((110, 860, W - 110, 860), fill=200, width=1)
-        cols = [("DURACIÓN", f"{int(TOTAL - INICIO[1] - TOMAS[-1]['duracion']) // 60} min {int(TOTAL - INICIO[1] - TOMAS[-1]['duracion']) % 60} s"),
-                ("IMAGEN", "Blender, sin pastel"), ("VOCES", "Por grabar; subtituladas"), ("SONIDO", "Provisional, sintetizado")]
-        dato = fuente("InterTight-Variable.ttf", 22, 400)
-        for k, (a, b) in enumerate(cols):
-            x = 110 + k * (W - 220) // 4
-            d.text((x, 878), a, font=chica, fill=200)
-            d.text((x, 908), b, font=dato, fill=230)
-    else:
-        d.text((W // 2, 430), "FIN", font=fuente("InterTight-Variable.ttf", 72, 700), fill=235, anchor="mm")
-        lineas = ["Cuentan · animatic, versión 1 · guion de trabajo 1 · storyboard 2",
-                  "Tiempos, lentes y movimientos: libro/datos/storyboard.json · montaje: storyboard/montaje.json",
-                  "Modelos y cámaras: storyboard/escenas.py y storyboard/animatic.py",
-                  "Las voces se graban después. El sonido es un esbozo. El pastel es del autor."]
-        for k, l in enumerate(lineas):
-            d.text((W // 2, 760 + k * 40), l, font=fuente("InterTight-Variable.ttf", 22, 400), fill=190, anchor="mm")
-    return im
-
-
 class Movimiento:
     """Los cuadros de una toma que se mueve, renderizados a pocos fps y fundidos a 24."""
 
@@ -408,12 +369,10 @@ def base(toma: dict, t: float) -> tuple[tuple, Image.Image | None]:
 
 @lru_cache(maxsize=4)
 def fondo(clave: tuple) -> Image.Image:
-    if clave[0] == "negro":
+    if clave[0] in ("negro", "titulo", "fin"):
         return Image.new("L", (W, H), 0)
     if clave[0] == "blanco":
         return Image.new("L", (W, H), 240)
-    if clave[0] in ("titulo", "fin"):
-        return cartel(clave[0])
     if clave[0] == "mov":
         return MOVS[clave[1]].imagen(clave[2:])
     tipo, cod = clave[0].split(":")
@@ -453,6 +412,8 @@ def textos(toma: dict, t: float) -> tuple:
 
 
 def componer(toma: dict, t: float, im: Image.Image) -> Image.Image:
+    if toma["codigo"] in ("TITULO", "VOZ", "FIN"):
+        return im
     im = im.copy()
     d = ImageDraw.Draw(im)
     ficha = FICHAS.get(toma["codigo"])
@@ -461,8 +422,6 @@ def componer(toma: dict, t: float, im: Image.Image) -> Image.Image:
         d.text((24, 12), f'{ficha["codigo"]} · {ficha["escena"]} · {ficha["titulo"]}', font=MONO, fill=215)
         datos = f'{ficha["lente"]} · {ficha["altura"]} · {_incl(ficha)} · {_movimiento(ficha)} · {ficha["duracion"]}'
         d.text((W - 150, 12), datos, font=MONO, fill=215, anchor="ra")
-    elif toma["codigo"] == "VOZ":
-        d.text((24, 12), "VOZ · NEGRO", font=MONO, fill=120)
     for acc in _activos(toma.get("acciones", []), t):
         lineas = textwrap.wrap(acc["texto"], 62)
         alto = 18 + 32 * len(lineas)
@@ -487,7 +446,7 @@ def componer(toma: dict, t: float, im: Image.Image) -> Image.Image:
 
 
 def reloj(im: Image.Image, segundo: float, toma: dict) -> Image.Image:
-    if toma["codigo"] in ("TITULO", "FIN"):
+    if toma["codigo"] in ("TITULO", "VOZ", "FIN"):
         return im
     im = im.copy()
     m, s = divmod(int(segundo), 60)
@@ -544,20 +503,64 @@ def cuadro_en(seg: float) -> Image.Image:
     return reloj(componer(toma, t, fondo(clave_fondo)), seg - INICIO[1], toma)
 
 
+ESTUDIO = RAIZ / "sonido"
+EXPORTACION = ESTUDIO / "exportacion"
+
+
+def ejecutar(programa: str, *opciones: str):
+    subprocess.run([sys.executable, str(ESTUDIO / programa), *opciones], check=True)
+
+
+def sonido(cierre: str | None = None) -> Path:
+    ejecutar("mezcla.py", *(["--cierre", cierre] if cierre else []))
+    ejecutar("comprobar.py")
+    return EXPORTACION / "MASTER_PROVISIONAL.wav"
+
+
 def main():
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    modo = parser.add_mutually_exclusive_group()
+    modo.add_argument("--solo-video", action="store_true")
+    modo.add_argument("--solo-sonido", action="store_true")
+    modo.add_argument("--cuadros", help="Segundos de la copia separados por comas")
+    parser.add_argument("--maqueta-anterior", action="store_true")
+    parser.add_argument("--cierre", choices=("1", "2"))
+    args = parser.parse_args()
+    if args.cierre and (args.solo_video or args.cuadros or args.maqueta_anterior):
+        parser.error("--cierre requiere volver a mezclar el sonido")
+    if not args.maqueta_anterior:
+        pelicula = EXPORTACION / "Lakani-phaxi.mp4"
+        if args.cuadros:
+            muestras = EXPORTACION / "muestras"
+            muestras.mkdir(parents=True, exist_ok=True)
+            for x in args.cuadros.split(","):
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(float(x)),
+                                "-i", str(pelicula), "-frames:v", "1",
+                                str(muestras / f"{float(x):07.1f}.png")], check=True)
+            return
+        if not args.solo_video:
+            print(sonido(args.cierre))
+        if not args.solo_sonido:
+            ejecutar("copia.py")
+            ejecutar("negro.py")
+            print(pelicula)
+        return
+    if args.solo_video:
+        parser.error("--solo-video requiere la mezcla modular")
     SALIDA.mkdir(parents=True, exist_ok=True)
-    if "--cuadros" in sys.argv:  # para revisar: --cuadros 40,100.5,300 (segundos del video)
+    if args.cuadros:
         muestras = SALIDA / "muestras"
         muestras.mkdir(exist_ok=True)
-        for x in sys.argv[sys.argv.index("--cuadros") + 1].split(","):
+        for x in args.cuadros.split(","):
             cuadro_en(float(x)).save(muestras / f"{float(x):07.1f}.png")
         print(f"Cuadros en {muestras.relative_to(RAIZ)}")
         return
     print(f"Duración: {TOTAL // 60:.0f} min {TOTAL % 60:.0f} s")
-    audio = sonido()
+    audio = sonido_maqueta()
     print(f"Sonido: {audio.relative_to(RAIZ)}")
     print(f"Subtítulos: {srt().relative_to(RAIZ)}")
-    if "--solo-sonido" in sys.argv:
+    if args.solo_sonido:
         return
     destino = video(audio)
     print(f"Video: {destino.relative_to(RAIZ)} · {destino.stat().st_size / 1e6:.0f} MB")

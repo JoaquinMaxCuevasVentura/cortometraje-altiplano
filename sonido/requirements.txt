@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.12
+soundfile==0.14.0
+Pillow>=10
+ffmpeg-normalize==1.46.5
+piper-tts==1.9.2
