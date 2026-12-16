@@ -1,0 +1,35 @@
+{
+  "paleta_sRGB": {
+    "ultramar": "20247E", "cobalto": "2456BC", "celeste": "9BBFDA",
+    "gris_azulado": "667F9D", "siena": "AC4A2B", "oxido": "AD3023",
+    "sombra": "402A28", "ocre": "DB8C36", "crema": "FFE8B6",
+    "verde_azulado": "25767C", "violeta": "6D4066", "papel": "EAD9B6"
+  },
+  "analogico": {
+    "grano": 0.055, "halo": 0.30, "vineta": 0.44, "inestabilidad_px": 0.64
+  },
+  "pastel": {
+    "diente": 0.29, "cera": 0.52, "arrastre_px": 6.1, "empaste": 0.37,
+    "esgrafiado": 0.92, "veladura": 0.26, "reserva": 0.0
+  },
+  "E01": {
+    "mm": 28, "camara": [1.31, -1.01, 0.49], "mira": [-0.62, 0.80, 0.24],
+    "exposicion": 1.22, "puerta": [0.32, 0.58, 1.0], "vatios": 220,
+    "tintas": ["sombra", "gris_azulado", "celeste"], "mezcla": 0.32,
+    "saturacion": 1.15, "umbral_halo": 0.33, "kuwahara": 7
+  },
+  "E02": {
+    "mm": 28, "camara": [-1.62, -1.27, 0.64], "mira": [0.08, 0.31, 0.58],
+    "exposicion": 1.69, "puerta": [0.54, 0.76, 1.0], "vatios": 192,
+    "sol": [1, 0.81, 0.59], "irradiancia": 6.0, "rayo": [-6.0, -0.73, -3.22],
+    "tintas": ["sombra", "siena", "crema"], "mezcla": 0.21,
+    "saturacion": 1.16, "umbral_halo": 0.62, "kuwahara": 6
+  },
+  "E08": {
+    "mm": 32, "camara": [9.5, -4.95, 1.86], "mira": [9.5, 8, 1.89],
+    "exposicion": 2.27, "luna": [0.34, 0.51, 1.0], "irradiancia": 0.26,
+    "vela": [1, 0.54, 0.22], "vatios": 54, "antorcha": [1, 0.32, 0.071],
+    "tintas": ["ultramar", "cobalto", "ocre"], "mezcla": 0.36,
+    "saturacion": 1.10, "umbral_halo": 0.52, "kuwahara": 5
+  }
+}

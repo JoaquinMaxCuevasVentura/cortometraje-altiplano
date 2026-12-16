@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' file: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Cuentan · Mesa de comparación</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(14px,2.4vw,44px);max-width:2200px;font:16px/1.45 Inter,Arial,sans-serif;color:#191918;background:white}
+header,footer,.linea,nav,.eleccion{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header,footer,figcaption,.mono,button,label{font:14px/1.35 "Courier Prime","Courier New",monospace}
+header{border-bottom:1px solid;padding-bottom:12px}
+h1{font-size:clamp(30px,3.8vw,64px);letter-spacing:-.055em;line-height:1;margin:0}
+.linea{margin:2em 0 1.6em}
+p{margin:0;max-width:56ch}
+nav,.eleccion{justify-content:flex-start;gap:5px}
+button,label{padding:.62em .88em;color:inherit;background:white;cursor:pointer;display:inline-block;border:1px solid #bbb}
+button[aria-pressed=true],button:hover,label:hover{background:#191918;color:#fff;border-color:#191918}
+:focus-visible,label:focus-within{outline:3px solid #777;outline-offset:2px}
+input{position:absolute;width:1px;height:1px;opacity:0}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:1.25em 0 2em}
+section.par{grid-template-columns:repeat(2,minmax(0,1fr))}
+section.uno{display:block;max-width:min(1280px,102vh);margin:1.2em auto 2em}
+figure{margin:0}
+img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block;background:#f5f5f4}
+figcaption{padding-top:9px;display:flex;gap:1em}
+footer{border-top:1px solid;padding:12px 0}
+[hidden]{display:none!important}
+#prueba{margin:20px 0 6px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+mark{padding:.3em;background:#f2f27a}
+@media(max-width:780px){section,section.par{grid-template-columns:1fr}.linea{margin:1.3em 0}header,footer,figcaption,.mono,button,label{font-size:13px}}
+</style>
+<header><span>2026 · Cortometraje Altiplano</span><span>CUENTAN</span><span>ASPECTO / 01–03</span></header>
+<main>
+<div class="linea"><h1 id="titulo">Chujlla al amanecer</h1>
+<nav id="tomas" aria-label="Escena"><button>E01</button><button>E02</button><button>E08</button></nav></div>
+<div class="linea">
+<div class="eleccion" id="pasos" role="group" aria-label="Presentación">
+<button>Serie</button><button>A · Luz</button><button>B · Color</button><button>C · Pastel</button><button>D-008</button>
+</div>
+<span class="mono" id="datos"></span></div>
+<div id="prueba" hidden>
+<mark>¿Dónde se nota la máquina?</mark>
+<label>Elegir mi pastel del mismo plano<input type="file" id="local" accept="image/png,image/jpeg,image/webp"></label>
+<button id="revelar" hidden>Revelar el orden</button><button id="quitar" hidden>Quitar foto</button>
+<p id="aviso" role="status">La foto solo se abre en este navegador. El orden se sortea al elegirla.</p>
+</div>
+<section id="mesa" aria-label="Imágenes" aria-live="polite"></section>
+<p id="nota"></p>
+</main>
+<br>
+<footer><span id="folio"></span><span>1280 × 960 · 4:3</span><span>STORYBOARD</span></footer>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const escenas=[
+  ['E01','Chujlla al amanecer','28 mm · 0,49 m','Seguir el doblez de la manta hasta la mano. Mirar dónde se pierde la mejilla y si la ceniza sigue fría.'],
+  ['E02','La piedra entre los dos','28 mm · 0,64 m','Seguir el sol desde la puerta hasta la laja. Comparar el peso de la ropa con el frotado de la piedra.'],
+  ['E08','El umbral de noche','32 mm · 1,86 m','Mirar primero la puerta y después cada llama. Comprobar si el fuego recorta a la gente sin borrar la noche.']
+];
+const nombres=['A_luz','B_color','C_pastel'];
+const pies=['A · Cámara y luz','B · Color y textura analógica','C · Pastel procedural'];
+let toma=0, modo=0, foto='',invertido=false,mostrar=false;
+function vista(src,pie){
+  const figura=document.createElement('figure'),im=new Image(),texto=document.createElement('figcaption');
+  im.alt=pie;
+  im.onerror=()=>{$('aviso').textContent='No se pudo abrir la imagen. Prueba con un PNG o JPEG local.'};
+  im.src=src;
+  texto.textContent=pie;figura.append(im,texto);$('mesa').append(figura);
+}
+function limpiar(){
+  if(foto) URL.revokeObjectURL(foto);
+  foto='';mostrar=false;$('local').value='';
+}
+function dibujar(){
+  const [codigo,titulo,datos,nota]=escenas[toma];
+  for(const [id,i] of [['tomas',toma],['pasos',modo]]){
+    [...$(id).children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+  }
+  $('titulo').textContent=titulo;$('datos').textContent=datos;
+  $('folio').textContent='0'+(toma+1)+' / 03 · '+codigo;
+  $('prueba').hidden=modo!==4;
+  $('revelar').hidden=!foto||mostrar;$('quitar').hidden=!foto;
+  $('mesa').replaceChildren();
+  const ruta=i=>'render/'+codigo+'_'+nombres[i]+'.png';
+  $('mesa').className=modo===4?'par':modo?'uno':'';
+  $('nota').textContent=modo===4?'El autor decide. Si se nota la máquina, Blender se queda en el storyboard.':nota;
+  if(modo===4){
+    $('aviso').textContent=foto?'Comprueba que los dos cuadros tienen el mismo encuadre.':'La foto solo se abre en este navegador. El orden se sortea al elegirla.';
+    if(!foto)return;
+    const par=[[ruta(2),'Blender'],[foto,'Pastel del autor']];
+    if(invertido)par.reverse();
+    par.forEach(([src,pie],i)=>vista(src,mostrar?pie:'0'+(i+1)));
+  }else{
+    for(const i of modo?[modo-1]:[0,1,2])vista(ruta(i),pies[i]);
+  }
+}
+[...$('tomas').children].forEach((b,j)=>b.onclick=()=>{if(toma!==j)limpiar();toma=j;dibujar()});
+[...$('pasos').children].forEach((b,j)=>b.onclick=()=>{modo=j;dibujar()});
+$('local').onchange=e=>{
+  const f=e.target.files[0];if(!f)return;
+  limpiar();
+  if(!['image/jpeg','image/png','image/webp'].includes(f.type)){dibujar();$('aviso').textContent='Elige PNG, JPEG o WebP.';return}
+  foto=URL.createObjectURL(f);invertido=!!(crypto.getRandomValues(new Uint8Array(1))[0]%2);dibujar();
+};
+$('revelar').onclick=()=>{mostrar=true;dibujar()};
+$('quitar').onclick=()=>{limpiar();dibujar()};
+dibujar();
+</script>
+</html>

@@ -1,0 +1,5 @@
+/privado/
+*.blend*
+*.exr
+*.zip
+__pycache__/
