@@ -12,3 +12,7 @@ Para Claude, Codex o cualquier asistente que trabaje aquí. Son pocas reglas. Lo
 8. **El autor decide** las interpretaciones, la entrada, los criterios de las pruebas y lo que entra en el guion. Propón, explica y espera su respuesta.
 9. **Usa `./lab`** y corre `./lab verificar` antes de cada commit.
 10. **El formato sigue la línea gráfica** (`diseno/LINEA_GRAFICA.md`). Las imágenes de referencia de `diseno/referencias/` son de uso interno y no se publican.
+
+## Encargos abiertos
+
+- **P-006, para Codex.** Si el autor te pidió analizar el desarrollo tridimensional del corto, el encargo está en `pruebas/P-006_codex_3d/protocolo.md`, sección H. Cúmplelo tal como está: el protocolo dice cómo se va a evaluar.

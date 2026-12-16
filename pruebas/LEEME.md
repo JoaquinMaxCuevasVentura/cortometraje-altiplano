@@ -27,3 +27,4 @@ Para empezar una prueba se copia `_plantilla_protocolo.md` si trabaja con fuente
 | P-003 | ¿Los dos puntos tras «tokhtaatha» son del impreso de 1612? Un tercer testigo de Bertonio | Cerrada: dos puntos en las dos copias de 1612; el punto es del facsímil |
 | P-004 | ¿Glosa Churata las palabras indígenas? Dos textos del Boletín Titikaka (1928-1929) | Cerrada: refutada; glosa 26 de 41 palabras, con notas al pie |
 | P-005 | ¿Basta un corte y un cardenal para que el espectador sienta que algo pasó mientras dormía? | Borrador: espera los pasteles y la aprobación del criterio |
+| P-006 | ¿Lleva Codex el desarrollo tridimensional del corto más lejos que el pipeline actual? | Preregistrada, sin ejecutar: el autor confirma los criterios y pasa el encargo |
