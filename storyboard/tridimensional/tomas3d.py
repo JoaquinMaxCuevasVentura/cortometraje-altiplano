@@ -217,7 +217,7 @@ def e04(sc, c):
 def e10(sc, c):
     """Amanecer. Teleobjetivo hacia la ladera: el poste y la figura colgada, pequeños."""
     pueblo_de_escenas(sc, c, 6, -25, fuerza=.3, sol=7.5)  # amanecer del este-sudeste: roza la ladera
-    piezas.sol_calido(sc, 7.5, (1, .7, .46))  # sol rasante del amanecer: más rojo
+    piezas.sol_calido(sc, 6.0, (.8, .87, 1))  # «Luz rasante, fría» (guion, escena 10)
     base.colgado(c, 10, 230)
     espacios.ichu(c, [(10 + random.uniform(-40, 40), random.uniform(170, 280), 0) for _ in range(260)])
     for ob in sc.objects:

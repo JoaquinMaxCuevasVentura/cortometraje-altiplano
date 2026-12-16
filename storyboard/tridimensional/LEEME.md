@@ -64,10 +64,13 @@ cp /tmp/aspectoA/E01_A_luz.png storyboard/tridimensional/render/E01.png   # y lo
 python3 storyboard/montaje.py --3d
 ```
 
-Con `--tomas E03,E12` se rehacen solo esas. Las once tomas y los cuatro cuadros tardan unos 30 minutos con cuatro núcleos; las tres de Codex, unos 15, porque su perfil de prueba usa dos hilos. El montaje en color sale en `storyboard/animatic/cuentan_animatic_v2_3d.mp4`, fuera de git.
+Con `--tomas E03,E12` se rehacen solo esas. Las once tomas y los cuatro cuadros tardaron 17 minutos con cuatro núcleos, de 27 s (E07) a 2 min (E03, E09). Las tres de Codex tardaron 9 minutos, porque su perfil de prueba usa dos hilos. El montaje en color sale en `storyboard/animatic/cuentan_animatic_v2_3d.mp4`, fuera de git.
 
 ## Lo que falta
 
 - **Las tomas que se mueven** (E01, E05 y E08) van en el animatic como recortes que se acercan o se deslizan sobre el cuadro fijo. Codex probó un acercamiento renderizado de verdad en `acercamiento.py`. Hacerlo en las tres es su propuesta 08: necesita GPU.
 - **Los cuerpos no actúan entre un cuadro y otro.** Las poses de los intermedios (`storyboard/intermedios.py`) siguen en gris. Pasarlas a esta versión es el paso siguiente.
 - **La ropa, la arquitectura y los objetos** se documentan con fuentes de 1920 (O-006, C) o los decide el autor.
+- **E10 es el cuadro más pobre.** El cerro es liso y el poste se ve muy chico. Cerca hace falta piedra e ichu que se vean, y un mejor modelo del poste y de la figura colgada, sin mostrar más de lo que dice el relato.
+- **El pueblo de `escenas.py` deja una mancha oscura y ovalada** detrás de la iglesia en E04 y en E10. Es un objeto del pueblo gris que no se identificó.
+- **Los cerros no son iguales en todas las tomas.** En E08 son picos de cordillera (Codex); en E07, lomas; en E05, E06, E10 y E13, el cerro de `escenas.py`. Hay que elegir uno con el autor y con fuentes del lugar.
