@@ -16,3 +16,4 @@ Para Claude, Codex o cualquier asistente que trabaje aquí. Son pocas reglas. Lo
 ## Encargos abiertos
 
 - **P-006, para Codex.** Si el autor te pidió analizar el desarrollo tridimensional del corto, el encargo está en `pruebas/P-006_codex_3d/protocolo.md`, sección H. Cúmplelo tal como está: el protocolo dice cómo se va a evaluar.
+- **El aspecto, para Codex.** Si el autor te pidió la cámara y la luz de Eggers, el color de Lynch y el pastel en nodos, el encargo está en `storyboard/aspecto/ENCARGO.md`.

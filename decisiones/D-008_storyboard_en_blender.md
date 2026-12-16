@@ -59,3 +59,7 @@ Está en `storyboard/`:
 - `escenas.blend` permite mover las cámaras a mano.
 
 Lo que tiene fuente y lo que no está en `storyboard/LEEME.md`. La refutación de esta decisión sigue en pie: si armar una escena cuesta más que dibujar su miniatura, o si el render engaña sobre lo que el pastel puede hacer, Blender se queda en el esqueleto.
+
+## G · Nota, 16 de diciembre de 2026: el código de la prueba de aspecto
+
+D 4 anotaba la prueba de aspecto como «P-006, cuando toque». Ese código se usó para el encargo a Codex sobre el desarrollo tridimensional, así que la prueba de aspecto será **P-007**. El autor pidió el aspecto el mismo día: cámara y luz de Eggers, color de Lynch, textura analógica y el pastel en nodos procedurales (`storyboard/aspecto/ENCARGO.md`). Eso cambia el punto C 3, que dejaba la textura solo a escaneos de los trazos del autor: ahora también se prueban nodos. La regla de C sigue para el corto: lo que se ve es el pastel del autor, y P-007 dirá si el render se distingue de él.
