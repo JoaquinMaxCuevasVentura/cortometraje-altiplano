@@ -3,7 +3,7 @@ codigo: P-006
 tipo: prueba
 titulo: ¿Lleva Codex el desarrollo tridimensional del corto más lejos que el pipeline actual?
 fecha: '2026-12-16'
-estado: preregistrada, sin ejecutar; el autor confirma los criterios antes de pasar el encargo
+estado: en curso; Codex entregó, a, b y c comprobados, falta d (resultado.md)
 contraste: viabilidad técnica y fidelidad a las decisiones del corto
 fuentes: []
 ejecutan: 'Codex, con el modelo que elija el autor (el autor menciona GPT 6.3 Astra), hace el análisis y las tomas de muestra. Una segunda persona le muestra al autor los renders sin etiqueta. El autor decide. Claude hizo el pipeline actual y no evalúa la calidad.'

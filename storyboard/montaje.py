@@ -5,6 +5,7 @@ con las acciones del guion, los diálogos subtitulados y un sonido provisional s
     python3 storyboard/montaje.py            (necesita numpy, Pillow y ffmpeg con libx264)
     python3 storyboard/montaje.py --solo-sonido
     python3 storyboard/montaje.py --cuadros 40,100.5,300     (cuadros sueltos, para revisar)
+    python3 storyboard/montaje.py --3d       (versión 2: en color, con storyboard/tridimensional/render)
 
 Lee storyboard/montaje.json (la hoja de montaje), libro/datos/storyboard.json (los datos de
 cada toma) y los cuadros de storyboard/inicios y storyboard/animatic/cuadros. Escribe en
@@ -13,6 +14,10 @@ storyboard/animatic/ (fuera de git):
     cuentan_animatic_v1.mp4   1440 × 1080, 24 cuadros por segundo, H.264 y AAC
     cuentan_animatic_v1.srt   los diálogos y los rótulos de sonido, aparte
     sonido.wav                la mezcla provisional
+
+Con --3d escribe cuentan_animatic_v2_3d.mp4 y .srt: los fondos son los cuadros en color de la
+versión tridimensional (storyboard/tridimensional/), y los movimientos de cámara se hacen
+recortando el cuadro fijo (acercamiento o paneo), no con un render por cuadro.
 
 Lo que no es: no imita el pastel, los maniquíes no actúan (por eso el guion va en
 pantalla) y las voces no están grabadas (van como subtítulos). El sonido es un esbozo
@@ -49,6 +54,39 @@ FPS, W, H = HOJA["fps"], HOJA["ancho"], HOJA["alto"]
 TOMAS = HOJA["tomas"]
 INICIO = np.cumsum([0] + [t["duracion"] for t in TOMAS]).tolist()
 TOTAL = INICIO[-1]
+
+TRES_D = "--3d" in sys.argv
+MODO = "RGB" if TRES_D else "L"
+RENDER3D = AQUI / "tridimensional" / "render"
+NOMBRE = "cuentan_animatic_v2_3d" if TRES_D else "cuentan_animatic_v1"
+_ASP = AQUI / "aspecto" / "parametros.json"
+ASPECTO = json.loads(_ASP.read_text(encoding="utf-8")) if _ASP.exists() else {}
+
+
+def gris(v: int):
+    return (v, v, v) if MODO == "RGB" else v
+
+
+if TRES_D:
+    _Dibujo = ImageDraw.Draw
+
+    class _DibujoRGB:
+        """En color, los grises enteros de letras y líneas pasan a (v, v, v)."""
+
+        def __init__(self, im):
+            self._d = _Dibujo(im)
+
+        def __getattr__(self, nombre):
+            f = getattr(self._d, nombre)
+
+            def g(*a, **k):
+                for clave in ("fill", "stroke_fill"):
+                    if isinstance(k.get(clave), int):
+                        k[clave] = (k[clave],) * 3
+                return f(*a, **k)
+            return g
+
+    ImageDraw.Draw = _DibujoRGB
 
 
 # ================================================================= sonido
@@ -316,7 +354,7 @@ SDH = fuente("InterTight-Italic-Variable.ttf", 31, 400)
 
 def _cubrir(im: Image.Image) -> Image.Image:
     """Ajusta a 1440 × 1080 (los cuadros ya son 4:3)."""
-    return im.convert("L").resize((W, H), Image.LANCZOS) if im.size != (W, H) else im.convert("L")
+    return im.convert(MODO).resize((W, H), Image.LANCZOS) if im.size != (W, H) else im.convert(MODO)
 
 
 @lru_cache(maxsize=24)
@@ -325,7 +363,7 @@ def cargar(ruta: str) -> Image.Image:
 
 
 def cartel(tipo: str) -> Image.Image:
-    im = Image.new("L", (W, H), 18)
+    im = Image.new(MODO, (W, H), gris(18))
     d = ImageDraw.Draw(im)
     chica = fuente("InterTight-Variable.ttf", 19, 600)
     texto = fuente("InterTight-Variable.ttf", 25, 400)
@@ -333,10 +371,11 @@ def cartel(tipo: str) -> Image.Image:
         d.text((110, 90), "LIBRO DEL PROYECTO · CORTOMETRAJE ALTIPLANO", font=chica, fill=200)
         d.text((W - 110, 90), "2026", font=chica, fill=200, anchor="ra")
         d.text((100, 380), "Cuentan", font=fuente("InterTight-Variable.ttf", 190, 700), fill=242)
-        d.text((112, 615), "Animatic, versión 1. No es el corto: es su esqueleto.", font=texto, fill=230)
+        d.text((112, 615), ("Animatic, versión 2: en tres dimensiones. No es el corto: es su esqueleto." if TRES_D
+                            else "Animatic, versión 1. No es el corto: es su esqueleto."), font=texto, fill=230)
         d.line((110, 860, W - 110, 860), fill=200, width=1)
         cols = [("DURACIÓN", f"{int(TOTAL - INICIO[1] - TOMAS[-1]['duracion']) // 60} min {int(TOTAL - INICIO[1] - TOMAS[-1]['duracion']) % 60} s"),
-                ("IMAGEN", "Blender, sin pastel"), ("VOCES", "Por grabar; subtituladas"), ("SONIDO", "Provisional, sintetizado")]
+                ("IMAGEN", "Blender: Codex y Claude" if TRES_D else "Blender, sin pastel"), ("VOCES", "Por grabar; subtituladas"), ("SONIDO", "Provisional, sintetizado")]
         dato = fuente("InterTight-Variable.ttf", 22, 400)
         for k, (a, b) in enumerate(cols):
             x = 110 + k * (W - 220) // 4
@@ -344,9 +383,11 @@ def cartel(tipo: str) -> Image.Image:
             d.text((x, 908), b, font=dato, fill=230)
     else:
         d.text((W // 2, 430), "FIN", font=fuente("InterTight-Variable.ttf", 72, 700), fill=235, anchor="mm")
-        lineas = ["Cuentan · animatic, versión 1 · guion de trabajo 1 · storyboard 2",
+        lineas = ["Cuentan · animatic, versión 2, tridimensional · guion de trabajo 1 · storyboard 2" if TRES_D else
+                  "Cuentan · animatic, versión 1 · guion de trabajo 1 · storyboard 2",
                   "Tiempos, lentes y movimientos: libro/datos/storyboard.json · montaje: storyboard/montaje.json",
-                  "Modelos y cámaras: storyboard/escenas.py y storyboard/animatic.py",
+                  ("Modelos: Codex (P-006 y la versión A de aspecto) y storyboard/tridimensional; movimientos: recortes del cuadro"
+                   if TRES_D else "Modelos y cámaras: storyboard/escenas.py y storyboard/animatic.py"),
                   "Las voces se graban después. El sonido es un esbozo. El pastel es del autor."]
         for k, l in enumerate(lineas):
             d.text((W // 2, 760 + k * 40), l, font=fuente("InterTight-Variable.ttf", 22, 400), fill=190, anchor="mm")
@@ -399,6 +440,9 @@ def base(toma: dict, t: float) -> tuple[tuple, Image.Image | None]:
         return (f,), None
     if tipo == "cuadro":
         return (f,), None
+    if TRES_D:
+        p = min(max((t - seg["desde"]) / (seg["hasta"] - seg["desde"]), 0), 1)
+        return ("kb", cod, round(p, 3)), None
     if cod not in MOVS:
         MOVS[cod] = Movimiento(cod, seg["fps"], seg["desde"], seg["hasta"], str(RAIZ / f"storyboard/inicios/{cod}_valores.png"))
     m = MOVS[cod]
@@ -409,14 +453,20 @@ def base(toma: dict, t: float) -> tuple[tuple, Image.Image | None]:
 @lru_cache(maxsize=4)
 def fondo(clave: tuple) -> Image.Image:
     if clave[0] == "negro":
-        return Image.new("L", (W, H), 0)
+        return Image.new(MODO, (W, H), gris(0))
     if clave[0] == "blanco":
-        return Image.new("L", (W, H), 240)
+        return Image.new(MODO, (W, H), gris(240))
+    if clave[0] == "kb":
+        return recorrer(clave[1], clave[2])
     if clave[0] in ("titulo", "fin"):
         return cartel(clave[0])
     if clave[0] == "mov":
         return MOVS[clave[1]].imagen(clave[2:])
     tipo, cod = clave[0].split(":")
+    if TRES_D and (RENDER3D / f"{cod}.png").exists():
+        return cargar(str(RENDER3D / f"{cod}.png"))
+    if TRES_D:
+        print(f"  aviso: falta el cuadro tridimensional {cod}; uso el gris")
     if tipo == "inicios":
         return cargar(str(RAIZ / f"storyboard/inicios/{cod}_valores.png"))
     ruta = CUADROS / cod / "0001.png"
@@ -424,6 +474,46 @@ def fondo(clave: tuple) -> Image.Image:
         print(f"  aviso: falta el cuadro {cod}; uso el de su escena")
         return cargar(str(RAIZ / f"storyboard/inicios/{cod[:3]}_valores.png"))
     return cargar(str(ruta))
+
+
+# Centros del recorte en la versión tridimensional: la cámara A de E01 y E08 encuadra más
+# cerrado que el libro técnico, así que el punto al que se acerca cambia de lugar en el cuadro.
+CENTROS_3D = {"E01": (.62, .5), "E08": (.5, .5)}
+
+
+def recorrer(cod: str, p: float) -> Image.Image:
+    """El movimiento de cámara de la versión tridimensional: un recorte que se acerca (empuje) o
+    se desliza (paneo) sobre el cuadro fijo, con entrada y salida suaves."""
+    im = cargar(str(RENDER3D / f"{cod}.png")) if (RENDER3D / f"{cod}.png").exists() else \
+        cargar(str(RAIZ / f"storyboard/inicios/{cod}_valores.png"))
+    marca = FICHAS.get(cod, {}).get("marca", {})
+    u = p * p * (3 - 2 * p)
+    if marca.get("tipo") == "paneo":
+        z, cx, cy = 1 / .82, .41 + .18 * u, .5
+    else:
+        cx1, cy1 = CENTROS_3D.get(cod, marca.get("centro", (.5, .5)))
+        z = 1 + (1 / marca.get("escala", .75) - 1) * u
+        cx, cy = .5 + (cx1 - .5) * u, .5 + (cy1 - .5) * u
+    w, h = W / z, H / z
+    x0 = min(max(cx * W - w / 2, 0), W - w)
+    y0 = min(max(cy * H - h / 2, 0), H - h)
+    return im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
+
+
+def ficha_de(cod: str) -> dict | None:
+    """La ficha del libro técnico; en la versión tridimensional, con la cámara A que eligió el
+    autor para E01, E02 y E08 (y la de E01 en E11, que rima con ella)."""
+    f = FICHAS.get(cod)
+    if not f or not TRES_D:
+        return f
+    a = ASPECTO.get("E01" if cod == "E11" else cod)
+    if not a:
+        return f
+    f = dict(f)
+    f["lente"] = f'{a["mm"]} mm'
+    f["camara"], f["mira"] = a["camara"], a["mira"]
+    f["altura"] = f'{a["camara"][2]:.2f} m'.replace(".", ",")
+    return f
 
 
 def _oscurecer(im: Image.Image, caja: tuple, factor: float = 0.35):
@@ -455,7 +545,7 @@ def textos(toma: dict, t: float) -> tuple:
 def componer(toma: dict, t: float, im: Image.Image) -> Image.Image:
     im = im.copy()
     d = ImageDraw.Draw(im)
-    ficha = FICHAS.get(toma["codigo"])
+    ficha = ficha_de(toma["codigo"])
     if ficha:
         _oscurecer(im, (0, 0, W, 46), 0.3)
         d.text((24, 12), f'{ficha["codigo"]} · {ficha["escena"]} · {ficha["titulo"]}', font=MONO, fill=215)
@@ -508,14 +598,14 @@ def srt() -> Path:
         for s in toma.get("sdh", []):
             filas.append((t0 + s["t"], t0 + s["t"] + s["d"], f'[{s["texto"]}]'))
     filas.sort()
-    ruta = SALIDA / "cuentan_animatic_v1.srt"
+    ruta = SALIDA / f"{NOMBRE}.srt"
     ruta.write_text("\n".join(f"{k}\n{tc(a)} --> {tc(b)}\n{x}\n" for k, (a, b, x) in enumerate(filas, 1)), encoding="utf-8")
     return ruta
 
 
 def video(audio: Path) -> Path:
-    destino = SALIDA / "cuentan_animatic_v1.mp4"
-    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "gray", "-s", f"{W}x{H}",
+    destino = SALIDA / f"{NOMBRE}.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24" if TRES_D else "gray", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", str(audio), "-c:v", "libx264", "-preset", "medium", "-crf", "20",
                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
                            str(destino)], stdin=subprocess.PIPE)

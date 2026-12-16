@@ -163,3 +163,7 @@ blender -b -P storyboard/intermedios.py -- --muestras 32 --ancho 1600
 ```
 
 Con `--cuadros E03_t11,E08_t24` se rehacen solo esos. Los catorce tardan una media hora con cuatro núcleos.
+
+## La versión tridimensional (16 de diciembre de 2026)
+
+Codex rehízo E01, E02 y E08 con cuerpos, ropa y materia (P-006), y el autor eligió su cámara y su luz (versión A de `aspecto/`). Claude llevó esa versión a todo el storyboard, con las piezas de Codex: está en `tridimensional/`, con su LEEME. `python3 storyboard/montaje.py --3d` arma el animatic en color con esos cuadros.
