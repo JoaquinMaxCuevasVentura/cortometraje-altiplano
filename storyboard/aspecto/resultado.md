@@ -3,18 +3,18 @@ codigo: ASPECTO
 tipo: storyboard
 titulo: Cómo cambia el plano al pasar de la luz al pastel
 fecha: '2026-12-15'
-estado: nueve cuadros revisados, comparación con el pastel real pendiente del autor
+estado: A elegida por el autor en E01, E02 y E08. B y C descartadas.
 dificultad: Distinguir lo que resuelve la luz de lo que resuelve la materia.
-decision: Qué conservar del plano al pasar a papel y dónde detener el uso de Blender.
+decision: Mantener las correcciones de cámara y luz. Descartar las de color y el pastel al óleo procedural.
 refutacion: Si se nota la máquina junto al pastel del mismo plano, Blender se queda en el storyboard.
 ---
 `2026 · Cortometraje Altiplano · Storyboard · Aspecto / Resultado`
 
-# Cuentan · De la luz al pastel
+# Cuentan · Cámara y luz
 
-**Empezaría la comparación por E02.** En A se entiende cómo el sol corta la piedra. En B el rebozo atrae la mirada hasta la mano. En C el peso del cuerpo se conserva, pero el objeto sobre la piedra casi se pierde. Ahí el autor puede juzgar algo concreto. ¿La cera permite seguir esperando el roce o borra lo que lo provoca?
+**Decisión del autor.** Se conserva A en E01, E02 y E08. Se descartan la corrección de color y el pastel al óleo procedural. La textura analógica formaba parte de B y queda fuera de la salida elegida. Se mantienen los materiales, el color propio de las fuentes y la exposición de A.
 
-| Toma | A · Cámara y luz | B · Se suman color y textura analógica | C · Se suma pastel |
+| Toma | A · Elegida | B · Color y textura analógica · Descartada | C · Pastel procedural · Descartada |
 |---|---|---|---|
 | E01 | [Amanecer](render/E01_A_luz.png) | [Gris azulado y siena](render/E01_B_color.png) | [Fundido y veladura](render/E01_C_pastel.png) |
 | E02 | [Sol en la laja](render/E02_A_luz.png) | [Óxido, sombra y crema](render/E02_B_color.png) | [Frotado y empaste](render/E02_C_pastel.png) |
@@ -22,7 +22,20 @@ refutacion: Si se nota la máquina junto al pastel del mismo plano, Blender se q
 
 [Visor local](comparar.html) · [Paleta y parámetros](parametros.json) · [Fuentes y localizadores F1–F7](fuentes.md) · [Protocolo previo](protocolo.md)
 
-Son los tres inicios. En E08 corresponde a la aparición del cura con el bonete, segundo 14 de la escena en los [prompts](../prompts_pastel.md). El ente permanece fuera de campo. No hay cortes nuevos. Se lee la geometría de `b550823` con `tomas.construir()` en memoria. Siguen intactos el libro, las escenas, los pares de P-006 y su evaluación. No propongo extender el tratamiento a los otros planos antes de la comparación del autor.
+Son los tres inicios. En E08 corresponde a la aparición del cura con el bonete, segundo 14 de la escena en los [prompts](../prompts_pastel.md). El ente permanece fuera de campo. No hay cortes nuevos. Se lee la geometría de `b550823` con `tomas.construir()` en memoria. Siguen intactos el libro, las escenas, los pares de P-006 y su evaluación. La decisión se aplica a estos tres inicios.
+
+## Generar la versión elegida
+
+Desde la raíz, con Blender 4.5 LTS, estas órdenes guardan los tres editables, verifican la selección y vuelven a renderizar solo A en `privado/camara/`. Los originales de `render/` se conservan. Para obtener únicamente los editables bastan las dos primeras órdenes de Blender.
+
+```bash
+D=storyboard/aspecto
+blender -b --factory-startup --python-exit-code 1 -P "$D/aspecto.py" -- --fase escena --guardar "$D/privado/camara-luz/blender"
+blender -b --factory-startup --python-exit-code 1 -P "$D/verificar.py" -- --editables "$D/privado/camara-luz/blender"
+blender -b --factory-startup --python-exit-code 1 -P "$D/aspecto.py"
+```
+
+En los editables se comprobó que la composición está desactivada y que no se generan mapas ni pases de pastel. La salida directa de Cycles evita el EXR intermedio de la prueba inicial. Puede haber diferencias de redondeo respecto a los PNG elegidos. Las secciones C a F conservan el historial de la prueba.
 
 ## A · Cambios de cámara
 
@@ -55,7 +68,7 @@ Cada valor es una **impresión de iluminación** ajustada a Blender. Expreso la 
 | E02 · El rebote artificial separaba el suelo del sol. | Conservo el sol del este a 6 W/m², 0,62° y color 1 / 0,81 / 0,59. Giro el rayo hacia la mitad de la laja. El cielo del mismo vano se calcula con un área exterior de 192 W, 0,54 / 0,76 / 1. Eliminé en memoria la luz interior de 5,5 W. El suelo devuelve luz por rebote. Exposición +1,69. Permite reservar el salto de luz a la pared para más tarde. F1 y F4. | Si hay dos sombras duras, la puerta borra el rostro del fondo o se adelanta el salto de tiempo, corregir la incidencia. |
 | E08 · Con relleno frontal el grupo pierde profundidad. | Seis antorchas de 35 W al inicio, 1 / 0,32 / 0,071, y una vela de 54 W, 1 / 0,54 / 0,22, con mecha y soporte detrás del cura. Las hogueras distantes son emisivas. La luna direccional da 0,26 W/m², 0,42° y 0,34 / 0,51 / 1. Exposición +2,27. Permite distinguir luz sobre las espaldas y contraluz de la puerta. F2–F4. | Si el cura parece iluminado desde la cámara o el fuego de una tea se lee como una lámpara independiente, revisar esa fuente. |
 
-## C · Qué aporta el color
+## C · Corrección de color descartada
 
 Las familias de color vienen de [«El estilo»](../prompts_pastel.md#el-estilo-leído-en-los-cuatro-pasteles). Los códigos sRGB de [parametros.json](parametros.json) son una propuesta mía. No se muestrearon las obras del autor. El compositor convierte los valores a luz lineal y ajusta la tinta según la luminosidad de cada zona. AgX y contraste medio alto son comunes a los tres estados. Las referencias de negativos y filtros se detallan en [fuentes.md](fuentes.md). Ningún ajuste pretende reproducir una emulsión medida.
 
@@ -69,7 +82,7 @@ Las familias de color vienen de [«El estilo»](../prompts_pastel.md#el-estilo-l
 | Viñeta · Los extremos distraen. | Caída suave hasta un 44 % en las esquinas. Decide cuánto sostener el centro. F1. | Si se percibe un círculo o se borran los apoyos laterales, reducirla. |
 | Inestabilidad · El registro es perfecto. | Dos movimientos de hasta 0,64 píxeles por eje, con interpolación bilineal y margen fijo. Prueba pedida por el autor, **[IMPRESIÓN]**. | Si se nota como movimiento de cámara o vibra la línea del techo, apagarla. La evaluación de ritmo requiere una secuencia. |
 
-## D · Qué hace el pastel
+## D · Pastel procedural descartado
 
 De Repaux solo pude tomar la idea de trabajar la imagen después del render, deducida del título. [Queda documentado el límite de acceso](fuentes.md#c--lo-que-no-se-pudo-verificar). Aquí se trabaja con dos lugares distintos para el trazo. El shader pega la presión a cada objeto. El compositor deja el papel quieto delante de todo el cuadro.
 
@@ -82,26 +95,26 @@ De Repaux solo pude tomar la idea de trabajar la imagen después del render, ded
 | E02 · Laja y ropa necesitan una huella distinta. | En la piedra se frota el relieve. En la lana la diferencia entre dos lados de una cresta da el empaste. Las caras se protegen. La reserva queda a cero al inicio, disponible para el tiempo perdido. Permite sostener dos texturas en un mismo plano. | Si la piedra se funde con las rodillas o se pierde el pequeño objeto, reducir el fundido. Si la ropa se vuelve una estría mecánica, bajar el empaste. |
 | El raspado parece una raya encima. | Dejo entrever verde azulado bajo las tierras y ocre bajo la noche. En E08 el pase de fuego ubica una capa negra. La incisión abre pasos verticales hasta la luz guardada debajo. Permite evaluar un esgrafiado sobre el foco real. | Si se ven agujeros negros aislados en vez de una incisión o aparecen cortes lejos de la mecha, rehacer esa máscara. |
 
-## E · Lo observado y lo que falta
+## E · Observaciones de la prueba original
 
 - **E01.** Se distinguen el hogar frío, la mano apoyada y el peso bajo la manta. El fundido borra buena parte de la cara. El bloque de la almohada sigue siendo muy rectangular.
 - **E02.** El haz llega a la laja. La abertura deja ver el exterior. En C la trenza resiste mejor que los dedos. Hay que mirar el objeto pequeño a tamaño de plano antes de aceptar ese fundido.
 - **E08.** La puerta conserva su eje y el cura se separa de los hombros. Se ven dos hogueras lejanas. El azul sobrevive a la penumbra. En algunas llamas quedan puntos oscuros muy pequeños. El raspado es más convincente de lejos que en ampliación.
 - **Correcciones.** En las primeras vistas el cielo carecía de pase de material y aparecían rayas negras. Ahora recibe una base neutra. Separé la piel del óxido, corregí el sol de E02 y descarté un aumento de tamaño producido por la transformación analógica. El primer desplazamiento redondeaba a cero. Ahora el control de apagado detecta el cambio en cada toma.
 
-**D-008, D 4 · Pendiente en las tres.** Abrir [comparar.html](comparar.html) junto a la carpeta `render/`. En «D-008» elegir una reproducción del pastel propio del mismo plano. El visor sortea los lados y permite revelar el orden. La imagen elegida se queda en el navegador. Se puede retirar. No se guarda en el proyecto. También se pueden poner los dos cuadros a igual tamaño sobre la mesa. El autor anota dónde ve la máquina. Si se nota, Blender se queda en el storyboard. No se ha hecho esa comparación. Este ensayo tampoco incluye escaneos de trazos reales del autor.
+**D-008, D 4.** La decisión del autor cierra esta selección. No se realizó la comparación con el pastel físico. El visor conserva esa función en el archivo de la prueba original. El descarte de C se refiere al procedimiento digital.
 
-## F · Rehacer la prueba
+## F · Archivo de la prueba original
 
 Blender **4.5.18 LTS**, sin interfaz, Cycles en CPU con dos hilos y 16 muestras. En Cloud no se expuso una GPU. Se conservan los controles de dispositivo de P-006. Rigify y NumPy vienen con esta distribución. [Instalación comprobada](../../pruebas/P-006_codex_3d/codex/INFORME.md#f--reproducción). No se añaden dependencias. Las órdenes siguientes parten de la raíz de la rama `codex/aspecto`. Los archivos grandes de trabajo van en `privado/`, excluido de Git.
 
-### F 1 · Repetir la entrega
+### F 1 · Repetir la serie histórica A, B y C
 
 ```bash
 D=storyboard/aspecto
 blender -b --factory-startup --python-exit-code 1 -P "$D/aspecto.py" -- --fase luz --cache "$D/privado/negativos"
 blender -b --factory-startup --python-exit-code 1 -P "$D/aspecto.py" -- --fase componer --cache "$D/privado/negativos" --guardar "$D/privado/blender"
-blender -b --factory-startup --python-exit-code 1 -P "$D/verificar.py" -- --editables "$D/privado/blender" --cache "$D/privado/negativos"
+blender -b --factory-startup --python-exit-code 1 -P "$D/verificar.py" -- --archivo --editables "$D/privado/blender" --cache "$D/privado/negativos"
 ./lab verificar
 ```
 
@@ -113,7 +126,7 @@ Para una pasada directa se puede omitir el negativo intermedio. Puede haber dife
 
 ```bash
 D=storyboard/aspecto
-blender -b --factory-startup --python-exit-code 1 -P "$D/aspecto.py" -- --ancho 320 --muestras 3 --salida "$D/privado/previa"
+blender -b --factory-startup --python-exit-code 1 -P "$D/aspecto.py" -- --fase todo --ancho 320 --muestras 3 --salida "$D/privado/previa"
 blender -b --factory-startup --python-exit-code 1 -P "$D/aspecto.py" -- --fase componer --cache "$D/privado/negativos" --tomas E08 --apagar halo,vineta --salida "$D/privado/sin-halo-ni-vineta"
 ```
 

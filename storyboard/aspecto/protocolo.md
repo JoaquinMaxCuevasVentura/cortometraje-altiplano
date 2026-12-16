@@ -3,7 +3,7 @@ codigo: ASPECTO
 tipo: storyboard
 titulo: Cámara, color y materia en tres inicios de «Cuentan»
 fecha: '2026-12-15'
-estado: criterio de D-008 D 4 ratificado en el encargo, a la espera del autor
+estado: el autor elige cámara y luz, descarta la corrección de color y el pastel procedural
 dificultad: Distinguir si es la cámara, el color o la huella del material lo que delata la máquina.
 decision: Hasta qué etapa usar Blender.
 refutacion: Si se nota la máquina al poner el cuadro junto al pastel del mismo plano, Blender se queda en el storyboard.
@@ -40,3 +40,5 @@ No se seleccionarán las tomas por el resultado.
   a igual tamaño. Se registra por plano dónde se nota la máquina o si confunde.
   Si se nota, se aplica D-008. Si confunde, el autor decide si sigue probando.
   Sin la pareja real no hay veredicto. La inspección técnica no sustituye esa decisión.
+
+**Cierre por decisión del autor.** Se conserva A en las tres tomas. B y C quedan archivadas. No se ha realizado el cotejo con el pastel físico. Véase [resultado.md](resultado.md).

@@ -1,4 +1,4 @@
-"""Tres pasos en Blender 4.5 LTS. Desde la raíz, ver resultado.md."""
+"""Cámara y luz en Blender 4.5 LTS. La serie de tres estados queda archivada. Desde la raíz, ver resultado.md."""
 import argparse
 import json
 from pathlib import Path
@@ -17,13 +17,16 @@ import luz
 
 def construir(cod,args,p):
     sc = tomas.construir(cod, args)
+    if sc.node_tree:
+        sc.node_tree.nodes.clear()  # Eliminar el halo heredado de la plaza en esta copia.
     sc.use_nodes = False
     sc.render.use_compositing = False
     sc.render.resolution_x, sc.render.resolution_y = args.ancho, args.ancho*3//4
     sc.cycles.samples = args.muestras
     luz.camara(sc,p[cod])
     luz.iluminar(sc,p[cod])
-    luz.pigmento(sc)
+    if args.fase in ("todo", "luz", "componer"):
+        luz.pigmento(sc)  # Solo para reconstruir la serie histórica.
     return sc
 
 
@@ -50,7 +53,15 @@ def procesar(cod,args,p):
     else:
         sc = construir(cod,args,p)
     r = sc.render
-    if args.fase == "luz":
+    if args.fase in ("camara", "escena"):
+        # A sale directamente de Cycles, con los materiales y la exposición elegidos.
+        if args.guardar:
+            r.filepath = "//render/"+cod+"_A_luz_"
+            bpy.ops.wm.save_as_mainfile(filepath=str(args.guardar/(cod+".blend")),compress=True)
+        if args.fase == "camara":
+            r.filepath = str(args.salida/(cod+"_A_luz.png"))
+            bpy.ops.render.render(write_still=True)
+    elif args.fase == "luz":
         r.image_settings.file_format = "OPEN_EXR_MULTILAYER"
         r.image_settings.color_depth = "16"
         r.image_settings.exr_codec = "ZIP"
@@ -79,9 +90,10 @@ def main():
     ap.add_argument("--tomas", default="E01,E02,E08")
     ap.add_argument("--ancho", default=1280,type=int)
     ap.add_argument("--muestras", type=int, default=16)
-    ap.add_argument("--fase",choices=("luz","componer","todo"), default="todo")
+    ap.add_argument("--fase",choices=("camara","escena","luz","componer","todo"), default="camara",
+                    help="camara genera A, escena guarda el editable. luz, componer y todo reproducen el archivo")
     ap.add_argument("--cache",type=Path)
-    ap.add_argument("--salida",type=Path,default=AQUI/"render")
+    ap.add_argument("--salida",type=Path)
     ap.add_argument("--guardar",type=Path)
     ap.add_argument("--apagar",default="",help="grano,halo,vineta,inestabilidad")
     ap.add_argument("--parametros",type=Path,default=AQUI/"parametros.json")
@@ -91,7 +103,13 @@ def main():
     args = ap.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
     if args.ancho%4 or args.ancho<128 or args.muestras<1:
         ap.error("Ancho múltiplo de 4 y al menos una muestra")
-    if args.fase!="todo" and not args.cache:
+    if args.fase=="escena" and not args.guardar:
+        ap.error("Indica --guardar para las escenas editables")
+    if args.apagar and args.fase not in ("componer","todo"):
+        ap.error("--apagar solo se usa en la serie histórica")
+    if args.salida is None and args.fase not in ("escena","luz"):
+        args.salida = AQUI/"privado"/"camara" if args.fase=="camara" else AQUI/"render"
+    if args.fase in ("luz","componer") and not args.cache:
         ap.error("Se requiere --cache para separar las etapas")
     for campo in ("cache","guardar","salida"):
         setattr(args,campo,destino(getattr(args,campo)))

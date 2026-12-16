@@ -36,7 +36,7 @@ mark{padding:.3em;background:#f2f27a}
 <nav id="tomas" aria-label="Escena"><button>E01</button><button>E02</button><button>E08</button></nav></div>
 <div class="linea">
 <div class="eleccion" id="pasos" role="group" aria-label="Presentación">
-<button>Serie</button><button>A · Luz</button><button>B · Color</button><button>C · Pastel</button><button>D-008</button>
+<button>Archivo · Serie</button><button>A · Cámara y luz</button><button>B · Descartada</button><button>C · Descartada</button><button>Archivo · D-008</button>
 </div>
 <span class="mono" id="datos"></span></div>
 <div id="prueba" hidden>
@@ -55,12 +55,12 @@ mark{padding:.3em;background:#f2f27a}
 const $=id=>document.getElementById(id);
 const escenas=[
   ['E01','Chujlla al amanecer','28 mm · 0,49 m','Seguir el doblez de la manta hasta la mano. Mirar dónde se pierde la mejilla y si la ceniza sigue fría.'],
-  ['E02','La piedra entre los dos','28 mm · 0,64 m','Seguir el sol desde la puerta hasta la laja. Comparar el peso de la ropa con el frotado de la piedra.'],
+  ['E02','La piedra entre los dos','28 mm · 0,64 m','Seguir el sol desde la puerta hasta la laja. Mirar cómo se separan las siluetas del muro.'],
   ['E08','El umbral de noche','32 mm · 1,86 m','Mirar primero la puerta y después cada llama. Comprobar si el fuego recorta a la gente sin borrar la noche.']
 ];
 const nombres=['A_luz','B_color','C_pastel'];
-const pies=['A · Cámara y luz','B · Color y textura analógica','C · Pastel procedural'];
-let toma=0, modo=0, foto='',invertido=false,mostrar=false;
+const pies=['A · Cámara y luz · Elegida','B · Color y textura analógica · Descartada','C · Pastel procedural · Descartada'];
+let toma=0, modo=1, foto='',invertido=false,mostrar=false;
 function vista(src,pie){
   const figura=document.createElement('figure'),im=new Image(),texto=document.createElement('figcaption');
   im.alt=pie;
@@ -84,7 +84,7 @@ function dibujar(){
   $('mesa').replaceChildren();
   const ruta=i=>'render/'+codigo+'_'+nombres[i]+'.png';
   $('mesa').className=modo===4?'par':modo?'uno':'';
-  $('nota').textContent=modo===4?'El autor decide. Si se nota la máquina, Blender se queda en el storyboard.':nota;
+  $('nota').textContent=modo===4?'La comparación original usa la variante C, descartada. El autor eligió A.':nota;
   if(modo===4){
     $('aviso').textContent=foto?'Comprueba que los dos cuadros tienen el mismo encuadre.':'La foto solo se abre en este navegador. El orden se sortea al elegirla.';
     if(!foto)return;

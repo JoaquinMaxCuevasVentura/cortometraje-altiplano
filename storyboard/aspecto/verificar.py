@@ -12,7 +12,6 @@ AQUI = Path(__file__).resolve().parent
 sys.dont_write_bytecode = True
 sys.path.insert(0,str(AQUI))
 import aspecto
-import capas
 
 
 def leer(archivo):
@@ -28,15 +27,10 @@ def leer(archivo):
         bpy.data.images.remove(im)
 
 
-def auditar(cod, ruta, p):
+def auditar(cod, ruta, p, archivo):
     bpy.ops.wm.open_mainfile(filepath=str(ruta/(cod+".blend")))
     sc = bpy.context.scene
     assert sc.name==cod
-    assert set(a.name for a in sc.view_layers[0].aovs)=={"Zonas","Cera"}
-    assert sum(1 for n in sc.node_tree.nodes if n.type=="GROUP" and not n.mute)==6
-    assert len([i for i in bpy.data.images if i.packed_file])==4
-    assert [n for n in sc.node_tree.nodes if n.type=="R_LAYERS"]
-    assert not [n for n in sc.node_tree.nodes if n.type=="IMAGE"]
     sc.frame_set(1)
     cam = sc.camera
     lugar,mira = Vector(p["camara"]),Vector(p["mira"])
@@ -49,6 +43,21 @@ def auditar(cod, ruta, p):
     assert (cam.matrix_world.to_quaternion() @ Vector((0,0,-1))-(mira-lugar).normalized()).length<1e-4
     luces = [o for o in sc.objects if o.type=="LIGHT"]
     assert len(luces)=={"E01":1,"E02":2,"E08":8}[cod]
+    assert abs(sc.view_settings.exposure-p["exposicion"])<1e-4
+    if not archivo:
+        assert not sc.use_nodes and not sc.render.use_compositing
+        assert not sc.node_tree or not sc.node_tree.nodes
+        assert not sc.view_layers[0].aovs
+        assert not any(i.packed_file for i in bpy.data.images)
+        assert not any(n.type=="OUTPUT_AOV" for m in bpy.data.materials if m.node_tree
+                       for n in m.node_tree.nodes)
+        print(cod,"A · cámara, luz y exposición verificadas, sin composición ni pases de pastel",flush=True)
+        return
+    assert set(a.name for a in sc.view_layers[0].aovs)=={"Zonas","Cera"}
+    assert sum(1 for n in sc.node_tree.nodes if n.type=="GROUP" and not n.mute)==6
+    assert len([i for i in bpy.data.images if i.packed_file])==4
+    assert [n for n in sc.node_tree.nodes if n.type=="R_LAYERS"]
+    assert not [n for n in sc.node_tree.nodes if n.type=="IMAGE"]
     n = sc.node_tree.nodes["04 · inestabilidad"].node_tree.nodes["Arrastre subpíxel"]
     pasos=[]
     for f in (1,2,3,4,5):
@@ -61,6 +70,7 @@ def auditar(cod, ruta, p):
 
 def interruptores(cod,carpeta,cache,p,render):
     """Cada salida B se compara con todas las operaciones encendidas sobre el mismo EXR."""
+    import capas
     bpy.ops.wm.read_factory_settings(use_empty=True)
     sc=bpy.context.scene
     sc.name=cod
@@ -100,23 +110,30 @@ def main():
     ap.add_argument("--render",type=Path,default=AQUI/"render")
     ap.add_argument("--editables",type=Path)
     ap.add_argument("--cache",type=Path)
+    ap.add_argument("--archivo",action="store_true",help="Comprobar también B y C de la serie histórica")
     ap.add_argument("--tomas",default="E01,E02,E08")
     args=ap.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
+    if args.cache and not args.archivo:
+        ap.error("Usa --archivo para verificar los interruptores de la serie histórica")
     p=json.loads((AQUI/"parametros.json").read_text())
     for cod in args.tomas.split(","):
         assert cod in aspecto.tomas.CODIGOS
         if args.editables:
-            auditar(cod,args.editables.resolve(),p[cod])
+            auditar(cod,args.editables.resolve(),p[cod],args.archivo)
         if args.cache:
             with tempfile.TemporaryDirectory() as carpeta:
                 interruptores(cod,Path(carpeta),args.cache.resolve(),p,args.render.resolve())
         imagenes=[]
-        for tipo in ("A_luz","B_color","C_pastel"):
+        tipos = ("A_luz","B_color","C_pastel") if args.archivo else ("A_luz",)
+        for tipo in tipos:
             ruta=args.render.resolve()/f"{cod}_{tipo}.png"
             imagen=leer(ruta)
             assert imagen.shape==(960,1280,3) and ruta.stat().st_size<=3000000
             assert np.std(imagen)>5
             imagenes.append(imagen)
+        if not args.archivo:
+            print(cod,"A · PNG 1280 × 960 verificado",flush=True)
+            continue
         a,b,c=imagenes
         for par,x,y in (("A/B",a,b),("B/C",b,c)):
             delta=np.abs(x-y).mean()
