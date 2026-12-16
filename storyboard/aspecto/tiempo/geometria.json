@@ -1,0 +1,41 @@
+{
+  "consulta": {
+    "cuadros": 1680,
+    "formato": "4:3",
+    "cambio_sol": [
+      1249
+    ],
+    "parpado_cerrado": [
+      986,
+      987,
+      988,
+      989
+    ],
+    "error_camara": 0.0,
+    "error_union": 1.1920928955078125e-07,
+    "error_altura": 2.2351741790771484e-08,
+    "minimo_apoyos": 61,
+    "error_muneca": 2.1080060104529206e-07,
+    "sonido_empacado": true,
+    "maxima_distancia_minima_mano_pieza": 1.1323517355776858e-05
+  },
+  "parpadeo": {
+    "cuadros": 1680,
+    "formato": "4:3",
+    "cambio_sol": [
+      1249
+    ],
+    "parpado_cerrado": [
+      986,
+      987,
+      988,
+      989
+    ],
+    "error_camara": 0.0,
+    "error_union": 1.1920928955078125e-07,
+    "error_altura": 2.2351741790771484e-08,
+    "minimo_apoyos": 61,
+    "error_muneca": 2.1080060104529206e-07,
+    "sonido_empacado": true
+  }
+}
