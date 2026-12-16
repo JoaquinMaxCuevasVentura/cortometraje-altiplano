@@ -1,0 +1,14 @@
+{
+  "nota": "Entrada y salida locales en segundos desde cada corte. Origen en segundos del WAV. LUFS antes de las bajadas. 7 se monta aparte al terminar FIN.",
+  "pasajes": [
+    {"cue":"1", "desde":["VOZ",6], "hasta":["E01",38], "origen":0, "entrada":3, "salida":4, "lufs":-30, "accion":"Una respiración antes de Cuentan. Salir antes del gallo."},
+    {"cue":"2", "desde":["E02",15], "hasta":["E02",60], "origen":0, "entrada":2, "salida":2, "lufs":-30, "accion":"Escucha del curandero, piedra y elipsis de la luz."},
+    {"cue":"3", "desde":["E03",4], "hasta":["E03",33], "origen":0, "entrada":2, "salida":1.1, "lufs":-31, "accion":"La harina. Liberar los golpes y la ráfaga."},
+    {"cue":"3", "desde":["E03",48], "hasta":["E03",79], "origen":62, "entrada":2, "salida":1, "lufs":-32, "accion":"Campo vacío. Final de la pista en la mecha."},
+    {"cue":"4", "desde":["E06",38], "hasta":["E07",66], "origen":0, "entrada":1.7, "salida":0.012, "lufs":-29, "accion":"Las cabezas giran. Un solo arco hasta que calla el camino."},
+    {"cue":"5A", "desde":["E08",0], "hasta":["E08",14], "origen":0, "entrada":0.5, "salida":0.012, "lufs":-29, "accion":"Fuego en los cerros. Cortar en la llegada del cura al umbral."},
+    {"cue":"5B", "desde":["E09",6], "hasta":["E09",42], "origen":0, "entrada":1.5, "salida":0.008, "lufs":-30, "accion":"Del rincón al corte seco. Suprimir la cola sobre la respiración."},
+    {"cue":"6", "desde":["E11",22], "hasta":["E12",20], "origen":12, "entrada":2, "salida":1, "lufs":-31, "accion":"Última frase del sueño. Ceder la segunda llamada a la campanilla."}
+  ],
+  "creditos":{"elegida":"1","lufs":-26,"entrada":2.5,"salida":2}
+}

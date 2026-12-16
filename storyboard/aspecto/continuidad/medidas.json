@@ -1,0 +1,56 @@
+{
+  "originales": {
+    "72": "3ce5bacb41a360b076391a56e68ea61b240a149aba5d22e48dc8a0090e1e6a31",
+    "1": "28d46ab14d93c11c4ffe42db412c638bf2e5a3fbaa3fca46c5cd1c60444d3bf6",
+    "5B": "b65a8ffbf42a811024acebc67ea51757cdd9333966af651fc595a82462b88126",
+    "71": "c901a1ab2a86eb131777dec02818c6d29432eaf4f0e9cc6ca48f84a9577a2b2d",
+    "5A": "754d3f9fa8e6b5a0c9bd339f2c43c59c622c638330bbcdf58147aaa1ec5227ee",
+    "3": "56c45cb96b81ec15bb89af032630450f419cefbd83f21f5f701c2369c087b1e4",
+    "4": "a0940c076f9197a7a0f5c23182a6b8e89b7ef8d903b825f50bf9ca48c30f2afd",
+    "6": "f812c64ac11bf518a4fc715de5d16b2b7d5b0328f4d3dba47e6a3e330f63f5e1",
+    "2": "2089971488f4cc9a7ada7469a93c62e6746480cbb52ffed2142c9a13bf5b7f9f"
+  },
+  "inicio": {
+    "TITULO": 0,
+    "VOZ": 7,
+    "E01": 37,
+    "E02": 87,
+    "E03": 157,
+    "E04": 237,
+    "E05": 277,
+    "E06": 322,
+    "E07": 382,
+    "E08": 472,
+    "E09": 532,
+    "E10": 592,
+    "E11": 627,
+    "E12": 667,
+    "E13": 697,
+    "E13b": 732,
+    "FIN": 752
+  },
+  "duracion": 764,
+  "ajuste_dB": 8.600000000000001,
+  "mediciones": {
+    "Cuentan": {
+      "I": -23.0,
+      "LRA": 11.6,
+      "Peak": -2.2
+    },
+    "Creditos-1": {
+      "I": -26.0,
+      "LRA": 4.8,
+      "Peak": -19.5
+    },
+    "Creditos-2": {
+      "I": -26.0,
+      "LRA": 8.2,
+      "Peak": -16.4
+    },
+    "Cuentan-con-creditos": {
+      "I": -23.3,
+      "LRA": 11.2,
+      "Peak": -2.2
+    }
+  }
+}
