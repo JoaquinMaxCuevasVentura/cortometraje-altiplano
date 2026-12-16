@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cuentan · Color por plano</title>
+<style>
+@font-face{font-family:Inter;src:url(../../../diseno/tipos/InterTight-Variable.ttf)}
+@font-face{font-family:Courier;src:url(../../../diseno/tipos/CourierPrime-Regular.ttf)}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 2.5vw;background:#fafaf8;color:#171817;max-width:1610px;font:16px Inter,Arial,sans-serif}
+header,footer,.datos{display:flex;justify-content:space-between;gap:.75rem;flex-wrap:wrap;font:14px Courier,monospace}
+header{border-bottom:1px solid;padding:20px 0 12px}
+footer{border-top:1px solid;margin-top:22px;padding:13px 0 19px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,26%);gap:2.4vw;margin-top:22px}
+section{align-self:start}
+aside{display:flex;flex-direction:column;min-width:0}
+h1{font-size:clamp(30px,3.2vw,56px);line-height:1.01;margin:15px 0 8px;letter-spacing:-.035em;font-weight:610}
+p{line-height:1.4;margin:6px 0 14px}
+#marco{position:relative;display:block;aspect-ratio:4/3;width:min(100%,105vh);margin:auto;background:#101111;overflow:hidden;touch-action:pan-y;user-select:none}
+#marco img{position:absolute;width:100%;height:100%;inset:0;pointer-events:none;object-fit:contain}
+#borde{position:absolute;background:white;width:1px;height:100%;left:50%;box-shadow:0 0 2px #333}
+#barra{display:flex;gap:14px;align-items:center;margin:auto;max-width:105vh;padding-top:10px;font:14px Courier,monospace}
+#corte{flex:1;min-width:60px;accent-color:currentColor}
+button,select{border:1px solid #888;background:transparent;color:inherit;padding:9px 12px;line-height:1.25;font:inherit;cursor:pointer}
+button:hover,button[aria-pressed=true]{color:#fff;background:#1a1a19;border-color:#1a1a19}
+button:focus-visible,select:focus-visible{outline:2px solid;outline-offset:3px}
+nav, #modos{display:grid;gap:5px}
+nav{grid-template-columns:44px 1fr 44px}
+select{min-width:0;width:100%}
+#modos{grid-template-columns:1fr 1fr}
+#modos button{font-size:15px}
+#modos button:last-child{grid-column:1/-1}
+#nota{font-size:17px;min-height:4.2em}
+#guia{border-top:1px solid #aaa;margin-top:18px;padding-top:14px;font-size:15px}
+#datos{font:14px/1.4 Courier,monospace}
+#tit{margin:24px 0 5px;font:14px Courier,monospace}
+small{display:block;font-size:14px;line-height:1.38;margin-top:8px}
+[hidden]{display:none!important}
+body.oscuro{background:#101010;color:#eee}
+body.oscuro button[aria-pressed=true],body.oscuro button:hover{background:#eee;color:#111}
+body.oscuro select{background:#101010}
+#fondo{margin-top:13px;align-self:start;font-size:14px}
+@media(max-width:830px){body{padding:0 12px}main{display:flex;flex-direction:column;margin-top:11px;gap:10px}section{width:100%}header,footer{font-size:12px}header span:nth-child(2){display:none}#nota{min-height:0;margin-bottom:10px}#tit{margin-top:13px}h1{margin-top:7px}#guia{margin:12px 0 4px}nav{order:-1}#modos{order:-1;margin-top:7px;display:flex;flex-wrap:wrap}#modos button{flex:1;min-width:min-content;font-size:14px;padding:8px}#datos{font-size:12px}}
+</style>
+<header><span>2026 · CUENTAN</span><span>IMAGEN Y COLOR</span><span id="contador"></span></header>
+<main>
+<section>
+ <div id="marco"><img id="base" alt="A, cámara y luz"><img id="prueba" alt="Selección, tratamiento de imagen"><div id="borde" hidden></div></div>
+ <label id="barra" hidden><span id="izq">W</span><input id="corte" type="range" min="0" max="100" value="50" aria-label="Parte izquierda visible">T+</label>
+</section>
+<aside>
+ <nav><button id="prev" aria-label="Toma anterior">←</button><select id="tomas" aria-label="Elegir toma"></select><button id="sig" aria-label="Toma siguiente">→</button></nav>
+ <span id="tit"></span><h1 id="nombre"></h1><p id="nota"></p>
+ <div id="modos" aria-label="Vista">
+ <button data-m="S">Selección</button><button data-m="A">A · Original</button><button data-m="W">W2 · Austera</button>
+ <button data-m="T">Tierra</button><button data-m="P">Tierra +</button>
+ <button data-m="Gris">Gris común</button><button data-m="GB">Verde y azul</button>
+ <button data-m="pares">A frente a T+</button><button data-m="corte">W2 frente a T+</button><button data-m="intensidad">Comparar Tierra y Tierra +</button></div>
+ <p aria-live="polite" id="guia"></p><div id="datos"></div>
+ <button id="fondo">Fondo oscuro</button>
+ <small>Usa ← y → para cambiar de plano. Mantén la barra espaciadora para volver a A. En la comparación puedes arrastrar sobre el cuadro.</small>
+</aside>
+</main>
+<footer><span>EL COLOR DEL ALTIPLANO · TIERRA</span><span>BLENDER 4.5 · 4:3</span></footer>
+<script>
+const adjunto = null;
+const tomas = [
+ ['E01','El primer despertar','Mira el óxido de la manta y el azul de las piedras frías. En E11 vuelven ambos.'],
+ ['E02','La consulta','Compara la mejilla y el hombro con la claridad del vano. El cielo exterior casi pierde su azul.'],
+ ['E02b','El tiempo perdido','La franja cambia de lugar. La mezcla de canales sigue siendo la misma.'],
+ ['E03','La espera','El ámbar de la mecha alcanza la tierra. Busca la harina al pie de la puerta.'],
+ ['E03a','Camino vacío','La vista tiene que llegar al fondo sin descubrir a nadie.'],
+ ['E04','El campo','En la tierra y en las lomas reaparece la siena tostada. El cielo conserva un celeste polvoso.'],
+ ['E05','La leña','El suelo, el adobe y la paja se acercan en color. ¿Todavía se distingue el atado?'],
+ ['E05b','El portazo','La puerta cerrada y el atado deben seguir separados, aunque pierdan color.'],
+ ['E06','La ronda','Entre los ponchos se ve el gesto. El frasco sigue siendo pequeño.'],
+ ['E07','El perro','El azul aclara la senda. Comprueba la distancia entre el lomo del perro y las rocas.'],
+ ['E07b','La aparición','El mismo azul sostiene al cura después del corte.'],
+ ['E08previa','Los cuernos','Todavía no sale el cura. Las antorchas dejan a oscuras el centro del grupo.'],
+ ['E08','El umbral','El fuego alcanza la pared y deja la espalda de los testigos casi sin color. La primera aparición del cura coincide con el silencio.'],
+ ['E09','Las brasas','El ámbar llega hasta las rodillas de la mujer. Las paredes quedan apenas visibles.'],
+ ['E10','La ladera','La figura debe seguir siendo muy pequeña, sin desaparecer en la tierra.'],
+ ['E11','El otro despertar','La misma luz y la misma respuesta que en E01. Queda la nuca en el lugar del rostro.'],
+ ['E12','La rendija','La puerta se adivina por la luz que roza la harina. Prueba con el fondo oscuro.'],
+ ['E13','El regreso','La plaza está vacía. Mira al perro en el lugar del cura.'],
+ ['E13b','Hacia dentro','El ocre del suelo llega al borde del depósito. La harina queda clara y las huellas entran en la casa.']
+];
+const guias={S:'Propuesta por toma. Los tres ejemplos del autor orientan las demás decisiones.',A:'Continuidad de cámara y luz elegida por el autor.',Gris:'Gris ponderado en RGB lineal. El rojo aún aporta el 21,26 % de su valor.',GB:'Solo verde al 60 % y azul al 40 %. Sin curva adicional, tinte ni textura. Compáralo con el gris común.',P:'Más óxido en la lana, siena y ocre en la tierra, un poco más de azul en la distancia. Las altas luces se protegen para que la harina siga clara.',intensidad:'Tierra a la izquierda y Tierra + a la derecha. Arrastra el límite para ver qué cambia.',T:'La siena vuelve a la tierra y el óxido a la ropa. La luz, la curva y el grano son los mismos que en W.',W:'Aproximación digital inspirada en Werwulf. La luz se calcula antes de recuperar parte del color. Grano sintético.',pares:'A a la izquierda y Tierra + a la derecha.',corte:'W2 a la izquierda y Tierra + a la derecha. La posición de la división solo afecta a la vista.'};
+const $=id=>document.getElementById(id), botones=[...document.querySelectorAll('[data-m]')];
+let indice=0, modo='S', pulsada=false, arrastre=false;
+tomas.forEach(([c,t])=>$('tomas').add(new Option(c+' · '+t,c)));
+function fuente(c,m){
+ if(adjunto)return adjunto.imagenes[c][m==='S'?adjunto.elegidas[c]:m];
+ return m==='A'?'../continuidad/render/'+c+'_A_luz.png':'render/'+c+'.png';
+}
+function deslizar(){
+ const doble=['corte','pares','intensidad'].includes(modo);
+ $('izq').textContent=modo==='corte'?'W2':modo==='intensidad'?'T':'A';
+ const v=doble ? $('corte').value:modo==='A'?100:0;
+ $('prueba').style.clipPath='inset(0 0 0 '+(pulsada?100:v)+'%)';
+ $('borde').style.left=v+'%';
+ $('borde').hidden=!doble||pulsada;
+ $('barra').hidden=!doble;
+ $('marco').style.cursor=doble?'ew-resize':'default';
+}
+function pintar(){
+ const [c,t,n]=tomas[indice];
+ $('tomas').selectedIndex=indice;
+ $('tit').textContent='PLANO   /   '+c;
+ $('nombre').textContent=t;
+ $('nota').textContent=n;
+ $('contador').textContent=String(indice+1).padStart(2,'0')+' / '+tomas.length;
+ $('base').src=fuente(c,modo==='corte'?'W':modo==='intensidad'?'T':'A');
+ $('prueba').src=fuente(c,['corte','pares','intensidad'].includes(modo)?'P':modo);
+ $('prueba').alt=c+' · '+guias[modo];
+ $('guia').textContent=guias[modo];
+ if(modo==='S'&&adjunto){
+  const elegida={A:'A · Cámara y luz',W1:'W1 · Primera prueba austera',W:'W2 · Noche',P:'Tierra +',T:'Tierra'};
+  $('guia').textContent=elegida[adjunto.elegidas[c]]+' · '+(['E01','E02','E08'].includes(c)?'Referencia visual del autor.':'Propuesta de continuidad.');
+ }
+ $('datos').textContent=adjunto&&['P','T','pares','corte','intensidad'].includes(modo)?adjunto.datos[c][modo==='T'?'T':'P']:'';
+ botones.forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.m===modo))});
+ deslizar();
+}
+function avanzar(delta){indice=(indice+delta+tomas.length)%tomas.length;pintar()}
+$('prev').onclick=()=>avanzar(-1);
+$('sig').onclick=()=>avanzar(1);
+$('tomas').onchange=e=>{indice=e.target.selectedIndex;pintar()};
+botones.forEach(b=>{b.hidden=!adjunto&&['GB','Gris','W','corte','T','P','pares','intensidad'].includes(b.dataset.m);b.onclick=()=>{modo=b.dataset.m;pintar()}});
+$('fondo').onclick=()=>{$('fondo').textContent=document.body.classList.toggle('oscuro')?'Fondo claro':'Fondo oscuro'};
+$('corte').oninput=deslizar;
+function mover(e){const r=$('marco').getBoundingClientRect();$('corte').value=100*(e.clientX-r.left)/r.width;deslizar()}
+$('marco').onpointerdown=e=>{if(!['corte','pares','intensidad'].includes(modo))return;arrastre=true;$('marco').setPointerCapture(e.pointerId);mover(e)};
+$('marco').onpointermove=e=>{if(arrastre)mover(e)};
+$('marco').onlostpointercapture=()=>{arrastre=false};
+window.onkeydown=e=>{
+ if(e.target.matches('select,input')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.code==='Space'){e.preventDefault();if(pulsada)return;pulsada=true;$('base').src=fuente(tomas[indice][0],'A');deslizar()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight')avanzar(e.key==='ArrowLeft'?-1:1);
+};
+window.onkeyup=e=>{if(e.code==='Space'){pulsada=false;pintar()}};
+window.onblur=()=>{if(pulsada){pulsada=false;pintar()}};
+pintar();
+</script></html>

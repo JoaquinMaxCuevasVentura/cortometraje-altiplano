@@ -1,0 +1,17 @@
+{
+  "version": "W2",
+  "pesos_rgb": [0.0, 0.60, 0.40],
+  "familias": {
+    "amanecer": {"tomas":["E01","E11"], "tinte":[0.90,1.03,1.04], "color":0.14, "fuego":0, "ev":-0.22, "pendiente":1.08, "difusion":0.17},
+    "consulta": {"tomas":["E02","E02b"], "tinte":[0.96,1.035,0.91], "color":0.16, "fuego":0, "ev":0.00, "pendiente":1.06, "difusion":0.13},
+    "antorchas": {"tomas":["E08","E08previa"], "tinte":[0.88,1.06,1.015], "color":0.10, "fuego":0.61, "ev":0.29, "pendiente":1.025, "difusion":0.095},
+    "mecha": {"tomas":["E03","E09"], "tinte":[1.07,1.015,0.84], "color":0.105, "fuego":0.46, "ev":0.85, "pendiente":1.015, "difusion":0.15},
+    "pampa": {"tomas":["E04","E05","E05b","E06","E10","E13"], "tinte":[0.97,1.035,0.91], "color":0.16, "fuego":0, "ev":-0.38, "pendiente":1.14, "difusion":0.085},
+    "luna": {"tomas":["E07","E07b","E03a","E12"], "tinte":[0.83,1.055,1.17], "color":0.12, "fuego":0, "ev":-0.18, "pendiente":1.05, "difusion":0.075},
+    "umbral": {"tomas":["E13b"], "tinte":[1.02,1.02,0.89], "color":0.18, "fuego":0, "ev":-0.32, "pendiente":1.08, "difusion":0.105}
+  },
+  "optica": {"vineta":0.51, "periferia":0.86, "halo":0.052},
+  "saturacion_rama":1.45,
+  "grano":0.086,
+  "semilla":1920
+}

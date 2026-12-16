@@ -1,0 +1,9 @@
+{
+  "amanecer": {"retorno":0.38,"oxido":0.33,"siena":0.032},
+  "consulta": {"retorno":0.41,"oxido":0.30,"siena":0.050},
+  "antorchas": {"retorno":0.24,"oxido":0.08,"siena":0.014},
+  "mecha": {"retorno":0.15,"oxido":0.04,"siena":0.00},
+  "pampa": {"retorno":0.53,"oxido":0.19,"siena":0.16},
+  "luna": {"retorno":0.24,"oxido":0.14,"siena":0.00},
+  "umbral": {"retorno":0.44,"oxido":0.15,"siena":0.11}
+}
