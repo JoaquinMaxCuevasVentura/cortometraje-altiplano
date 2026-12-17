@@ -9,6 +9,8 @@ refutacion: Reabrir si una guía y su reemplazo coinciden, si se pierde una pala
 ---
 # Lakani phaxi (La boca de agosto)
 
+Esta ficha documenta la copia de escucha de cinco cartelas. La [prueba de animación](../storyboard/aspecto/ritmo/resultado.md) añade el título antes de la firma y conserva la banda. El generador actual produce ese cierre en ambas modalidades.
+
 Copia de escucha a 24 cuadros por segundo, 4:3. El relato conserva los 12 min 44 s de [la hoja de montaje](../storyboard/montaje.json). Los créditos llevan la duración total a **14 min 42 s**. El nombre queda en los metadatos. La primera imagen entra a los 37 s. Se mantienen en negro los 12 s de viento que siguen a E13b. No se imprime «FIN».
 
 La copia usa los cuadros de la selección de color y los 70 s de la prueba de parpadeo de E02. El resto son imágenes fijas con los cortes del animatic. La banda va a 48 000 muestras por segundo incluso al repetir poses. El SRT es opcional y va aparte. El libro orienta la escucha en [IV, El sonido](../libro/textos/07_fondo_y_forma.md#el-sonido).

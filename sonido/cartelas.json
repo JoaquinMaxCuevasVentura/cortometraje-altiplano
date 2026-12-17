@@ -4,14 +4,20 @@
   "fundido_s": 1,
   "halacion": 1,
   "grano_35mm": 3,
+  "grano_poses": 3,
   "cartelas": [
     {
-      "id": "autor", "in_s": 3, "out_s": 18,
+      "id": "titulo", "in_s": 2, "out_s": 11,
+      "nombre": "LAKANI PHAXI",
+      "subtitulo": "(La boca de agosto)"
+    },
+    {
+      "id": "autor", "in_s": 13, "out_s": 23,
       "linea": "Una cosa hecha por",
       "nombre": "JOAQUIN MAX CUEVAS VENTURA"
     },
     {
-      "id": "voces", "in_s": 20, "out_s": 40,
+      "id": "voces", "in_s": 25, "out_s": 41,
       "rotulo": "Voces",
       "filas": [
         ["La mujer", "[POR GRABAR]"],
@@ -22,7 +28,7 @@
       ]
     },
     {
-      "id": "sonido", "in_s": 42, "out_s": 62,
+      "id": "sonido", "in_s": 43, "out_s": 62,
       "filas": [
         ["Diseño de sonido", "JOAQUIN MAX CUEVAS VENTURA"],
         ["Foley", "SÍNTESIS HÍBRIDA"],

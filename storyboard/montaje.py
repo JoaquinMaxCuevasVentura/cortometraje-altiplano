@@ -4,9 +4,11 @@
     python3 storyboard/montaje.py
     python3 storyboard/montaje.py --solo-sonido
     python3 storyboard/montaje.py --solo-video
+    python3 storyboard/montaje.py --solo-video --animacion CARPETA_DE_POSES
     python3 storyboard/montaje.py --cuadros 40,100.5,300
 
 La mezcla, la copia de escucha y los créditos se escriben en sonido/exportacion.
+Con --animacion, el vídeo va en CARPETA_DE_POSES/copia y conserva el original.
 El registro de voces y los requisitos están en sonido/. La maquinaria anterior
 queda para cotejar las pruebas que la importan y para --maqueta-anterior.
 """
@@ -525,14 +527,18 @@ def main():
     modo.add_argument("--solo-sonido", action="store_true")
     modo.add_argument("--cuadros", help="Segundos de la copia separados por comas")
     parser.add_argument("--maqueta-anterior", action="store_true")
+    parser.add_argument("--animacion", type=Path, help="Carpeta de escenas con poses y relojes de Blender")
     parser.add_argument("--cierre", choices=("1", "2"))
     args = parser.parse_args()
+    if args.animacion and (args.maqueta_anterior or args.solo_sonido):
+        parser.error("--animacion requiere el montaje de vídeo con la mezcla modular")
     if args.cierre and (args.solo_video or args.cuadros or args.maqueta_anterior):
         parser.error("--cierre requiere volver a mezclar el sonido")
     if not args.maqueta_anterior:
-        pelicula = EXPORTACION / "Lakani-phaxi.mp4"
+        directorio = args.animacion / "copia" if args.animacion else EXPORTACION
+        pelicula = directorio / "Lakani-phaxi.mp4"
         if args.cuadros:
-            muestras = EXPORTACION / "muestras"
+            muestras = directorio / "muestras"
             muestras.mkdir(parents=True, exist_ok=True)
             for x in args.cuadros.split(","):
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(float(x)),
@@ -542,8 +548,10 @@ def main():
         if not args.solo_video:
             print(sonido(args.cierre))
         if not args.solo_sonido:
-            ejecutar("copia.py")
-            ejecutar("negro.py")
+            opciones = ["--animacion", str(args.animacion), "--salida", str(directorio),
+                        "--master", str(EXPORTACION / "MASTER_PROVISIONAL.wav")] if args.animacion else []
+            ejecutar("copia.py", *opciones)
+            ejecutar("negro.py", str(pelicula))
             print(pelicula)
         return
     if args.solo_video:

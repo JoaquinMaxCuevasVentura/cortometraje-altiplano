@@ -1,4 +1,4 @@
-"""Composición tipográfica de las cinco cartelas. Coordenadas en un campo 4:3."""
+"""Composición tipográfica de las cartelas de cierre. Coordenadas en un campo 4:3."""
 from functools import lru_cache
 
 import numpy as np
@@ -82,7 +82,10 @@ class Composicion:
 def componer(c):
     plancha = Composicion()
     linea = plancha.linea
-    if c['id']=='autor':
+    if c['id']=='titulo':
+        linea(c['nombre'], 355, 58, 'romana', espacio=2)
+        linea(c['subtitulo'], 415, 21, 'cursiva', espacio=.7, peso=500, tono=222)
+    elif c['id']=='autor':
         linea(c['linea'], 355, 21, 'romana')
         linea(c['nombre'], 398, 26.5, espacio=1.0)
     elif c['id']=='voces':
